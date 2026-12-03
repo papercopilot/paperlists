@@ -1,11 +1,11 @@
 [
     {
-        "id": "a7a0e02bf3",
+        "id": "9fL1HaSW6X",
         "title": "ASML: A Scalable and Efficient AutoML Solution for Data Streams",
         "site": "https://proceedings.mlr.press/v256/verma24a.html",
-        "author": "Nilesh Verma; Albert Bifet; Bernhard Pfahringer; Maroua Bahri",
+        "author": "Nilesh Verma;Albert Bifet;Bernhard Pfahringer;Maroua Bahri",
         "abstract": "Online learning poses a significant challenge to AutoML, as the best model and configuration may change depending on the data distribution. To address this challenge, we propose Automated Streaming Machine Learning (ASML), an online learning framework that automatically finds the best machine learning models and their configurations for changing data streams. It adapts to the online learning scenario by continuously exploring a large and diverse pipeline configuration space. It uses an adaptive optimisation technique that utilizes the current best design, adaptive random directed nearby search, and an ensemble of best performing pipelines. We experimented with real and synthetic drifting data streams and showed that ASML can build accurate and adaptive pipelines by constantly exploring and responding to changes. In several datasets, it outperforms existing online AutoML and state-of-the-art online learning algorithms.",
-        "bibtex": "@InProceedings{pmlr-v256-verma24a,\n  title = \t {ASML: A Scalable and Efficient AutoML Solution for Data Streams},\n  author =       {Verma, Nilesh and Bifet, Albert and Pfahringer, Bernhard and Bahri, Maroua},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {11/1--26},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/verma24a/verma24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/verma24a.html},\n  abstract = \t {Online learning poses a significant challenge to AutoML, as the best model and configuration may change depending on the data distribution. To address this challenge, we propose Automated Streaming Machine Learning (ASML), an online learning framework that automatically finds the best machine learning models and their configurations for changing data streams. It adapts to the online learning scenario by continuously exploring a large and diverse pipeline configuration space. It uses an adaptive optimisation technique that utilizes the current best design, adaptive random directed nearby search, and an ensemble of best performing pipelines. We experimented with real and synthetic drifting data streams and showed that ASML can build accurate and adaptive pipelines by constantly exploring and responding to changes. In several datasets, it outperforms existing online AutoML and state-of-the-art online learning algorithms.}\n}",
+        "bibtex": "@inproceedings{\nanonymous2024asml,\ntitle={{ASML}: A Scalable and Efficient Auto{ML} Solution for Data Streams},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=9fL1HaSW6X}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/verma24a/verma24a.pdf",
         "supp": "",
         "pdf_size": 12587671,
@@ -19,15 +19,88 @@
         "project": "",
         "author_num": 4,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "c8yA;WmdB;h64R",
+        "rating": "4;7;7",
+        "rating_avg": [
+            6.0,
+            1.4142135623730951
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "clarity": "3;3;3",
+        "clarity_avg": [
+            3.0,
+            0.0
+        ],
+        "quality": "2;3;3",
+        "quality_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "impact": "4;3;3",
+        "impact_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "53;30;25",
+        "wc_summary_avg": [
+            36.0,
+            12.192894105447921
+        ],
+        "wc_contributions": "40;92;94",
+        "wc_contributions_avg": [
+            75.33333333333333,
+            24.997777679003566
+        ],
+        "wc_technical_quality": "239;116;179",
+        "wc_technical_quality_avg": [
+            178.0,
+            50.21951811795888
+        ],
+        "wc_impact": "33;20;68",
+        "wc_impact_avg": [
+            40.333333333333336,
+            20.270394394014364
+        ],
+        "wc_requested_changes": "71;18;52",
+        "wc_requested_changes_avg": [
+            47.0,
+            21.924111536540465
+        ],
+        "wc_clarity": "150;36;131",
+        "wc_clarity_avg": [
+            105.66666666666667,
+            49.86871653540813
+        ],
+        "wc_body": "156;159;112",
+        "wc_body_avg": [
+            142.33333333333334,
+            21.483844059096025
+        ],
+        "wc_review": "742;471;661",
+        "wc_review_avg": [
+            624.6666666666666,
+            113.57914519057724
+        ],
+        "openreview": "https://openreview.net/forum?id=9fL1HaSW6X",
+        "paper_id": "or:9fL1HaSW6X",
+        "authorids": "~Nilesh_Verma1;~Albert_Bifet1;~Bernhard_Pfahringer1;~Maroua_Bahri1",
+        "keywords": "Online AutoML;AutoML for Data Stream;Data Stream;AutoML",
+        "submission_number": 13
     },
     {
-        "id": "43c3d6beb6",
+        "id": "ePH3xBFOiP",
         "title": "Analyzing Few-Shot Neural Architecture Search in a Metric-Driven Framework",
         "site": "https://proceedings.mlr.press/v256/ly-manson24a.html",
-        "author": "Timot\u00e9e Ly-Manson; Mathieu L\u00e9onardon; Abdeldjalil Aissa El Bey; Ghouthi Boukli Hacene; Lukas Mauch",
+        "author": "Timot\u00e9e Ly-Manson;Mathieu L\u00e9onardon;Abdeldjalil AISSA EL BEY;Ghouthi BOUKLI HACENE;Lukas Mauch",
         "abstract": "While Neural Architecture Search (NAS) methods help find optimal neural network architectures for diverse tasks, they often come with unreasonable costs. To tackle such a drawback, the one-shot NAS setting was introduced, where a supernet is used as a superposition of all architectures in the space and performs the search in a single training phase. While this method significantly reduces the cost of running NAS, the joint optimization of every architecture degrades the performance of the search. The few-shot NAS line of work tackles this issue by splitting the supernet into sub-supernets trained separately, each with a reduced level of weight-sharing, which gives rise to the new challenge of finding the best way to split the supernet. In particular, GM-NAS utilizes a gradient matching score to group operations in a splitting schema. We extend and generalize this method by building a framework with compatibility for any arbitrary architecture evaluation metric, enabling the generation of numerous and diverse splits. We leverage this new framework in conjunction with various metrics from the zero-shot NAS literature and investigate the benefits of splitting across algorithms and metrics. We find that architectures are distributed in disadvantageous ways inside splits, and that proposed supernet selection methods are flawed.",
-        "bibtex": "@InProceedings{pmlr-v256-ly-manson24a,\n  title = \t {Analyzing Few-Shot Neural Architecture Search in a Metric-Driven Framework},\n  author =       {Ly-Manson, Timot\\'ee and L\\'eonardon, Mathieu and El Bey, Abdeldjalil Aissa and Hacene, Ghouthi Boukli and Mauch, Lukas},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {5/1--33},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/ly-manson24a/ly-manson24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/ly-manson24a.html},\n  abstract = \t {While Neural Architecture Search (NAS) methods help find optimal neural network architectures for diverse tasks, they often come with unreasonable costs. To tackle such a drawback, the one-shot NAS setting was introduced, where a supernet is used as a superposition of all architectures in the space and performs the search in a single training phase. While this method significantly reduces the cost of running NAS, the joint optimization of every architecture degrades the performance of the search. The few-shot NAS line of work tackles this issue by splitting the supernet into sub-supernets trained separately, each with a reduced level of weight-sharing, which gives rise to the new challenge of finding the best way to split the supernet. In particular, GM-NAS utilizes a gradient matching score to group operations in a splitting schema. We extend and generalize this method by building a framework with compatibility for any arbitrary architecture evaluation metric, enabling the generation of numerous and diverse splits. We leverage this new framework in conjunction with various metrics from the zero-shot NAS literature and investigate the benefits of splitting across algorithms and metrics. We find that architectures are distributed in disadvantageous ways inside splits, and that proposed supernet selection methods are flawed.}\n}",
+        "bibtex": "@inproceedings{\nanonymous2024analyzing,\ntitle={Analyzing Few-Shot Neural Architecture Search in a Metric-Driven Framework},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=ePH3xBFOiP}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/ly-manson24a/ly-manson24a.pdf",
         "supp": "",
         "pdf_size": 1813656,
@@ -50,7 +123,81 @@
         "aff_campus_unique_index": "0;0;0;1;1",
         "aff_campus_unique": "Brest;Stuttgart",
         "aff_country_unique_index": "0;0;0;1;1",
-        "aff_country_unique": "France;Germany"
+        "aff_country_unique": "France;Germany",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "BudW;ZSkN;5LnU;x6rh",
+        "rating": "4;6;7;7",
+        "rating_avg": [
+            6.0,
+            1.224744871391589
+        ],
+        "confidence": "4;4;5;3",
+        "confidence_avg": [
+            4.0,
+            0.7071067811865476
+        ],
+        "clarity": "2;2;4;4",
+        "clarity_avg": [
+            3.0,
+            1.0
+        ],
+        "quality": "2;2;4;2",
+        "quality_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "impact": "2;2;3;4",
+        "impact_avg": [
+            2.75,
+            0.82915619758885
+        ],
+        "wc_summary": "46;107;84;152",
+        "wc_summary_avg": [
+            97.25,
+            38.38863764188565
+        ],
+        "wc_contributions": "58;229;188;92",
+        "wc_contributions_avg": [
+            141.75,
+            69.3555152817712
+        ],
+        "wc_technical_quality": "129;300;86;78",
+        "wc_technical_quality_avg": [
+            148.25,
+            89.73398185748808
+        ],
+        "wc_impact": "68;263;143;97",
+        "wc_impact_avg": [
+            142.75,
+            74.39884071677461
+        ],
+        "wc_requested_changes": "100;78;33;84",
+        "wc_requested_changes_avg": [
+            73.75,
+            24.863376681376163
+        ],
+        "wc_clarity": "97;233;72;28",
+        "wc_clarity_avg": [
+            107.5,
+            76.55226972467896
+        ],
+        "wc_body": "35;394;329;118",
+        "wc_body_avg": [
+            219.0,
+            147.29392383937636
+        ],
+        "wc_review": "533;1604;935;649",
+        "wc_review_avg": [
+            930.25,
+            415.59317547332273
+        ],
+        "openreview": "https://openreview.net/forum?id=ePH3xBFOiP",
+        "paper_id": "or:ePH3xBFOiP",
+        "authorids": "~Timot\u00e9e_Ly-Manson1;~Mathieu_L\u00e9onardon1;~Abdeldjalil_AISSA_EL_BEY1;~Ghouthi_BOUKLI_HACENE2;~Lukas_Mauch1",
+        "keywords": "nas;neural architecture search;few-shot;metric;metrics",
+        "submission_number": 23,
+        "tldr": "We analyze key aspects of few-shot NAS splitting procedure using an extended splitting framework compatible with any metric."
     },
     {
         "id": "bd004de3cd",
@@ -115,12 +262,12 @@
         "aff_country_unique": "France"
     },
     {
-        "id": "34ccc41d4f",
+        "id": "AaPhnfFQYn",
         "title": "Bi-Level One-Shot Architecture Search for Probabilistic Time Series Forecasting",
         "site": "https://proceedings.mlr.press/v256/seng24a.html",
-        "author": "Jonas Seng; Fabian Kalter; Zhongjie Yu; Fabrizio Ventola; Kristian Kersting",
+        "author": "Jonas Seng;Fabian Kalter;Zhongjie Yu;Fabrizio Ventola;Kristian Kersting",
         "abstract": "Time series forecasting is ubiquitous in many disciplines. A recent hybrid architecture named predictive Whittle networks (PWNs) tackles this task by employing two distinct modules, a tractable probabilistic model and a neural forecaster, with the former guiding the latter by providing likelihoods about predictions during training. Although PWNs achieve state-of-the-art accuracy, finding the optimal type of probabilistic model and neural forecaster (macro-architecture search) and the architecture of each module (micro-architecture search) of such hybrid models remains difficult and time-consuming. Current one-shot neural architecture search (NAS) methods approach this challenge by focusing on either the micro or the macro aspect, overlooking mutual impact, and could attain the overall optimization only sequentially. To overcome these limitations, we introduce a bi-level one-shot NAS method that optimizes such hybrid architectures simultaneously, leveraging the relationships between the micro and the macro architectural levels. We empirically demonstrate that the hybrid architectures found by our method outperform human-designed and overparameterized ones on various challenging datasets. Furthermore, we unveil insights about underlying connections between architectural choices and temporal features.",
-        "bibtex": "@InProceedings{pmlr-v256-seng24a,\n  title = \t {Bi-Level One-Shot Architecture Search for Probabilistic Time Series Forecasting},\n  author =       {Seng, Jonas and Kalter, Fabian and Yu, Zhongjie and Ventola, Fabrizio and Kersting, Kristian},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {10/1--20},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/seng24a/seng24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/seng24a.html},\n  abstract = \t {Time series forecasting is ubiquitous in many disciplines. A recent hybrid architecture named predictive Whittle networks (PWNs) tackles this task by employing two distinct modules, a tractable probabilistic model and a neural forecaster, with the former guiding the latter by providing likelihoods about predictions during training. Although PWNs achieve state-of-the-art accuracy, finding the optimal type of probabilistic model and neural forecaster (macro-architecture search) and the architecture of each module (micro-architecture search) of such hybrid models remains difficult and time-consuming. Current one-shot neural architecture search (NAS) methods approach this challenge by focusing on either the micro or the macro aspect, overlooking mutual impact, and could attain the overall optimization only sequentially. To overcome these limitations, we introduce a bi-level one-shot NAS method that optimizes such hybrid architectures simultaneously, leveraging the relationships between the micro and the macro architectural levels. We empirically demonstrate that the hybrid architectures found by our method outperform human-designed and overparameterized ones on various challenging datasets. Furthermore, we unveil insights about underlying connections between architectural choices and temporal features.}\n}",
+        "bibtex": "@inproceedings{\nanonymous2024bilevel,\ntitle={Bi-Level One-Shot Architecture Search for Probabilistic Time Series Forecasting},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=AaPhnfFQYn}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/seng24a/seng24a.pdf",
         "supp": "",
         "pdf_size": 530088,
@@ -143,15 +290,88 @@
         "aff_campus_unique_index": "1",
         "aff_campus_unique": ";Darmstadt",
         "aff_country_unique_index": "0;0;0;0;0+0+0+0",
-        "aff_country_unique": "Germany"
+        "aff_country_unique": "Germany",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "nXn5;WBwa;Y9NU;Aa87",
+        "rating": "3;6;8;8",
+        "rating_avg": [
+            6.25,
+            2.0463381929681126
+        ],
+        "confidence": "4;3;3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "clarity": "3;3;3;4",
+        "clarity_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "quality": "4;2;4;3",
+        "quality_avg": [
+            3.25,
+            0.82915619758885
+        ],
+        "impact": "1;3;3;3",
+        "impact_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "wc_summary": "84;4;59;32",
+        "wc_summary_avg": [
+            44.75,
+            29.86113695089321
+        ],
+        "wc_contributions": "91;183;61;49",
+        "wc_contributions_avg": [
+            96.0,
+            52.507142371300304
+        ],
+        "wc_technical_quality": "35;193;31;105",
+        "wc_technical_quality_avg": [
+            91.0,
+            65.83312236253116
+        ],
+        "wc_impact": "73;69;64;21",
+        "wc_impact_avg": [
+            56.75,
+            20.8851023459307
+        ],
+        "wc_requested_changes": "223;27;28;11",
+        "wc_requested_changes_avg": [
+            72.25,
+            87.29654918723878
+        ],
+        "wc_clarity": "25;19;128;20",
+        "wc_clarity_avg": [
+            48.0,
+            46.24391851908746
+        ],
+        "wc_body": "267;160;66;47",
+        "wc_body_avg": [
+            135.0,
+            87.39851257315539
+        ],
+        "wc_review": "798;655;437;285",
+        "wc_review_avg": [
+            543.75,
+            197.08294573605298
+        ],
+        "openreview": "https://openreview.net/forum?id=AaPhnfFQYn",
+        "paper_id": "or:AaPhnfFQYn",
+        "authorids": "~Jonas_Seng1;~Fabian_Kalter1;~Zhongjie_Yu2;~Fabrizio_Ventola1;~Kristian_Kersting1",
+        "keywords": "neural architecture search;hybrid architectures;time series forecasting;probabilistic modeling",
+        "submission_number": 10
     },
     {
-        "id": "d67af59fdf",
+        "id": "f4BAvKsVmT",
         "title": "Confidence Interval Estimation of Predictive Performance in the Context of AutoML",
         "site": "https://proceedings.mlr.press/v256/paraschakis24a.html",
-        "author": "Konstantinos Paraschakis; Andrea Castellani; Giorgos Borboudakis; Ioannis Tsamardinos",
-        "abstract": "Any supervised machine learning analysis is required to provide an estimate of the out-of-sample predictive performance. However, it is imperative to also provide a quantification of the uncertainty of this performance in the form of a confidence or credible interval (CI) and not just a point estimate. In an AutoML setting, estimating the CI is challenging due to the \u201cwinner\u2019s curse\u201d, i.e., the bias of estimation due to cross-validating several machine learning pipelines and selecting the winning one. In this work, we perform a comparative evaluation of 9 state-of-the-art methods and variants in CI estimation in an AutoML setting on a corpus of real and simulated datasets. The methods are compared in terms of inclusion percentage (does a 95% CI interval include the true performance at least 95% of the time), CI tightness (tighter CIs are preferable as being more informative), and execution time. The evaluation is the first one that covers most, if not all, such methods and extends previous work to multi-class, imbalanced, and small-sample tasks. In addition, we present a variant, called BBC-F, of an existing method (the Bootstrap Bias Correction, or BBC) that maintains the statistical properties of the BBC but is more computationally efficient. The results support that BBC-F and BBC dominate the other methods in all metrics measured. However, the results also point to open problems and challenges in producing accurate CIs of performance, particularly in the case of multi-class tasks.",
-        "bibtex": "@InProceedings{pmlr-v256-paraschakis24a,\n  title = \t {Confidence Interval Estimation of Predictive Performance in the Context of AutoML},\n  author =       {Paraschakis, Konstantinos and Castellani, Andrea and Borboudakis, Giorgos and Tsamardinos, Ioannis},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {4/1--14},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/paraschakis24a/paraschakis24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/paraschakis24a.html},\n  abstract = \t {Any supervised machine learning analysis is required to provide an estimate of the out-of-sample predictive performance. However, it is imperative to also provide a quantification of the uncertainty of this performance in the form of a confidence or credible interval (CI) and not just a point estimate. In an AutoML setting, estimating the CI is challenging due to the \u201cwinner\u2019s curse\u201d, i.e., the bias of estimation due to cross-validating several machine learning pipelines and selecting the winning one. In this work, we perform a comparative evaluation of 9 state-of-the-art methods and variants in CI estimation in an AutoML setting on a corpus of real and simulated datasets. The methods are compared in terms of inclusion percentage (does a 95% CI interval include the true performance at least 95% of the time), CI tightness (tighter CIs are preferable as being more informative), and execution time. The evaluation is the first one that covers most, if not all, such methods and extends previous work to multi-class, imbalanced, and small-sample tasks. In addition, we present a variant, called BBC-F, of an existing method (the Bootstrap Bias Correction, or BBC) that maintains the statistical properties of the BBC but is more computationally efficient. The results support that BBC-F and BBC dominate the other methods in all metrics measured. However, the results also point to open problems and challenges in producing accurate CIs of performance, particularly in the case of multi-class tasks.}\n}",
+        "author": "Konstantinos Paraschakis;Andrea Castellani;Giorgos Borboudakis;Ioannis Tsamardinos",
+        "abstract": "Any supervised machine learning analysis is required to provide an estimate of the out-of-sample predictive performance. However, it is imperative to also provide a quantification of the uncertainty of this performance in the form of a confidence or credible interval (CI) and not just a point estimate. In an AutoML setting, estimating the CI is challenging due to the ``winner's curse\", i.e., the bias of estimation due to cross-validating several machine learning pipelines and selecting the winning one. In this work, we perform a comparative evaluation of 9 state-of-the-art methods and variants in CI estimation in an AutoML setting on a corpus of real and simulated datasets. The methods are compared in terms of inclusion percentage (does a 95\\% CI interval include the true performance at least \\%95 of the time), CI tightness (tighter CIs are preferable as being more informative), and execution time. The evaluation is the first one that covers most, if not all, such methods and extends previous work to multi-class, imbalanced, and small-sample tasks. In addition, we present a variant, called BBC-F, of an existing method (the Bootstrap Bias Correction, or BBC) that maintains the statistical properties of the BBC but is more computationally efficient. The results support that BBC-F and BBC dominate the other methods in all metrics measured. However, the results also point to open problems and challenges in producing accurate CIs of performance, particularly in the case of multi-class tasks.",
+        "bibtex": "@inproceedings{\nanonymous2024confidence,\ntitle={Confidence Interval Estimation of Predictive Performance in the Context of Auto{ML}},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=f4BAvKsVmT}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/paraschakis24a/paraschakis24a.pdf",
         "supp": "",
         "pdf_size": 580898,
@@ -165,7 +385,81 @@
         "project": "",
         "author_num": 4,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "mtuV;d7J2;o5jP",
+        "rating": "4;7;8",
+        "rating_avg": [
+            6.333333333333333,
+            1.699673171197595
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "clarity": "3;3;3",
+        "clarity_avg": [
+            3.0,
+            0.0
+        ],
+        "quality": "1;4;3",
+        "quality_avg": [
+            2.6666666666666665,
+            1.247219128924647
+        ],
+        "impact": "2;3;3",
+        "impact_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "73;70;86",
+        "wc_summary_avg": [
+            76.33333333333333,
+            6.944222218666553
+        ],
+        "wc_contributions": "65;37;73",
+        "wc_contributions_avg": [
+            58.333333333333336,
+            15.4344492037203
+        ],
+        "wc_technical_quality": "1061;47;46",
+        "wc_technical_quality_avg": [
+            384.6666666666667,
+            478.2400605925392
+        ],
+        "wc_impact": "64;55;54",
+        "wc_impact_avg": [
+            57.666666666666664,
+            4.496912521077347
+        ],
+        "wc_requested_changes": "110;53;40",
+        "wc_requested_changes_avg": [
+            67.66666666666667,
+            30.40102337458761
+        ],
+        "wc_clarity": "226;94;13",
+        "wc_clarity_avg": [
+            111.0,
+            87.78382538941898
+        ],
+        "wc_body": "130;130;94",
+        "wc_body_avg": [
+            118.0,
+            16.97056274847714
+        ],
+        "wc_review": "1729;486;406",
+        "wc_review_avg": [
+            873.6666666666666,
+            605.6931749840196
+        ],
+        "openreview": "https://openreview.net/forum?id=f4BAvKsVmT",
+        "paper_id": "or:f4BAvKsVmT",
+        "authorids": "~Konstantinos_Paraschakis1;~Andrea_Castellani1;~Giorgos_Borboudakis1;~Ioannis_Tsamardinos1",
+        "keywords": "confidence interval;performance estimation;bootstrapping",
+        "submission_number": 17,
+        "tldr": "A comperative evaluation and a new method for constructing confidence intervals of model predictive performance in the context of AutoML"
     },
     {
         "id": "7bfd5b18a6",
@@ -199,12 +493,12 @@
         "aff_country_unique": "Germany"
     },
     {
-        "id": "310af8c135",
+        "id": "d69NqU8YmM",
         "title": "FLIQS: One-Shot Mixed-Precision Floating-Point and Integer Quantization Search",
         "site": "https://proceedings.mlr.press/v256/dotzel24a.html",
-        "author": "Jordan Dotzel; Gang Wu; Andrew Li; Muhammad Umar; Yun Ni; Mohamed S Abdelfattah; Zhiru Zhang; Liqun Cheng; Martin G Dixon; Norman P Jouppi; Quoc V Le; Sheng Li",
-        "abstract": "Quantization has become a mainstream compression technique for reducing model size, computational requirements, and energy consumption for modern deep neural networks (DNNs).  With improved numerical support in recent hardware, including multiple variants of integer and floating point, mixed-precision quantization has become necessary to achieve high-quality results with low model cost.  Prior mixed-precision methods have performed either a post-training quantization search, which compromises on accuracy, or a differentiable quantization search, which leads to high memory usage from branching. Therefore, we propose the first one-shot mixed-precision quantization search that eliminates the need for retraining in both integer and low-precision floating point models. We evaluate our search (FLIQS) on multiple convolutional and vision transformer networks to discover Pareto-optimal models. Our approach improves upon uniform precision, manual mixed-precision, and recent integer quantization search methods.  With integer models, we increase the accuracy of ResNet-18 on ImageNet by 1.3% points and ResNet-50 by 0.90% points with equivalent model cost over previous methods. Additionally, for the first time, we explore a novel mixed-precision floating-point search and improve MobileNetV2 by up to 0.98% points compared to prior state-of-the-art FP8 models. Finally, we extend FLIQS to simultaneously search a joint quantization and neural architecture space and improve the ImageNet accuracy by 2.69% points with similar model cost on a MobileNetV2 search space.",
-        "bibtex": "@InProceedings{pmlr-v256-dotzel24a,\n  title = \t {FLIQS: One-Shot Mixed-Precision Floating-Point and Integer Quantization Search},\n  author =       {Dotzel, Jordan and Wu, Gang and Li, Andrew and Umar, Muhammad and Ni, Yun and Abdelfattah, Mohamed S and Zhang, Zhiru and Cheng, Liqun and Dixon, Martin G and Jouppi, Norman P and Le, Quoc V and Li, Sheng},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {6/1--26},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/dotzel24a/dotzel24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/dotzel24a.html},\n  abstract = \t {Quantization has become a mainstream compression technique for reducing model size, computational requirements, and energy consumption for modern deep neural networks (DNNs).  With improved numerical support in recent hardware, including multiple variants of integer and floating point, mixed-precision quantization has become necessary to achieve high-quality results with low model cost.  Prior mixed-precision methods have performed either a post-training quantization search, which compromises on accuracy, or a differentiable quantization search, which leads to high memory usage from branching. Therefore, we propose the first one-shot mixed-precision quantization search that eliminates the need for retraining in both integer and low-precision floating point models. We evaluate our search (FLIQS) on multiple convolutional and vision transformer networks to discover Pareto-optimal models. Our approach improves upon uniform precision, manual mixed-precision, and recent integer quantization search methods.  With integer models, we increase the accuracy of ResNet-18 on ImageNet by 1.3% points and ResNet-50 by 0.90% points with equivalent model cost over previous methods. Additionally, for the first time, we explore a novel mixed-precision floating-point search and improve MobileNetV2 by up to 0.98% points compared to prior state-of-the-art FP8 models. Finally, we extend FLIQS to simultaneously search a joint quantization and neural architecture space and improve the ImageNet accuracy by 2.69% points with similar model cost on a MobileNetV2 search space.}\n}",
+        "author": "Jordan Dotzel;Gang Wu;Andrew Li;Muhammad Umar;Yun Ni;Mohamed S Abdelfattah;Zhiru Zhang;Liqun Cheng;Martin G Dixon;Norman P Jouppi;Quoc V Le;Sheng Li",
+        "abstract": "Quantization has become a mainstream compression technique for reducing model size, computational requirements, and energy consumption for modern deep neural networks (DNNs). \nWith improved numerical support in recent hardware, including multiple variants of integer and floating point, mixed-precision quantization has become necessary to achieve high-quality results with low model cost. \nPrior mixed-precision methods have performed either a post-training quantization search, which compromises on accuracy, or a differentiable quantization search, which leads to high memory usage from branching.\nTherefore, we propose the first one-shot mixed-precision quantization search that eliminates the need for retraining in both integer and low-precision floating point models.\nWe evaluate our search (FLIQS) on multiple convolutional and vision transformer networks to discover Pareto-optimal models.\nOur approach improves upon uniform precision, manual mixed-precision, and recent integer quantization search methods. \nWith integer models, we increase the accuracy of ResNet-18 on ImageNet by 1.31\\% points and ResNet-50 by 0.90\\% points with equivalent model cost over previous methods.\nAdditionally, for the first time, we explore a novel mixed-precision floating-point search and improve MobileNetV2 by up to 0.98\\% points compared to prior state-of-the-art FP8 models.\nFinally, we extend FLIQS to simultaneously search a joint quantization and neural architecture space and improve the ImageNet accuracy by 2.69\\% points with similar model cost on a MobileNetV2 search space.",
+        "bibtex": "@inproceedings{\nanonymous2024fliqs,\ntitle={{FLIQS}: One-Shot Mixed-Precision Floating-Point and Integer Quantization Search},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=d69NqU8YmM}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/dotzel24a/dotzel24a.pdf",
         "supp": "",
         "pdf_size": 10926490,
@@ -218,7 +512,80 @@
         "project": "",
         "author_num": 12,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Yor1;4eV1;4KXy;rnwf",
+        "rating": "7;7;7;9",
+        "rating_avg": [
+            7.5,
+            0.8660254037844386
+        ],
+        "confidence": "2;4;4;4",
+        "confidence_avg": [
+            3.5,
+            0.8660254037844386
+        ],
+        "clarity": "3;3;3;4",
+        "clarity_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "quality": "3;3;3;4",
+        "quality_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "impact": "3;3;3;4",
+        "impact_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "wc_summary": "3;106;77;80",
+        "wc_summary_avg": [
+            66.5,
+            38.356876828021335
+        ],
+        "wc_contributions": "18;52;56;73",
+        "wc_contributions_avg": [
+            49.75,
+            19.954636052807377
+        ],
+        "wc_technical_quality": "34;61;338;99",
+        "wc_technical_quality_avg": [
+            133.0,
+            120.58814203726666
+        ],
+        "wc_impact": "32;47;78;83",
+        "wc_impact_avg": [
+            60.0,
+            21.24852936087578
+        ],
+        "wc_requested_changes": "1;9;27;26",
+        "wc_requested_changes_avg": [
+            15.75,
+            11.121488209767612
+        ],
+        "wc_clarity": "1;308;51;40",
+        "wc_clarity_avg": [
+            100.0,
+            121.51748845330864
+        ],
+        "wc_body": "36;183;96;54",
+        "wc_body_avg": [
+            92.25,
+            56.73788416922154
+        ],
+        "wc_review": "125;766;723;455",
+        "wc_review_avg": [
+            517.25,
+            255.90269146689332
+        ],
+        "openreview": "https://openreview.net/forum?id=d69NqU8YmM",
+        "paper_id": "or:d69NqU8YmM",
+        "authorids": "~Jordan_Dotzel1;~Gang_Wu7;~Andrew_Li1;~Muhammad_Umar1;~Yun_Ni1;~Mohamed_S_Abdelfattah1;~Zhiru_Zhang2;~Liqun_Cheng1;~Martin_G_Dixon1;~Norman_P_Jouppi1;~Quoc_V_Le1;~Sheng_Li18",
+        "keywords": "Reinforcement Learning Quantization Formats Floating-Point NAS Neural Architecture Search",
+        "submission_number": 32
     },
     {
         "id": "454538eb6d",
@@ -274,12 +641,12 @@
         "aff_country_unique": "Germany"
     },
     {
-        "id": "314fa77685",
+        "id": "pypP5uaHxg",
         "title": "HPOD: Hyperparameter Optimization for Unsupervised Outlier Detection",
         "site": "https://proceedings.mlr.press/v256/zhao24a.html",
-        "author": "Yue Zhao; Leman Akoglu",
+        "author": "Yue Zhao;Leman Akoglu",
         "abstract": "Given an unsupervised outlier detection (OD) algorithm, how can we optimize its hyperparameter(s) (HP) on a new dataset, without using any labels? In this work, we address this challenging hyperparameter optimization for unsupervised OD problem, and propose the first continuous HP search method called HPOD. It capitalizes on the prior performance of a large collection of HPs on existing OD benchmark datasets, and transfers this information to enable HP evaluation on a new dataset without labels. Also, HPOD adapts a prominent, (originally) supervised, sampling paradigm to efficiently identify promising HPs in iterations. Extensive experiments show that HPOD works for both deep (e.g., Robust AutoEncoder (RAE)) and shallow (e.g., Local Outlier Factor (LOF) and Isolation Forest (Forest)) algorithms on discrete and continuous HP spaces. HPOD outperforms a wide range of diverse baselines with 37% improvement on average over the minimal loss HPs of RAE, and 58% and 66% improvement on average over the default HPs of LOF and iForest.",
-        "bibtex": "@InProceedings{pmlr-v256-zhao24a,\n  title = \t {HPOD: Hyperparameter Optimization for Unsupervised Outlier Detection},\n  author =       {Zhao, Yue and Akoglu, Leman},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {2/1--24},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/zhao24a/zhao24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/zhao24a.html},\n  abstract = \t {Given an unsupervised outlier detection (OD) algorithm, how can we optimize its hyperparameter(s) (HP) on a new dataset, without using any labels? In this work, we address this challenging hyperparameter optimization for unsupervised OD problem, and propose the first continuous HP search method called HPOD. It capitalizes on the prior performance of a large collection of HPs on existing OD benchmark datasets, and transfers this information to enable HP evaluation on a new dataset without labels. Also, HPOD adapts a prominent, (originally) supervised, sampling paradigm to efficiently identify promising HPs in iterations. Extensive experiments show that HPOD works for both deep (e.g., Robust AutoEncoder (RAE)) and shallow (e.g., Local Outlier Factor (LOF) and Isolation Forest (Forest)) algorithms on discrete and continuous HP spaces. HPOD outperforms a wide range of diverse baselines with 37% improvement on average over the minimal loss HPs of RAE, and 58% and 66% improvement on average over the default HPs of LOF and iForest.}\n}",
+        "bibtex": "@inproceedings{\nanonymous2024hpod,\ntitle={{HPOD}: Hyperparameter Optimization for Unsupervised Outlier Detection},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=pypP5uaHxg}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/zhao24a/zhao24a.pdf",
         "supp": "",
         "pdf_size": 1311352,
@@ -302,15 +669,89 @@
         "aff_campus_unique_index": "0",
         "aff_campus_unique": "Los Angeles;",
         "aff_country_unique_index": "0;0",
-        "aff_country_unique": "United States"
+        "aff_country_unique": "United States",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "MDdp;naqP;seJT",
+        "rating": "4;7;8",
+        "rating_avg": [
+            6.333333333333333,
+            1.699673171197595
+        ],
+        "confidence": "4;2;3",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "clarity": "1;3;3",
+        "clarity_avg": [
+            2.3333333333333335,
+            0.9428090415820634
+        ],
+        "quality": "2;4;4",
+        "quality_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "impact": "2;2;3",
+        "impact_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "39;35;18",
+        "wc_summary_avg": [
+            30.666666666666668,
+            9.104333522498441
+        ],
+        "wc_contributions": "73;83;58",
+        "wc_contributions_avg": [
+            71.33333333333333,
+            10.274023338281628
+        ],
+        "wc_technical_quality": "18;13;36",
+        "wc_technical_quality_avg": [
+            22.333333333333332,
+            9.877021593352703
+        ],
+        "wc_impact": "6;24;19",
+        "wc_impact_avg": [
+            16.333333333333332,
+            7.586537784494028
+        ],
+        "wc_requested_changes": "24;38;14",
+        "wc_requested_changes_avg": [
+            25.333333333333332,
+            9.843215373488933
+        ],
+        "wc_clarity": "7;65;163",
+        "wc_clarity_avg": [
+            78.33333333333333,
+            64.38081149604196
+        ],
+        "wc_body": "213;77;64",
+        "wc_body_avg": [
+            118.0,
+            67.38446903157038
+        ],
+        "wc_review": "380;335;372",
+        "wc_review_avg": [
+            362.3333333333333,
+            19.601587237318874
+        ],
+        "openreview": "https://openreview.net/forum?id=pypP5uaHxg",
+        "paper_id": "or:pypP5uaHxg",
+        "authorids": "~Yue_Zhao13;~Leman_Akoglu3",
+        "keywords": "outlier detection;hyperparameter optimization;automated machine learning",
+        "submission_number": 8,
+        "tldr": "A meta-learning framework to optimize hyperparameters for unsupervised outlier detection"
     },
     {
-        "id": "bb82f0547e",
+        "id": "VgnII4nq9k",
         "title": "Improving Transfer Learning by means of Ensemble Learning and Swarm Intelligence-based Neuroevolution",
         "site": "https://proceedings.mlr.press/v256/gomez24a.html",
-        "author": "Adri G\u00f3mez; Monica Abella; Manuel Desco",
+        "author": "Adri G\u00f3mez;Monica Abella;Manuel Desco",
         "abstract": "Neural Architecture Search (NAS) methods, when applied to very small but complex datasets, tend to overfit on the validation partitions and underperform compared to Transfer Learning models. In order to reduce the bias and variance of their predictions, Deep Ensemble Learning (DEL) can be used. The combination of NAS and DEL has only been employed on large datasets in the literature, but these scenarios do not present the overfitting in validation we typically experience, for instance, on medical imaging applications. In this work, we empirically assess the feasibility of NAS, DEL and the combination of the two on both small and large dataset scenarios. We find that the performance of the ensembles highly depend on the degree of overfitting of the standalone models, but always will outperform the worst generalizing models in the population.",
-        "bibtex": "@InProceedings{pmlr-v256-gomez24a,\n  title = \t {Improving Transfer Learning by means of Ensemble Learning and Swarm Intelligence-based Neuroevolution},\n  author =       {G\\'omez, Adri and Abella, Monica and Desco, Manuel},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {7/1--25},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/gomez24a/gomez24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/gomez24a.html},\n  abstract = \t {Neural Architecture Search (NAS) methods, when applied to very small but complex datasets, tend to overfit on the validation partitions and underperform compared to Transfer Learning models. In order to reduce the bias and variance of their predictions, Deep Ensemble Learning (DEL) can be used. The combination of NAS and DEL has only been employed on large datasets in the literature, but these scenarios do not present the overfitting in validation we typically experience, for instance, on medical imaging applications. In this work, we empirically assess the feasibility of NAS, DEL and the combination of the two on both small and large dataset scenarios. We find that the performance of the ensembles highly depend on the degree of overfitting of the standalone models, but always will outperform the worst generalizing models in the population.}\n}",
+        "bibtex": "@inproceedings{\nanonymous2024improving,\ntitle={Improving Transfer Learning by means of Ensemble Learning and Swarm Intelligence-based Neuroevolution},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=VgnII4nq9k}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/gomez24a/gomez24a.pdf",
         "supp": "",
         "pdf_size": 2032677,
@@ -324,7 +765,81 @@
         "project": "",
         "author_num": 3,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "wWgY;KnbD;YCQ3;A1iX",
+        "rating": "3;6;6;8",
+        "rating_avg": [
+            5.75,
+            1.7853571071357126
+        ],
+        "confidence": "3;3;3;4",
+        "confidence_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "clarity": "1;2;3;3",
+        "clarity_avg": [
+            2.25,
+            0.82915619758885
+        ],
+        "quality": "2;1;3;3",
+        "quality_avg": [
+            2.25,
+            0.82915619758885
+        ],
+        "impact": "1;2;2;3",
+        "impact_avg": [
+            2.0,
+            0.7071067811865476
+        ],
+        "wc_summary": "2;22;57;13",
+        "wc_summary_avg": [
+            23.5,
+            20.59732992404598
+        ],
+        "wc_contributions": "42;26;44;133",
+        "wc_contributions_avg": [
+            61.25,
+            42.00818372650738
+        ],
+        "wc_technical_quality": "101;282;27;175",
+        "wc_technical_quality_avg": [
+            146.25,
+            94.23739968823418
+        ],
+        "wc_impact": "41;40;33;94",
+        "wc_impact_avg": [
+            52.0,
+            24.443813123160634
+        ],
+        "wc_requested_changes": "13;111;10;5",
+        "wc_requested_changes_avg": [
+            34.75,
+            44.115615149286995
+        ],
+        "wc_clarity": "79;130;166;211",
+        "wc_clarity_avg": [
+            146.5,
+            48.396797414705034
+        ],
+        "wc_body": "88;211;25;80",
+        "wc_body_avg": [
+            101.0,
+            67.98161516174795
+        ],
+        "wc_review": "366;822;362;711",
+        "wc_review_avg": [
+            565.25,
+            205.0455742024197
+        ],
+        "openreview": "https://openreview.net/forum?id=VgnII4nq9k",
+        "paper_id": "or:VgnII4nq9k",
+        "authorids": "~Adri_G\u00f3mez1;~Monica_Abella1;~Manuel_Desco1",
+        "keywords": "Ensemble Learning;Deep Learning;Neural Architecture Search;Swarm Intelligence",
+        "submission_number": 9,
+        "tldr": "Assess the interaction of Ensemble Deep Learning and Neural Architecture Search when the models generated overfit to the model selection partition."
     },
     {
         "id": "2039f090fd",
@@ -349,12 +864,12 @@
         "status": "Poster"
     },
     {
-        "id": "e9eea96d90",
+        "id": "rJhOG0P8nr",
         "title": "Is Mamba Capable of In-Context Learning?",
         "site": "https://proceedings.mlr.press/v256/grazzi24a.html",
-        "author": "Riccardo Grazzi; Julien Niklas Siems; Simon Schrodi; Thomas Brox; Frank Hutter",
-        "abstract": "The surprising generalization capabilities of foundation models have been enabled by in-context learning (ICL), a new variant of meta-learning that denotes the learned ability to solve tasks during a neural network  forward pass, exploiting contextual information provided as input to the model. This useful ability emerges as a side product of the foundation model\u2019s massive pretraining. While transformer models are currently the state of the art in ICL, this work provides empirical evidence that Mamba, a newly proposed state space model which scales better  than transformers w.r.t. the input sequence length, has similar ICL capabilities. We evaluated Mamba on tasks involving simple function approximation as well as more complex natural language processing problems. Our results demonstrate that, across both categories of tasks, Mamba closely matches the performance of transformer models for ICL. Further analysis reveals that, like transformers, Mamba appears to solve ICL problems by incrementally optimizing its internal representations. Overall, our work suggests that Mamba can be an efficient alternative to transformers for ICL tasks involving long input sequences. This is an exciting finding in meta-learning and may also enable generalizations of in-context learned AutoML algorithms (like TabPFN or Optformer) to long input sequences. The anonymous code to reproduce our experiments is available at \\url{https://anon-github.automl.cc/r/is_mamba_capable_of_in_context_learning-7C49/README.md}.",
-        "bibtex": "@InProceedings{pmlr-v256-grazzi24a,\n  title = \t {Is Mamba Capable of In-Context Learning?},\n  author =       {Grazzi, Riccardo and Siems, Julien Niklas and Schrodi, Simon and Brox, Thomas and Hutter, Frank},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {1/1--26},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/grazzi24a/grazzi24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/grazzi24a.html},\n  abstract = \t {The surprising generalization capabilities of foundation models have been enabled by in-context learning (ICL), a new variant of meta-learning that denotes the learned ability to solve tasks during a neural network  forward pass, exploiting contextual information provided as input to the model. This useful ability emerges as a side product of the foundation model\u2019s massive pretraining. While transformer models are currently the state of the art in ICL, this work provides empirical evidence that Mamba, a newly proposed state space model which scales better  than transformers w.r.t. the input sequence length, has similar ICL capabilities. We evaluated Mamba on tasks involving simple function approximation as well as more complex natural language processing problems. Our results demonstrate that, across both categories of tasks, Mamba closely matches the performance of transformer models for ICL. Further analysis reveals that, like transformers, Mamba appears to solve ICL problems by incrementally optimizing its internal representations. Overall, our work suggests that Mamba can be an efficient alternative to transformers for ICL tasks involving long input sequences. This is an exciting finding in meta-learning and may also enable generalizations of in-context learned AutoML algorithms (like TabPFN or Optformer) to long input sequences. The anonymous code to reproduce our experiments is available at \\url{https://anon-github.automl.cc/r/is_mamba_capable_of_in_context_learning-7C49/README.md}.}\n}",
+        "author": "Riccardo Grazzi;Julien Niklas Siems;Simon Schrodi;Thomas Brox;Frank Hutter",
+        "abstract": "The surprising generalization capabilities of foundation models have been enabled by in-context learning (ICL), a new variant of meta-learning that denotes the learned ability to solve tasks during a neural network  forward pass, exploiting contextual information provided as input to the model. This useful ability emerges as a side product of the foundation model's massive pretraining. While transformer models are currently the state of the art in ICL, this work provides empirical evidence that Mamba, a newly proposed state space model which scales better  than transformers w.r.t.\\@ the input sequence length, has similar ICL capabilities. We evaluated Mamba on tasks involving simple function approximation as well as more complex natural language processing problems. Our results demonstrate that, across both categories of tasks, Mamba closely matches the performance of transformer models for ICL. Further analysis reveals that, like transformers, Mamba appears to solve ICL problems by incrementally optimizing its internal representations. Overall, our work suggests that Mamba can be an efficient alternative to transformers for ICL tasks involving long input sequences. This is an exciting finding in meta-learning and may also enable generalizations of in-context learned AutoML algorithms (like TabPFN or Optformer) to long input sequences. The anonymous code to reproduce our experiments is available [here](https://anon-github.automl.cc/r/is_mamba_capable_of_in_context_learning-7C49/README.md).",
+        "bibtex": "@inproceedings{\nanonymous2024is,\ntitle={Is Mamba Capable of In-Context Learning?},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=rJhOG0P8nr}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/grazzi24a/grazzi24a.pdf",
         "supp": "",
         "pdf_size": 2276948,
@@ -377,15 +892,89 @@
         "aff_campus_unique_index": "0",
         "aff_campus_unique": "Genoa;",
         "aff_country_unique_index": "0;1;1;1;1",
-        "aff_country_unique": "Italy;Germany"
+        "aff_country_unique": "Italy;Germany",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "fG3t;FWoA;h7nq;1EJB",
+        "rating": "6;7;7;8",
+        "rating_avg": [
+            7.0,
+            0.7071067811865476
+        ],
+        "confidence": "4;5;3;3",
+        "confidence_avg": [
+            3.75,
+            0.82915619758885
+        ],
+        "clarity": "2;3;3;3",
+        "clarity_avg": [
+            2.75,
+            0.4330127018922193
+        ],
+        "quality": "2;4;3;2",
+        "quality_avg": [
+            2.75,
+            0.82915619758885
+        ],
+        "impact": "3;3;3;3",
+        "impact_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "78;66;19;40",
+        "wc_summary_avg": [
+            50.75,
+            22.90605815062906
+        ],
+        "wc_contributions": "54;40;27;111",
+        "wc_contributions_avg": [
+            58.0,
+            32.05464084964921
+        ],
+        "wc_technical_quality": "111;11;31;55",
+        "wc_technical_quality_avg": [
+            52.0,
+            37.456641600656084
+        ],
+        "wc_impact": "35;31;42;83",
+        "wc_impact_avg": [
+            47.75,
+            20.72890493972125
+        ],
+        "wc_requested_changes": "47;36;2;8",
+        "wc_requested_changes_avg": [
+            23.25,
+            18.779976038323372
+        ],
+        "wc_clarity": "213;32;6;18",
+        "wc_clarity_avg": [
+            67.25,
+            84.65038393297458
+        ],
+        "wc_body": "39;52;90;65",
+        "wc_body_avg": [
+            61.5,
+            18.848076824970764
+        ],
+        "wc_review": "577;268;217;380",
+        "wc_review_avg": [
+            360.5,
+            138.20365407614952
+        ],
+        "openreview": "https://openreview.net/forum?id=rJhOG0P8nr",
+        "paper_id": "or:rJhOG0P8nr",
+        "authorids": "~Riccardo_Grazzi2;~Julien_Niklas_Siems1;~Simon_Schrodi1;~Thomas_Brox1;~Frank_Hutter1",
+        "keywords": "In-Context Learning;ICL;Mamba;S4;Transformer;State space models;meta-learning",
+        "submission_number": 16,
+        "tldr": "This study demonstrates that Mamba, a structured state space model, matches transformer performance in in-context learning across various tasks, suggesting its potential as an efficient alternative for processing longer sequences."
     },
     {
-        "id": "54818908f8",
+        "id": "Nr1BYwtxMj",
         "title": "Sequence Alignment-based Similarity Metric in Evolutionary Neural Architecture Search",
         "site": "https://proceedings.mlr.press/v256/pava24a.html",
-        "author": "Mateo Avila Pava; Ren\u00e9 Groh; Andreas M Kist",
+        "author": "Mateo Avila Pava;Ren\u00e9 Groh;Andreas M Kist",
         "abstract": "Neural Architecture Search (NAS) has emerged as a powerful method for automating the design of deep neural networks across diverse applications, with evolutionary optimization showing particular promise in addressing its intricate demands. However, the effectiveness of this approach highly depends on balancing exploration and exploitation, ensuring that the search does not prematurely converge to suboptimal solutions while still achieving near-optimal outcomes. This paper addresses this challenge by proposing a novel similarity metric inspired by global sequence alignment from biology. Unlike most of the existing methods that require pre-trained models for comparison, our metric operates directly on neural network architectures within the defined search space, eliminating the need for model training. We outline the computation of the normalized similarity metric and demonstrate its application in quantifying diversity within populations in evolutionary NAS. Experimental results conducted on popular datasets for image classification, such as CIFAR-10, CIFAR-100, and ImageNet16-120, show the effectiveness of our approach in guiding diversity based on our suggested control function. Additionally, we highlight the usefulness of our similarity metric in comparing individuals to identify advantageous or disadvantageous architectural design choices. The code is available at \\url{https://anon-github.automl.cc/r/evonas_similarity_metric-1BD3/}.",
-        "bibtex": "@InProceedings{pmlr-v256-pava24a,\n  title = \t {Sequence Alignment-based Similarity Metric in Evolutionary Neural Architecture Search},\n  author =       {Pava, Mateo Avila and Groh, Ren\\'e and Kist, Andreas M},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {8/1--21},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/pava24a/pava24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/pava24a.html},\n  abstract = \t {Neural Architecture Search (NAS) has emerged as a powerful method for automating the design of deep neural networks across diverse applications, with evolutionary optimization showing particular promise in addressing its intricate demands. However, the effectiveness of this approach highly depends on balancing exploration and exploitation, ensuring that the search does not prematurely converge to suboptimal solutions while still achieving near-optimal outcomes. This paper addresses this challenge by proposing a novel similarity metric inspired by global sequence alignment from biology. Unlike most of the existing methods that require pre-trained models for comparison, our metric operates directly on neural network architectures within the defined search space, eliminating the need for model training. We outline the computation of the normalized similarity metric and demonstrate its application in quantifying diversity within populations in evolutionary NAS. Experimental results conducted on popular datasets for image classification, such as CIFAR-10, CIFAR-100, and ImageNet16-120, show the effectiveness of our approach in guiding diversity based on our suggested control function. Additionally, we highlight the usefulness of our similarity metric in comparing individuals to identify advantageous or disadvantageous architectural design choices. The code is available at \\url{https://anon-github.automl.cc/r/evonas_similarity_metric-1BD3/}.}\n}",
+        "bibtex": "@inproceedings{\nanonymous2024sequence,\ntitle={Sequence Alignment-based Similarity Metric in Evolutionary Neural Architecture Search},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=Nr1BYwtxMj}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/pava24a/pava24a.pdf",
         "supp": "",
         "pdf_size": 4751750,
@@ -399,15 +988,89 @@
         "project": "",
         "author_num": 3,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "DuGc;nJ9p;LrUe;NV25",
+        "rating": "6;7;7;7",
+        "rating_avg": [
+            6.75,
+            0.4330127018922193
+        ],
+        "confidence": "4;3;4;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "clarity": "3;3;4;3",
+        "clarity_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "quality": "1;4;4;3",
+        "quality_avg": [
+            3.0,
+            1.224744871391589
+        ],
+        "impact": "2;3;4;3",
+        "impact_avg": [
+            3.0,
+            0.7071067811865476
+        ],
+        "wc_summary": "95;41;58;109",
+        "wc_summary_avg": [
+            75.75,
+            27.380421837510102
+        ],
+        "wc_contributions": "50;110;97;209",
+        "wc_contributions_avg": [
+            116.5,
+            57.88134414472422
+        ],
+        "wc_technical_quality": "132;15;21;387",
+        "wc_technical_quality_avg": [
+            138.75,
+            150.70894963471812
+        ],
+        "wc_impact": "53;73;45;52",
+        "wc_impact_avg": [
+            55.75,
+            10.425329730996522
+        ],
+        "wc_requested_changes": "8;33;30;251",
+        "wc_requested_changes_avg": [
+            80.5,
+            98.91031291023197
+        ],
+        "wc_clarity": "55;102;41;307",
+        "wc_clarity_avg": [
+            126.25,
+            106.77400198550207
+        ],
+        "wc_body": "228;199;121;322",
+        "wc_body_avg": [
+            217.5,
+            71.91140382442829
+        ],
+        "wc_review": "621;573;413;1637",
+        "wc_review_avg": [
+            811.0,
+            483.0693531988963
+        ],
+        "openreview": "https://openreview.net/forum?id=Nr1BYwtxMj",
+        "paper_id": "or:Nr1BYwtxMj",
+        "authorids": "~Mateo_Avila_Pava1;~Ren\u00e9_Groh1;~Andreas_M_Kist1",
+        "keywords": "Evolutionary NAS;Similarity Metric;Diversity Control",
+        "submission_number": 37,
+        "tldr": "Our paper presents a novel similarity metric based on sequence alignment to control diversity (exploration vs. exploitation) in evolutionary neural architecture search."
     },
     {
-        "id": "74da733c8c",
+        "id": "hRqiQ2i5ps",
         "title": "Speeding up NAS with Adaptive Subset Selection",
         "site": "https://proceedings.mlr.press/v256/c24a.html",
-        "author": "Vishak Prasad C; Colin White; Sibasis Nayak; Paarth Jain; Aziz Shameem; Prateek Garg; Ganesh Ramakrishnan",
-        "abstract": "A majority of recent developments in neural architecture search (NAS) have been aimed at decreasing the computational cost of various techniques without affecting their final performance. Towards this goal, several low-fidelity and performance prediction methods have been considered, including those that train only on subsets of the training data. In this work, we present an adaptive subset selection approach to NAS and present it as complementary to state-of-the-art NAS approaches. We uncover a natural connection between one-shot NAS algorithms and adaptive subset selection and devise an algorithm that makes use of state-of-the-art techniques from both areas. We use these techniques to substantially reduce the runtime of DARTS-PT (a leading one-shot NAS algorithm), as well as BOHB and DEHB (leading multi-fidelity optimization algorithms), with minimal sacrifice to accuracy. In experiments, we find architectures on CIFAR-10 that give 5% increase in performance over DARTS-PT while reducing the time required by more than 8 times. Our results are consistent across multiple datasets, and towards full reproducibility, we release all our code at \\url{https://anonymous.4open.science/r/SubsetSelection_NAS-87B3}.",
-        "bibtex": "@InProceedings{pmlr-v256-c24a,\n  title = \t {Speeding up NAS with Adaptive Subset Selection},\n  author =       {C, Vishak Prasad and White, Colin and Nayak, Sibasis and Jain, Paarth and Shameem, Aziz and Garg, Prateek and Ramakrishnan, Ganesh},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {3/1--23},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/c24a/c24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/c24a.html},\n  abstract = \t {A majority of recent developments in neural architecture search (NAS) have been aimed at decreasing the computational cost of various techniques without affecting their final performance. Towards this goal, several low-fidelity and performance prediction methods have been considered, including those that train only on subsets of the training data. In this work, we present an adaptive subset selection approach to NAS and present it as complementary to state-of-the-art NAS approaches. We uncover a natural connection between one-shot NAS algorithms and adaptive subset selection and devise an algorithm that makes use of state-of-the-art techniques from both areas. We use these techniques to substantially reduce the runtime of DARTS-PT (a leading one-shot NAS algorithm), as well as BOHB and DEHB (leading multi-fidelity optimization algorithms), with minimal sacrifice to accuracy. In experiments, we find architectures on CIFAR-10 that give 5% increase in performance over DARTS-PT while reducing the time required by more than 8 times. Our results are consistent across multiple datasets, and towards full reproducibility, we release all our code at \\url{https://anonymous.4open.science/r/SubsetSelection_NAS-87B3}.}\n}",
+        "author": "Vishak Prasad C;Colin White;Sibasis Nayak;Paarth Jain;Aziz Shameem;Prateek Garg;Ganesh Ramakrishnan",
+        "abstract": "A majority of recent developments in neural architecture search (NAS) have been aimed at decreasing the computational cost of various techniques without affecting their final performance. Towards this goal, several low-fidelity and performance prediction methods have been considered, including those that train only on subsets of the training data. In this work, we present an adaptive subset selection approach to NAS and present it as complementary to state-of-the-art NAS approaches. We uncover a natural connection between one-shot NAS algorithms and adaptive subset selection and devise an algorithm that makes use of state-of-the-art techniques from both areas. We use these techniques to substantially reduce the runtime of DARTS-PT (a leading one-shot NAS algorithm), as well as BOHB and DEHB (leading multi-fidelity optimization algorithms), with minimal sacrifice to accuracy. In experiments, we find architectures on CIFAR-10 that give 5\\% increase in performance over DARTS-PT while reducing the time required by more than 8 times. Our results are consistent across multiple datasets, and towards full reproducibility, we release all our code at \\url{https://anonymous.4open.science/r/SubsetSelection_NAS-87B3}",
+        "bibtex": "@inproceedings{\nanonymous2024speeding,\ntitle={Speeding up {NAS} with Adaptive Subset Selection},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=hRqiQ2i5ps}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/c24a/c24a.pdf",
         "supp": "",
         "pdf_size": 570974,
@@ -421,7 +1084,80 @@
         "project": "",
         "author_num": 7,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "vm7G;esJ4;BkQR;FWiR",
+        "rating": "4;6;6;8",
+        "rating_avg": [
+            6.0,
+            1.4142135623730951
+        ],
+        "confidence": "3;2;2;3",
+        "confidence_avg": [
+            2.5,
+            0.5
+        ],
+        "clarity": "4;3;2;3",
+        "clarity_avg": [
+            3.0,
+            0.7071067811865476
+        ],
+        "quality": "1;4;4;4",
+        "quality_avg": [
+            3.25,
+            1.299038105676658
+        ],
+        "impact": "3;3;4;4",
+        "impact_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "30;99;24;21",
+        "wc_summary_avg": [
+            43.5,
+            32.20636583037583
+        ],
+        "wc_contributions": "35;125;64;21",
+        "wc_contributions_avg": [
+            61.25,
+            39.93979844716295
+        ],
+        "wc_technical_quality": "136;38;47;8",
+        "wc_technical_quality_avg": [
+            57.25,
+            47.704166484700266
+        ],
+        "wc_impact": "12;57;23;19",
+        "wc_impact_avg": [
+            27.75,
+            17.340343133859836
+        ],
+        "wc_requested_changes": "15;40;15;1",
+        "wc_requested_changes_avg": [
+            17.75,
+            14.060138690638865
+        ],
+        "wc_clarity": "123;5;103;170",
+        "wc_clarity_avg": [
+            100.25,
+            60.13058705850127
+        ],
+        "wc_body": "115;64;138;181",
+        "wc_body_avg": [
+            124.5,
+            42.20485754033533
+        ],
+        "wc_review": "466;428;414;421",
+        "wc_review_avg": [
+            432.25,
+            20.104414938017968
+        ],
+        "openreview": "https://openreview.net/forum?id=hRqiQ2i5ps",
+        "paper_id": "or:hRqiQ2i5ps",
+        "authorids": "~Vishak_Prasad_C1;~Colin_White1;~Sibasis_Nayak1;~Paarth_Jain1;~Aziz_Shameem1;~Prateek_Garg3;~Ganesh_Ramakrishnan1",
+        "keywords": "Neural Architecture Search;Subset Selection;Optimisation",
+        "submission_number": 3
     },
     {
         "id": "d8f00a7053",
@@ -455,12 +1191,12 @@
         "aff_country_unique": "Germany;United States"
     },
     {
-        "id": "64b0f09925",
+        "id": "4LkaPSHUQQ",
         "title": "Training and Cross-Validating Machine Learning Pipelines with Limited Memory",
         "site": "https://proceedings.mlr.press/v256/hirzel24a.html",
-        "author": "Martin Hirzel; Kiran Kate; Louis Mandel; Avraham Shinnar",
+        "author": "Martin Hirzel;Kiran Kate;Louis Mandel;Avraham Shinnar",
         "abstract": "While automated machine learning (AutoML) can save human labor in finding well-performing pipelines, it often suffers from two problems: overfitting and using excessive resources.  Unfortunately, the solutions are often at odds: cross-validation helps reduce overfitting at the expense of more resources; conversely, preprocessing on a separate compute cluster and then cross-validating only the final predictor saves resources at the expense of more overfitting.  This paper shows how to train and cross-validate entire pipelines on a single moderate machine with limited memory by using monoids, which are associative, thus providing a flexible way for handling large data one batch at a time.  To facilitate AutoML, our approach is designed to support the common sklearn APIs used by many AutoML systems for pipelines, training, cross-validation, and several operators.  Abstracted behind those APIs, our approach uses task graphs to extend the benefits of monoids from operators to pipelines, and provides a multi-backend implementation.  Overall, our approach lets users train and cross-validate pipelines on simple and inexpensive compute infrastructure.",
-        "bibtex": "@InProceedings{pmlr-v256-hirzel24a,\n  title = \t {Training and Cross-Validating Machine Learning Pipelines with Limited Memory},\n  author =       {Hirzel, Martin and Kate, Kiran and Mandel, Louis and Shinnar, Avraham},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {13/1--25},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/hirzel24a/hirzel24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/hirzel24a.html},\n  abstract = \t {While automated machine learning (AutoML) can save human labor in finding well-performing pipelines, it often suffers from two problems: overfitting and using excessive resources.  Unfortunately, the solutions are often at odds: cross-validation helps reduce overfitting at the expense of more resources; conversely, preprocessing on a separate compute cluster and then cross-validating only the final predictor saves resources at the expense of more overfitting.  This paper shows how to train and cross-validate entire pipelines on a single moderate machine with limited memory by using monoids, which are associative, thus providing a flexible way for handling large data one batch at a time.  To facilitate AutoML, our approach is designed to support the common sklearn APIs used by many AutoML systems for pipelines, training, cross-validation, and several operators.  Abstracted behind those APIs, our approach uses task graphs to extend the benefits of monoids from operators to pipelines, and provides a multi-backend implementation.  Overall, our approach lets users train and cross-validate pipelines on simple and inexpensive compute infrastructure.}\n}",
+        "bibtex": "@inproceedings{\nanonymous2024training,\ntitle={Training and Cross-Validating Machine Learning Pipelines with Limited Memory},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=4LkaPSHUQQ}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/hirzel24a/hirzel24a.pdf",
         "supp": "",
         "pdf_size": 2468958,
@@ -474,15 +1210,89 @@
         "project": "",
         "author_num": 4,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "ZRYr;wMqp;LxCE",
+        "rating": "7;8;8",
+        "rating_avg": [
+            7.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "clarity": "2;3;4",
+        "clarity_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "quality": "3;2;3",
+        "quality_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "impact": "2;3;3",
+        "impact_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "19;64;94",
+        "wc_summary_avg": [
+            59.0,
+            30.822070014844883
+        ],
+        "wc_contributions": "68;63;81",
+        "wc_contributions_avg": [
+            70.66666666666667,
+            7.586537784494028
+        ],
+        "wc_technical_quality": "25;767;44",
+        "wc_technical_quality_avg": [
+            278.6666666666667,
+            345.3909218391371
+        ],
+        "wc_impact": "46;46;42",
+        "wc_impact_avg": [
+            44.666666666666664,
+            1.8856180831641267
+        ],
+        "wc_requested_changes": "37;28;49",
+        "wc_requested_changes_avg": [
+            38.0,
+            8.602325267042627
+        ],
+        "wc_clarity": "59;267;39",
+        "wc_clarity_avg": [
+            121.66666666666667,
+            103.09003616041443
+        ],
+        "wc_body": "46;84;144",
+        "wc_body_avg": [
+            91.33333333333333,
+            40.342974054419386
+        ],
+        "wc_review": "300;1319;493",
+        "wc_review_avg": [
+            704.0,
+            441.95097767361784
+        ],
+        "openreview": "https://openreview.net/forum?id=4LkaPSHUQQ",
+        "paper_id": "or:4LkaPSHUQQ",
+        "authorids": "~Martin_Hirzel1;~Kiran_Kate1;~Louis_Mandel1;~Avraham_Shinnar1",
+        "keywords": "cross-validation;machine learning;monoids;pipelines;batching;limited memory",
+        "submission_number": 24,
+        "tldr": "This paper enables training and cross-validating pipelines on large data in batches by using monoids."
     },
     {
-        "id": "4d1e3ce16b",
+        "id": "4klsxqPerv",
         "title": "Weight-Entanglement Meets Gradient-Based Neural Architecture Search",
         "site": "https://proceedings.mlr.press/v256/sukthanker24a.html",
-        "author": "Rhea Sanjay Sukthanker; Arjun Krishnakumar; Mahmoud Safari; Frank Hutter",
-        "abstract": "Weight sharing is a fundamental concept in neural architecture search (NAS), enabling gradient-based methods to explore cell-based architectural spaces significantly faster than traditional blackbox approaches. In parallel, weight entanglement has emerged as a technique for more intricate parameter sharing amongst macro-architectural spaces. Since weight-entanglement is not directly compatible with gradient-based NAS methods, these  two paradigms have largely developed independently in parallel sub-communities. This paper aims to bridge the gap between these sub-communities by proposing a novel scheme to adapt gradient-based methods for weight-entangled spaces. This enables us to conduct an in-depth comparative assessment and analysis of the performance of gradient-based NAS in weight-entangled search spaces. Our findings reveal that this integration of weight-entanglement and gradient-based NAS brings forth the various benefits of gradient-based methods, while preserving the memory efficiency of weight-entangled spaces. The code for our work is openly accessible at \\url{https://anon-github.automl.cc/r/TangleNAS-5BA5}.",
-        "bibtex": "@InProceedings{pmlr-v256-sukthanker24a,\n  title = \t {Weight-Entanglement Meets Gradient-Based Neural Architecture Search},\n  author =       {Sukthanker, Rhea Sanjay and Krishnakumar, Arjun and Safari, Mahmoud and Hutter, Frank},\n  booktitle = \t {Proceedings of the Third International Conference on Automated Machine Learning},\n  pages = \t {12/1--25},\n  year = \t {2024},\n  editor = \t {Eggensperger, Katharina and Garnett, Roman and Vanschoren, Joaquin and Lindauer, Marius and Gardner, Jacob R.},\n  volume = \t {256},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {09--12 Sep},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v256/main/assets/sukthanker24a/sukthanker24a.pdf},\n  url = \t {https://proceedings.mlr.press/v256/sukthanker24a.html},\n  abstract = \t {Weight sharing is a fundamental concept in neural architecture search (NAS), enabling gradient-based methods to explore cell-based architectural spaces significantly faster than traditional blackbox approaches. In parallel, weight entanglement has emerged as a technique for more intricate parameter sharing amongst macro-architectural spaces. Since weight-entanglement is not directly compatible with gradient-based NAS methods, these  two paradigms have largely developed independently in parallel sub-communities. This paper aims to bridge the gap between these sub-communities by proposing a novel scheme to adapt gradient-based methods for weight-entangled spaces. This enables us to conduct an in-depth comparative assessment and analysis of the performance of gradient-based NAS in weight-entangled search spaces. Our findings reveal that this integration of weight-entanglement and gradient-based NAS brings forth the various benefits of gradient-based methods, while preserving the memory efficiency of weight-entangled spaces. The code for our work is openly accessible at \\url{https://anon-github.automl.cc/r/TangleNAS-5BA5}.}\n}",
+        "author": "Rhea Sanjay Sukthanker;Arjun Krishnakumar;Mahmoud Safari;Frank Hutter",
+        "abstract": "Weight sharing is a fundamental concept in neural architecture search (NAS), enabling gradient-based methods to explore cell-based architectural spaces significantly faster than traditional blackbox approaches. In parallel, weight entanglement has emerged as a technique for more intricate parameter sharing amongst macro-architectural spaces. Since weight-entanglement is not directly compatible with gradient-based NAS methods, these  two paradigms have largely developed independently in parallel sub-communities. This paper aims to bridge the gap between these sub-communities by proposing a novel scheme to adapt gradient-based methods for weight-entangled spaces. This enables us to conduct an in-depth comparative assessment and analysis of the performance of gradient-based NAS in weight-entangled search spaces. Our findings reveal that this integration of weight-entanglement and gradient-based NAS brings forth the various benefits of gradient-based methods, while preserving the memory efficiency of weight-entangled spaces. The code for our work is openly accessible at https://anon-github.automl.cc/r/TangleNAS-5BA5.",
+        "bibtex": "@inproceedings{\nanonymous2024weightentanglement,\ntitle={Weight-Entanglement Meets Gradient-Based Neural Architecture Search},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=4klsxqPerv}\n}",
         "pdf": "https://raw.githubusercontent.com/mlresearch/v256/main/assets/sukthanker24a/sukthanker24a.pdf",
         "supp": "",
         "pdf_size": 1154842,
@@ -505,6 +1315,233 @@
         "aff_campus_unique_index": "1;1;1;1",
         "aff_campus_unique": ";T\u00fcbingen",
         "aff_country_unique_index": "0+0;0+0;0+0;0+0",
-        "aff_country_unique": "Germany"
+        "aff_country_unique": "Germany",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "3qdv;EcSa;77fw;9Dtf",
+        "rating": "7;7;7;8",
+        "rating_avg": [
+            7.25,
+            0.4330127018922193
+        ],
+        "confidence": "5;3;3;4",
+        "confidence_avg": [
+            3.75,
+            0.82915619758885
+        ],
+        "clarity": "4;4;2;4",
+        "clarity_avg": [
+            3.5,
+            0.8660254037844386
+        ],
+        "quality": "4;4;3;3",
+        "quality_avg": [
+            3.5,
+            0.5
+        ],
+        "impact": "2;3;2;3",
+        "impact_avg": [
+            2.5,
+            0.5
+        ],
+        "wc_summary": "74;34;6;11",
+        "wc_summary_avg": [
+            31.25,
+            26.845623479442605
+        ],
+        "wc_contributions": "93;83;50;41",
+        "wc_contributions_avg": [
+            66.75,
+            21.775846711436962
+        ],
+        "wc_technical_quality": "90;49;121;9",
+        "wc_technical_quality_avg": [
+            67.25,
+            42.22780482099442
+        ],
+        "wc_impact": "57;54;69;11",
+        "wc_impact_avg": [
+            47.75,
+            21.947380253688593
+        ],
+        "wc_requested_changes": "64;5;6;15",
+        "wc_requested_changes_avg": [
+            22.5,
+            24.27447218787671
+        ],
+        "wc_clarity": "5;5;266;43",
+        "wc_clarity_avg": [
+            79.75,
+            108.6447766807038
+        ],
+        "wc_body": "420;125;96;28",
+        "wc_body_avg": [
+            167.25,
+            150.11224966670775
+        ],
+        "wc_review": "803;355;614;158",
+        "wc_review_avg": [
+            482.5,
+            245.74834689169325
+        ],
+        "openreview": "https://openreview.net/forum?id=4klsxqPerv",
+        "paper_id": "or:4klsxqPerv",
+        "authorids": "~Rhea_Sanjay_Sukthanker3;~Arjun_Krishnakumar1;~Mahmoud_Safari1;~Frank_Hutter1",
+        "keywords": "Neural Architecture Search;Gradient-based;Efficiency",
+        "submission_number": 2,
+        "tldr": "Studying weight entanglement for efficient gradient based neural architecture search"
+    },
+    {
+        "id": "D8IFbV2rTP",
+        "title": "Don't Waste Your Time: Early Stopping Cross-Validation",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=D8IFbV2rTP",
+        "review_value_format": "nullable-v1",
+        "reviewers": "EQKK;XTUD;4SE8;Pk7G",
+        "rating": "7;8;8;9",
+        "rating_avg": [
+            8.0,
+            0.7071067811865476
+        ],
+        "confidence": "4;4;3;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "clarity": "3;4;4;3",
+        "clarity_avg": [
+            3.5,
+            0.5
+        ],
+        "quality": "2;3;3;4",
+        "quality_avg": [
+            3.0,
+            0.7071067811865476
+        ],
+        "impact": "3;3;3;4",
+        "impact_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "wc_summary": "32;51;52;62",
+        "wc_summary_avg": [
+            49.25,
+            10.848386976873567
+        ],
+        "wc_contributions": "67;95;109;152",
+        "wc_contributions_avg": [
+            105.75,
+            30.686927184063247
+        ],
+        "wc_technical_quality": "239;15;104;34",
+        "wc_technical_quality_avg": [
+            98.0,
+            87.89482351083026
+        ],
+        "wc_impact": "49;104;15;35",
+        "wc_impact_avg": [
+            50.75,
+            33.03312731183652
+        ],
+        "wc_requested_changes": "42;40;37;9",
+        "wc_requested_changes_avg": [
+            32.0,
+            13.397761006974262
+        ],
+        "wc_clarity": "43;8;10;354",
+        "wc_clarity_avg": [
+            103.75,
+            145.14884601676997
+        ],
+        "wc_body": "69;145;141;50",
+        "wc_body_avg": [
+            101.25,
+            42.310607417053234
+        ],
+        "wc_review": "541;458;468;696",
+        "wc_review_avg": [
+            540.75,
+            95.1876436308831
+        ],
+        "openreview": "https://openreview.net/forum?id=D8IFbV2rTP",
+        "paper_id": "or:D8IFbV2rTP",
+        "author": "Edward Bergman;Lennart Purucker;Frank Hutter",
+        "authorids": "~Edward_Bergman1;~Lennart_Purucker1;~Frank_Hutter1",
+        "abstract": "State-of-the-art automated machine learning systems for tabular data often employ cross-validation; ensuring that measured performances generalize to unseen data, or that subsequent ensembling does not overfit. However, using k-fold cross-validation instead of holdout validation drastically increases the computational cost of validating a single configuration. While ensuring better generalization and, by extension, better performance, the additional cost is often prohibitive for effective model selection within a time budget. We aim to make model selection with cross-validation more effective. Therefore, we study early stopping the process of cross-validation during model selection. We investigate the impact of early stopping on random search for two algorithms, MLP and random forest,  across 36 classification datasets. We further analyze the impact of the number of folds by considering 3-, 5-, and 10-folds. In addition, we ablate the impact of early stopping on Bayesian optimization and also repeated cross-validation. Our exploratory study shows that even a simple-to-understand and easy-to-implement method consistently allows model selection to converge faster; in ~94% of all datasets, on average by 214%. Moreover, stopping cross-validation enables model selection to explore the search space more exhaustively by considering +167% configurations on average, while also obtaining better overall performance.",
+        "keywords": "AutoML;Model Selection;HPO;Cross-Validation;Early Stopping;Bayesian Optimization;Overfitting",
+        "submission_number": 25,
+        "bibtex": "@inproceedings{\nanonymous2024dont,\ntitle={Don't Waste Your Time: Early Stopping Cross-Validation},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=D8IFbV2rTP}\n}",
+        "tldr": "More effective model selection through early stopping cross-validation."
+    },
+    {
+        "id": "F853I5BU1F",
+        "title": "Investigating the Impact of Hard and Easy Samples on Generalization Reveals In-class Data Imbalance",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=F853I5BU1F",
+        "review_value_format": "nullable-v1",
+        "reviewers": "",
+        "openreview": "https://openreview.net/forum?id=F853I5BU1F",
+        "paper_id": "or:F853I5BU1F",
+        "abstract": "In the AutoML domain, test accuracy is heralded as the quintessential metric for evaluating model efficacy, underpinning a wide array of applications from neural architecture search to hyperparameter optimization. However, the reliability of test accuracy as the primary performance metric has been called into question, notably through research highlighting how label noise can obscure the true ranking of state-of-the-art models. We venture beyond, along another perspective where the existence of hard samples within datasets casts further doubt on the generalization capabilities inferred from test accuracy alone. Our investigation reveals that the distribution of hard samples between training and test sets affects the difficulty levels of those sets, thereby influencing the perceived generalization capability of models. We unveil two distinct generalization pathways\u2014toward easy and hard samples\u2014highlighting the complexity of achieving balanced model evaluation. Finally, we propose a benchmark for comparing hard sample identification methods, facilitating the advancement of more nuanced approaches in this area. Our primary goal is not to propose a definitive solution but to highlight the limitations of relying primarily on test accuracy as an evaluation metric, by introducing the \\textit{in-class data imbalance problem}. By doing so, we aim to stimulate a critical discussion within the research community and open new avenues for research that consider a broader spectrum of model evaluation criteria. The anonymous code is available at \\url{https://anon-github.automl.cc/r/CurvBIM-6864}",
+        "keywords": "Hard samples;Data Imbalance;Generalization",
+        "submission_number": 26,
+        "bibtex": "@inproceedings{\nanonymous2024investigating,\ntitle={Investigating the Impact of Hard and Easy Samples on Generalization Reveals In-class Data Imbalance},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=F853I5BU1F}\n}"
+    },
+    {
+        "id": "Ir3DPlQUAy",
+        "title": "Automated Federated Learning via Informed Pruning",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Ir3DPlQUAy",
+        "review_value_format": "nullable-v1",
+        "reviewers": "",
+        "openreview": "https://openreview.net/forum?id=Ir3DPlQUAy",
+        "paper_id": "or:Ir3DPlQUAy",
+        "abstract": "Federated learning (FL) represents a pivotal shift in machine learning (ML) as it enables collaborative training of local ML models coordinated by a central aggregator, all without the need to exchange local data. However, its application on edge devices is hindered by limited computational capabilities and data communication challenges, compounded by the inherent complexity of Deep Learning (DL) models.  Model pruning is identified as a key technique for compressing DL models on devices with limited resources. Nonetheless, conventional pruning techniques typically rely on manually crafted heuristics and demand human expertise to achieve a balance between model size, speed, and accuracy, often resulting in sub-optimal solutions. \n\nIn this study, we introduce an automated federated learning approach utilizing informed pruning, called AutoFLIP, which dynamically prunes and compresses DL models within both the local clients and the global server. It leverages a federated loss exploration phase to investigate model gradient behavior across diverse datasets and losses, providing insights into parameter significance. Our experiments showcase notable enhancements in scenarios with strong non-IID data, underscoring AutoFLIP's capacity to tackle computational constraints and achieve superior global convergence.",
+        "keywords": "AutoML;Federated Learning;Deep Neural Networks;Model Compression",
+        "submission_number": 28,
+        "bibtex": "@inproceedings{\nanonymous2024automated,\ntitle={Automated Federated Learning via Informed Pruning},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=Ir3DPlQUAy}\n}",
+        "tldr": "We introduce AutoFLIP, an automatic informed pruning strategy for federated learning."
+    },
+    {
+        "id": "k1xrK8l3d2",
+        "title": "Hyperparameter Optimization via Interacting with Probabilistic Circuits",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=k1xrK8l3d2",
+        "review_value_format": "nullable-v1",
+        "reviewers": "",
+        "openreview": "https://openreview.net/forum?id=k1xrK8l3d2",
+        "paper_id": "or:k1xrK8l3d2",
+        "author": "Jonas Seng;Fabrizio Ventola;Zhongjie Yu;Kristian Kersting",
+        "authorids": "~Jonas_Seng1;~Fabrizio_Ventola1;~Zhongjie_Yu2;~Kristian_Kersting1",
+        "abstract": "Despite the growing interest in designing truly interactive hyperparameter optimization (HPO) methods, to date, only a few allow to include feedback from experts. However, these methods add friction to the interactive process, rigidly requiring to fully specify the expert input as prior distribution ex ante and often imposing additional constraints on the optimization framework. This hinders the flexible incorporation of expertise and valuable knowledge of domain experts, which might provide partial feedback at any time during optimization. To overcome these limitations, we introduce a novel Bayesian optimization approach leveraging tractable probabilistic models named probabilistic circuits (PCs) as surrogate model. PCs encode a tractable joint distribution over the hybrid hyperparameter space and enable exact conditional inference and sampling, allowing users to provide valuable insights interactively and generate configurations adhering to their feedback. We demonstrate the benefits of the resulting interactive HPO through an extensive empirical evaluation of diverse benchmarks, including the challenging setting of neural architecture search.",
+        "keywords": "hyperparameter optimization;model-based optimization;tractable probabilistic modeling",
+        "submission_number": 12,
+        "bibtex": "@inproceedings{\nanonymous2024hyperparameter,\ntitle={Hyperparameter Optimization via Interacting with Probabilistic Circuits},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=k1xrK8l3d2}\n}"
+    },
+    {
+        "id": "tAgrza91RA",
+        "title": "AutoCD: Automated Machine Learning for Causal Discovery Algorithms",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=tAgrza91RA",
+        "review_value_format": "nullable-v1",
+        "reviewers": "",
+        "openreview": "https://openreview.net/forum?id=tAgrza91RA",
+        "paper_id": "or:tAgrza91RA",
+        "author": "Gerlise Chan;Tom Claassen;Holger Hoos;Tom Heskes;Mitra Baratchi",
+        "authorids": "~Gerlise_Chan1;~Tom_Claassen1;~Holger_Hoos1;~Tom_Heskes1;~Mitra_Baratchi1",
+        "abstract": "This paper studies Automated Machine Learning (AutoML) for causal discovery, the process of uncovering cause-and-effect relationships within data. Causal discovery is an unsupervised learning problem, as the target (the underlying ground truth causal model) is typically unknown. Therefore, the loss functions commonly used as an optimisation objective in AutoML systems developed for supervised learning problems are not applicable. We propose AutoCD, the first AutoML system utilising Bayesian optimisation based on a search space of causal discovery algorithms. In designing AutoCD, we study and compare the applicability of two different loss functions and post-hoc correction strategies. Additionally, based on the analysis of the performance of AutoCD, we propose an improved version called AutoCD_PC by warm-starting the search from the PC algorithm. Results from our experiments on datasets simulated from 45 graphical models demonstrate that AutoCD_PC performs better than the baselines by ranking the highest (avg. rank 3.69) compared to the best causal tuning baseline (avg. rank 5.21) and the best fine-tuned individual algorithm (avg. rank 4.36).",
+        "keywords": "Causal discovery;Automated Machine Learning;Causal tuning",
+        "submission_number": 19,
+        "bibtex": "@inproceedings{\nanonymous2024autocd,\ntitle={Auto{CD}: Automated Machine Learning for Causal Discovery Algorithms},\nauthor={Anonymous},\nbooktitle={AutoML 2024 Methods Track},\nyear={2024},\nurl={https://openreview.net/forum?id=tAgrza91RA}\n}"
     }
 ]
