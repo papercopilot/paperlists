@@ -1,0 +1,623 @@
+[
+    {
+        "id": "2cbCcr4fdD",
+        "title": "Act-to-Ground: A Framework for Symbol Grounding in Planning Domains",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=2cbCcr4fdD",
+        "review_value_format": "nullable-v1",
+        "reviewers": "uBMC;cGng;CaWJ",
+        "rating": "5;7;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.9428090415820634
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_review": "514;707;327",
+        "wc_review_avg": [
+            516.0,
+            155.14079626799222
+        ],
+        "openreview": "https://openreview.net/forum?id=2cbCcr4fdD",
+        "paper_id": "or:2cbCcr4fdD"
+    },
+    {
+        "id": "4T8HP1SHOW",
+        "title": "Learning and Reasoning with Model-Grounded Symbolic Artificial Intelligence Systems",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=4T8HP1SHOW",
+        "review_value_format": "nullable-v1",
+        "reviewers": "zLiX;Sbhg;KXaA",
+        "rating": "4;7;8",
+        "rating_avg": [
+            6.333333333333333,
+            1.699673171197595
+        ],
+        "confidence": "4;4;5",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_review": "347;564;479",
+        "wc_review_avg": [
+            463.3333333333333,
+            89.27983472704734
+        ],
+        "openreview": "https://openreview.net/forum?id=4T8HP1SHOW",
+        "paper_id": "or:4T8HP1SHOW"
+    },
+    {
+        "id": "6UnuZcQ2zY",
+        "title": "An evidence-based neuro-symbolic framework for ambiguous image scene classification",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=6UnuZcQ2zY",
+        "review_value_format": "nullable-v1",
+        "reviewers": "ZfUa;t9jP",
+        "rating": "6;6",
+        "rating_avg": [
+            6.0,
+            0.0
+        ],
+        "confidence": "4;3",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_review": "470;245",
+        "wc_review_avg": [
+            357.5,
+            112.5
+        ],
+        "openreview": "https://openreview.net/forum?id=6UnuZcQ2zY",
+        "paper_id": "or:6UnuZcQ2zY"
+    },
+    {
+        "id": "8d7Aj30YF4",
+        "title": "Learning Symbolic Persistent Macro-Actions for POMDP Solving Over Time",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=8d7Aj30YF4",
+        "review_value_format": "nullable-v1",
+        "reviewers": "5iEG;d8P8;pvvT;hvrK",
+        "rating": "3;6;7;8",
+        "rating_avg": [
+            6.0,
+            1.8708286933869707
+        ],
+        "confidence": "4;4;3;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_review": "184;400;361;295",
+        "wc_review_avg": [
+            310.0,
+            81.85658189785352
+        ],
+        "openreview": "https://openreview.net/forum?id=8d7Aj30YF4",
+        "paper_id": "or:8d7Aj30YF4"
+    },
+    {
+        "id": "CePNpwFup1",
+        "title": "MC3G: Model Agnostic Causally Constrained Counterfactual Generation",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=CePNpwFup1",
+        "review_value_format": "nullable-v1",
+        "reviewers": "8ZdH;sKMc;bSc1",
+        "rating": "6;6;6",
+        "rating_avg": [
+            6.0,
+            0.0
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_review": "254;209;313",
+        "wc_review_avg": [
+            258.6666666666667,
+            42.58586098173378
+        ],
+        "openreview": "https://openreview.net/forum?id=CePNpwFup1",
+        "paper_id": "or:CePNpwFup1"
+    },
+    {
+        "id": "Fv8vaQ13Y4",
+        "title": "Distilling KGE black boxes into interpretable NeSy models",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Fv8vaQ13Y4",
+        "review_value_format": "nullable-v1",
+        "reviewers": "SQbb;emDd",
+        "rating": "6;6",
+        "rating_avg": [
+            6.0,
+            0.0
+        ],
+        "confidence": "4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_review": "831;502",
+        "wc_review_avg": [
+            666.5,
+            164.5
+        ],
+        "openreview": "https://openreview.net/forum?id=Fv8vaQ13Y4",
+        "paper_id": "or:Fv8vaQ13Y4"
+    },
+    {
+        "id": "H09CxBms1D",
+        "title": "Neurosymbolic Learning in Structured Probability Spaces: A Case Study",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=H09CxBms1D",
+        "review_value_format": "nullable-v1",
+        "reviewers": "vKw3;1wj7;c7jm",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_review": "105;497;250",
+        "wc_review_avg": [
+            284.0,
+            161.82912799204806
+        ],
+        "openreview": "https://openreview.net/forum?id=H09CxBms1D",
+        "paper_id": "or:H09CxBms1D"
+    },
+    {
+        "id": "I5EPUe0pAB",
+        "title": "Gestalt Vision: A Dataset for Evaluating Gestalt Principles in Visual Perception",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=I5EPUe0pAB",
+        "review_value_format": "nullable-v1",
+        "reviewers": "YuAx;tQeX;qKLT",
+        "rating": "4;7;9",
+        "rating_avg": [
+            6.666666666666667,
+            2.0548046676563256
+        ],
+        "confidence": "5;4;5",
+        "confidence_avg": [
+            4.666666666666667,
+            0.4714045207910317
+        ],
+        "wc_review": "544;418;270",
+        "wc_review_avg": [
+            410.6666666666667,
+            111.98015697236522
+        ],
+        "openreview": "https://openreview.net/forum?id=I5EPUe0pAB",
+        "paper_id": "or:I5EPUe0pAB"
+    },
+    {
+        "id": "JW0bICKKB3",
+        "title": "Towards Explainable Depression Detection: A Neurosymbolic Approach to Uncover Social Media Signals with Generative AI",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=JW0bICKKB3",
+        "review_value_format": "nullable-v1",
+        "reviewers": "fKpZ;7vwQ;ndQp",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_review": "424;429;395",
+        "wc_review_avg": [
+            416.0,
+            14.98888477061141
+        ],
+        "openreview": "https://openreview.net/forum?id=JW0bICKKB3",
+        "paper_id": "or:JW0bICKKB3"
+    },
+    {
+        "id": "MxZZKQfjg5",
+        "title": "Linearithmic Clean-up for Vector-Symbolic Key-Value Memory with Kroneker Rotation Products",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=MxZZKQfjg5",
+        "review_value_format": "nullable-v1",
+        "reviewers": "k8ac;omiv;7guv;6J9d",
+        "rating": "5;6;6;7",
+        "rating_avg": [
+            6.0,
+            0.7071067811865476
+        ],
+        "confidence": "5;2;3;3",
+        "confidence_avg": [
+            3.25,
+            1.0897247358851685
+        ],
+        "wc_review": "380;113;288;624",
+        "wc_review_avg": [
+            351.25,
+            184.37919486753378
+        ],
+        "openreview": "https://openreview.net/forum?id=MxZZKQfjg5",
+        "paper_id": "or:MxZZKQfjg5"
+    },
+    {
+        "id": "NdbjM5ZCor",
+        "title": "Neurosymbolic models based on hybrids of convolutional neural networks and decision trees",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=NdbjM5ZCor",
+        "review_value_format": "nullable-v1",
+        "reviewers": "niq1;PC96;Q6aZ",
+        "rating": "6;7;9",
+        "rating_avg": [
+            7.333333333333333,
+            1.247219128924647
+        ],
+        "confidence": "3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_review": "187;238;251",
+        "wc_review_avg": [
+            225.33333333333334,
+            27.6204433144888
+        ],
+        "openreview": "https://openreview.net/forum?id=NdbjM5ZCor",
+        "paper_id": "or:NdbjM5ZCor"
+    },
+    {
+        "id": "QeoJtLyRsn",
+        "title": "Neural Theorem Proving: Generating and Structuring Proofs for Formal Verification",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=QeoJtLyRsn",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Ur9A;QmfT;pyB9",
+        "rating": "5;6;7",
+        "rating_avg": [
+            6.0,
+            0.816496580927726
+        ],
+        "confidence": "4;2;3",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_review": "383;590;622",
+        "wc_review_avg": [
+            531.6666666666666,
+            105.93184391652755
+        ],
+        "openreview": "https://openreview.net/forum?id=QeoJtLyRsn",
+        "paper_id": "or:QeoJtLyRsn"
+    },
+    {
+        "id": "RUiTmnJrSS",
+        "title": "Ontology-based box embeddings and knowledge graphs for predicting phenotypic traits in Saccharomyces cerevisiae",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=RUiTmnJrSS",
+        "review_value_format": "nullable-v1",
+        "reviewers": "jfVG;CNni",
+        "rating": "7;8",
+        "rating_avg": [
+            7.5,
+            0.5
+        ],
+        "confidence": "4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_review": "546;185",
+        "wc_review_avg": [
+            365.5,
+            180.5
+        ],
+        "openreview": "https://openreview.net/forum?id=RUiTmnJrSS",
+        "paper_id": "or:RUiTmnJrSS"
+    },
+    {
+        "id": "T8XSti6sRj",
+        "title": "Enhancing Large Language Models with Neurosymbolic Reasoning for Multilingual Tasks",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=T8XSti6sRj",
+        "review_value_format": "nullable-v1",
+        "reviewers": "b4PC;1p4P;jXTK",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "4;5;4",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_review": "249;597;415",
+        "wc_review_avg": [
+            420.3333333333333,
+            142.12044969750912
+        ],
+        "openreview": "https://openreview.net/forum?id=T8XSti6sRj",
+        "paper_id": "or:T8XSti6sRj"
+    },
+    {
+        "id": "YZSDHz3Ydb",
+        "title": "A Neurosymbolic Approach to Counterfactual Fairness",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=YZSDHz3Ydb",
+        "review_value_format": "nullable-v1",
+        "reviewers": "9ajW;VqBP;W9kQ",
+        "rating": "4;7;7",
+        "rating_avg": [
+            6.0,
+            1.4142135623730951
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_review": "363;194;582",
+        "wc_review_avg": [
+            379.6666666666667,
+            158.83814263443008
+        ],
+        "openreview": "https://openreview.net/forum?id=YZSDHz3Ydb",
+        "paper_id": "or:YZSDHz3Ydb"
+    },
+    {
+        "id": "YeT4WtG47d",
+        "title": "Bayesian Inverse Physics for Neuro-Symbolic Robot Learning",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=YeT4WtG47d",
+        "review_value_format": "nullable-v1",
+        "reviewers": "M7hD;jA1m;VzHV",
+        "rating": "6;7;10",
+        "rating_avg": [
+            7.666666666666667,
+            1.699673171197595
+        ],
+        "confidence": "4;4;5",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_review": "72;167;200",
+        "wc_review_avg": [
+            146.33333333333334,
+            54.26068763130654
+        ],
+        "openreview": "https://openreview.net/forum?id=YeT4WtG47d",
+        "paper_id": "or:YeT4WtG47d"
+    },
+    {
+        "id": "ZcdBwzcBmV",
+        "title": "Can Large Reasoning Models do Analogical Reasoning under Perceptual Uncertainty?",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ZcdBwzcBmV",
+        "review_value_format": "nullable-v1",
+        "reviewers": "UFrd;LSfR;krne",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "5;3;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_review": "551;120;1040",
+        "wc_review_avg": [
+            570.3333333333334,
+            375.83713967030394
+        ],
+        "openreview": "https://openreview.net/forum?id=ZcdBwzcBmV",
+        "paper_id": "or:ZcdBwzcBmV"
+    },
+    {
+        "id": "dBB58hqTXG",
+        "title": "Object-Centric Neuro-Argumentative Learning",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=dBB58hqTXG",
+        "review_value_format": "nullable-v1",
+        "reviewers": "dEPD;ZBBV;zTC9",
+        "rating": "3;6;7",
+        "rating_avg": [
+            5.333333333333333,
+            1.699673171197595
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_review": "442;337;357",
+        "wc_review_avg": [
+            378.6666666666667,
+            45.52166761249221
+        ],
+        "openreview": "https://openreview.net/forum?id=dBB58hqTXG",
+        "paper_id": "or:dBB58hqTXG"
+    },
+    {
+        "id": "k4p44AIby6",
+        "title": "Explainable Zero-Shot Visual Question Answering via Logic-Based Reasoning",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=k4p44AIby6",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7X2H;npJ5;JRDj",
+        "rating": "3;7;7",
+        "rating_avg": [
+            5.666666666666667,
+            1.8856180831641267
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_review": "249;366;350",
+        "wc_review_avg": [
+            321.6666666666667,
+            51.79661078573471
+        ],
+        "openreview": "https://openreview.net/forum?id=k4p44AIby6",
+        "paper_id": "or:k4p44AIby6"
+    },
+    {
+        "id": "oVb3sJAnfx",
+        "title": "Neuro-Symbolic Inverse Constrained Reinforcement Learning",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=oVb3sJAnfx",
+        "review_value_format": "nullable-v1",
+        "reviewers": "epQC;UarJ;mDAT",
+        "rating": "5;6;7",
+        "rating_avg": [
+            6.0,
+            0.816496580927726
+        ],
+        "confidence": "5;4;3",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_review": "274;397;192",
+        "wc_review_avg": [
+            287.6666666666667,
+            84.24699137390934
+        ],
+        "openreview": "https://openreview.net/forum?id=oVb3sJAnfx",
+        "paper_id": "or:oVb3sJAnfx"
+    },
+    {
+        "id": "sQlQ0mHZ3G",
+        "title": "KEA Explain: Explanations of Hallucinations using Graph Kernel Analysis",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=sQlQ0mHZ3G",
+        "review_value_format": "nullable-v1",
+        "reviewers": "vLbg;vqto",
+        "rating": "4;8",
+        "rating_avg": [
+            6.0,
+            2.0
+        ],
+        "confidence": "3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_review": "498;219",
+        "wc_review_avg": [
+            358.5,
+            139.5
+        ],
+        "openreview": "https://openreview.net/forum?id=sQlQ0mHZ3G",
+        "paper_id": "or:sQlQ0mHZ3G"
+    },
+    {
+        "id": "tke5yswemI",
+        "title": "Neuro-Argumentative Learning with Case-Based Reasoning",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=tke5yswemI",
+        "review_value_format": "nullable-v1",
+        "reviewers": "MwBy;amyq;QhZ2",
+        "rating": "7;7;9",
+        "rating_avg": [
+            7.666666666666667,
+            0.9428090415820634
+        ],
+        "confidence": "3;3;5",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_review": "375;686;184",
+        "wc_review_avg": [
+            415.0,
+            206.88321987697955
+        ],
+        "openreview": "https://openreview.net/forum?id=tke5yswemI",
+        "paper_id": "or:tke5yswemI"
+    },
+    {
+        "id": "yCwcRijfXz",
+        "title": "Evaluating Neuro-Symbolic AI Architectures: Design Principles, Qualitative Benchmark, Comparative Analysis and Results",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=yCwcRijfXz",
+        "review_value_format": "nullable-v1",
+        "reviewers": "KHhN;YE1W;1MUA;PGho",
+        "rating": "2;6;6;7",
+        "rating_avg": [
+            5.25,
+            1.920286436967152
+        ],
+        "confidence": "5;3;4;3",
+        "confidence_avg": [
+            3.75,
+            0.82915619758885
+        ],
+        "wc_review": "209;217;137;138",
+        "wc_review_avg": [
+            175.25,
+            37.85746293665227
+        ],
+        "openreview": "https://openreview.net/forum?id=yCwcRijfXz",
+        "paper_id": "or:yCwcRijfXz"
+    }
+]
