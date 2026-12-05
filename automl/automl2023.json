@@ -75,7 +75,7 @@
         "status": "Poster"
     },
     {
-        "id": "e5d9e6f9b9",
+        "id": "Ec09TcV_HKq",
         "title": "AutoRL Hyperparameter Landscapes",
         "site": "https://proceedings.mlr.press/v224/mohan23a.html",
         "author": "Aditya Mohan; Carolin Benjamins; Konrad Wienecke; Alexander Dockhorn; Marius Lindauer",
@@ -103,10 +103,80 @@
         "aff_campus_unique_index": "",
         "aff_campus_unique": "",
         "aff_country_unique_index": "0;0;0;0;0",
-        "aff_country_unique": "Germany"
+        "aff_country_unique": "Germany",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "NcQo;W8u8;9o8e;7fjf;FvT5",
+        "rating": "3;4;6;7;9",
+        "rating_avg": [
+            5.8,
+            2.1354156504062622
+        ],
+        "confidence": "4;3;4;4;4",
+        "confidence_avg": [
+            3.8,
+            0.4
+        ],
+        "clarity": "2;3;3;3;4",
+        "clarity_avg": [
+            3.0,
+            0.6324555320336759
+        ],
+        "quality": "3;4;3;3;4",
+        "quality_avg": [
+            3.4,
+            0.4898979485566356
+        ],
+        "impact": "2;2;2;3;3",
+        "impact_avg": [
+            2.4,
+            0.4898979485566356
+        ],
+        "wc_summary": "101;43;48;11;26",
+        "wc_summary_avg": [
+            45.8,
+            30.537845372586453
+        ],
+        "wc_contributions": "137;45;114;72;98",
+        "wc_contributions_avg": [
+            93.2,
+            32.08364069116845
+        ],
+        "wc_technical_quality": "25;25;168;163;23",
+        "wc_technical_quality_avg": [
+            80.8,
+            69.17918762171178
+        ],
+        "wc_impact": "53;50;247;18;49",
+        "wc_impact_avg": [
+            83.4,
+            82.78309006071228
+        ],
+        "wc_requested_changes": "59;53;13;20;7",
+        "wc_requested_changes_avg": [
+            30.4,
+            21.38784701647176
+        ],
+        "wc_clarity": "27;57;40;6;26",
+        "wc_clarity_avg": [
+            31.2,
+            16.868906307167634
+        ],
+        "wc_body": "934;164;162;35;79",
+        "wc_body_avg": [
+            274.8,
+            333.28270282149356
+        ],
+        "wc_review": "1336;437;792;325;308",
+        "wc_review_avg": [
+            639.6,
+            389.4039547821773
+        ],
+        "openreview": "https://openreview.net/forum?id=Ec09TcV_HKq",
+        "paper_id": "or:Ec09TcV_HKq"
     },
     {
-        "id": "70f41f4b05",
+        "id": "8-8k3okjpY",
         "title": "Balanced Mixture of Supernets for Learning the CNN Pooling Architecture",
         "site": "https://proceedings.mlr.press/v224/roshtkhari23a.html",
         "author": "Mehraveh Javan Roshtkhari; Matthew Toews; Marco Pedersoli",
@@ -125,10 +195,80 @@
         "project": "",
         "author_num": 3,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Zu75;v6iq;xdDU;qZsK;cD7Q",
+        "rating": "3;7;7;7;9",
+        "rating_avg": [
+            6.6,
+            1.9595917942265424
+        ],
+        "confidence": "4;3;3;4;4",
+        "confidence_avg": [
+            3.6,
+            0.4898979485566356
+        ],
+        "clarity": "3;4;3;3;3",
+        "clarity_avg": [
+            3.2,
+            0.4
+        ],
+        "quality": "2;4;3;3;4",
+        "quality_avg": [
+            3.2,
+            0.7483314773547883
+        ],
+        "impact": "2;4;3;4;2",
+        "impact_avg": [
+            3.0,
+            0.8944271909999159
+        ],
+        "wc_summary": "15;59;35;55;19",
+        "wc_summary_avg": [
+            36.6,
+            17.995555006723187
+        ],
+        "wc_contributions": "63;158;130;110;59",
+        "wc_contributions_avg": [
+            104.0,
+            38.298825047251775
+        ],
+        "wc_technical_quality": "295;6;46;47;13",
+        "wc_technical_quality_avg": [
+            81.4,
+            108.09736352011552
+        ],
+        "wc_impact": "46;18;36;45;45",
+        "wc_impact_avg": [
+            38.0,
+            10.639548862616309
+        ],
+        "wc_requested_changes": "9;12;46;168;5",
+        "wc_requested_changes_avg": [
+            48.0,
+            61.75759062657804
+        ],
+        "wc_clarity": "7;5;26;37;43",
+        "wc_clarity_avg": [
+            23.6,
+            15.383107618423528
+        ],
+        "wc_body": "86;263;55;191;82",
+        "wc_body_avg": [
+            135.4,
+            78.90399229443337
+        ],
+        "wc_review": "521;521;374;653;266",
+        "wc_review_avg": [
+            467.0,
+            133.77443701993292
+        ],
+        "openreview": "https://openreview.net/forum?id=8-8k3okjpY",
+        "paper_id": "or:8-8k3okjpY"
     },
     {
-        "id": "1f19bb9e27",
+        "id": "tQz8u2KU3zy",
         "title": "Better Practices for Domain Adaptation",
         "site": "https://proceedings.mlr.press/v224/ericsson23a.html",
         "author": "Linus Ericsson; Da Li; Timothy Hospedales",
@@ -156,10 +296,80 @@
         "aff_campus_unique_index": "1;1",
         "aff_campus_unique": ";Cambridge",
         "aff_country_unique_index": "0;0;0+0",
-        "aff_country_unique": "United Kingdom"
+        "aff_country_unique": "United Kingdom",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "jnWR;UUAd;2u7o;Xd7a;1Bfh",
+        "rating": "6;6;6;7;8",
+        "rating_avg": [
+            6.6,
+            0.8
+        ],
+        "confidence": "3;3;4;3;4",
+        "confidence_avg": [
+            3.4,
+            0.4898979485566356
+        ],
+        "clarity": "4;3;4;3;3",
+        "clarity_avg": [
+            3.4,
+            0.4898979485566356
+        ],
+        "quality": "3;4;4;4;4",
+        "quality_avg": [
+            3.8,
+            0.4
+        ],
+        "impact": "2;3;3;3;4",
+        "impact_avg": [
+            3.0,
+            0.6324555320336759
+        ],
+        "wc_summary": "33;21;51;37;73",
+        "wc_summary_avg": [
+            43.0,
+            17.798876369029593
+        ],
+        "wc_contributions": "33;139;55;41;113",
+        "wc_contributions_avg": [
+            76.2,
+            42.07802276723563
+        ],
+        "wc_technical_quality": "14;137;21;36;38",
+        "wc_technical_quality_avg": [
+            49.2,
+            44.81696107502159
+        ],
+        "wc_impact": "32;183;65;65;97",
+        "wc_impact_avg": [
+            88.4,
+            51.57363667611583
+        ],
+        "wc_requested_changes": "19;134;18;21;71",
+        "wc_requested_changes_avg": [
+            52.6,
+            45.36342138772163
+        ],
+        "wc_clarity": "8;201;18;72;123",
+        "wc_clarity_avg": [
+            84.4,
+            71.3935571322791
+        ],
+        "wc_body": "92;129;105;291;205",
+        "wc_body_avg": [
+            164.4,
+            74.43010143752325
+        ],
+        "wc_review": "231;944;333;563;720",
+        "wc_review_avg": [
+            558.2,
+            257.9995348833017
+        ],
+        "openreview": "https://openreview.net/forum?id=tQz8u2KU3zy",
+        "paper_id": "or:tQz8u2KU3zy"
     },
     {
-        "id": "bffa1dad29",
+        "id": "MeCwOxob8jfl",
         "title": "CMA-ES for Post Hoc Ensembling in AutoML: A Great Success and Salvageable Failure",
         "site": "https://proceedings.mlr.press/v224/purucker23a.html",
         "author": "Lennart Oswald Purucker; Joeran Beel",
@@ -187,10 +397,80 @@
         "aff_campus_unique_index": "",
         "aff_campus_unique": "",
         "aff_country_unique_index": "0;0",
-        "aff_country_unique": "Germany"
+        "aff_country_unique": "Germany",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Ro2y;Bj9B;5CEF",
+        "rating": "4;7;7",
+        "rating_avg": [
+            6.0,
+            1.4142135623730951
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "clarity": "2;3;4",
+        "clarity_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "quality": "2;2;3",
+        "quality_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "impact": "2;4;2",
+        "impact_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "51;38;69",
+        "wc_summary_avg": [
+            52.666666666666664,
+            12.710450643291745
+        ],
+        "wc_contributions": "146;173;133",
+        "wc_contributions_avg": [
+            150.66666666666666,
+            16.659998666133067
+        ],
+        "wc_technical_quality": "124;756;107",
+        "wc_technical_quality_avg": [
+            329.0,
+            302.01434844501455
+        ],
+        "wc_impact": "71;24;49",
+        "wc_impact_avg": [
+            48.0,
+            19.200694431886227
+        ],
+        "wc_requested_changes": "38;92;1",
+        "wc_requested_changes_avg": [
+            43.666666666666664,
+            37.36605708691007
+        ],
+        "wc_clarity": "275;261;11",
+        "wc_clarity_avg": [
+            182.33333333333334,
+            121.28570493764805
+        ],
+        "wc_body": "76;391;145",
+        "wc_body_avg": [
+            204.0,
+            135.19615379144483
+        ],
+        "wc_review": "781;1735;515",
+        "wc_review_avg": [
+            1010.3333333333334,
+            523.7972466093685
+        ],
+        "openreview": "https://openreview.net/forum?id=MeCwOxob8jfl",
+        "paper_id": "or:MeCwOxob8jfl"
     },
     {
-        "id": "bc02ccc14c",
+        "id": "QXKWSM0rFCK1",
         "title": "Computationally Efficient High-Dimensional Bayesian Optimization via Variable Selection",
         "site": "https://proceedings.mlr.press/v224/shen23a.html",
         "author": "Yihang Shen; Carl Kingsford",
@@ -218,10 +498,80 @@
         "aff_campus_unique_index": "",
         "aff_campus_unique": "",
         "aff_country_unique_index": "0;0",
-        "aff_country_unique": "United States"
+        "aff_country_unique": "United States",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "cR9i;tX7y;3DxR;YTEk;MVQB;ctFh",
+        "rating": "4;6;7;7;8;9",
+        "rating_avg": [
+            6.833333333333333,
+            1.5723301886761007
+        ],
+        "confidence": "5;3;4;3;4;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "clarity": "2;4;3;3;3;4",
+        "clarity_avg": [
+            3.1666666666666665,
+            0.6871842709362768
+        ],
+        "quality": "2;3;3;3;3;3",
+        "quality_avg": [
+            2.8333333333333335,
+            0.37267799624996495
+        ],
+        "impact": "3;2;3;2;3;4",
+        "impact_avg": [
+            2.8333333333333335,
+            0.6871842709362768
+        ],
+        "wc_summary": "133;66;10;38;37;37",
+        "wc_summary_avg": [
+            53.5,
+            39.058716483434694
+        ],
+        "wc_contributions": "49;65;21;44;80;16",
+        "wc_contributions_avg": [
+            45.833333333333336,
+            22.564106206293413
+        ],
+        "wc_technical_quality": "50;65;10;33;397;25",
+        "wc_technical_quality_avg": [
+            96.66666666666667,
+            135.4506880340181
+        ],
+        "wc_impact": "61;44;24;27;59;57",
+        "wc_impact_avg": [
+            45.333333333333336,
+            15.062831370260005
+        ],
+        "wc_requested_changes": "173;79;18;36;20;21",
+        "wc_requested_changes_avg": [
+            57.833333333333336,
+            55.62198805828101
+        ],
+        "wc_clarity": "101;63;8;11;37;445",
+        "wc_clarity_avg": [
+            110.83333333333333,
+            152.7769797958958
+        ],
+        "wc_body": "1089;90;41;68;74;772",
+        "wc_body_avg": [
+            355.6666666666667,
+            416.8919391027954
+        ],
+        "wc_review": "1656;472;132;257;704;1373",
+        "wc_review_avg": [
+            765.6666666666666,
+            564.485803384126
+        ],
+        "openreview": "https://openreview.net/forum?id=QXKWSM0rFCK1",
+        "paper_id": "or:QXKWSM0rFCK1"
     },
     {
-        "id": "f29e65a623",
+        "id": "DoGmh8A39O",
         "title": "Cost-Effective Hyperparameter Optimization for Large Language Model Generation Inference",
         "site": "https://proceedings.mlr.press/v224/wang23b.html",
         "author": "Chi Wang; Xueqing Liu; Ahmed Hassan Awadallah",
@@ -249,10 +599,80 @@
         "aff_campus_unique_index": "0;0",
         "aff_campus_unique": "Redmond;",
         "aff_country_unique_index": "0;0;0",
-        "aff_country_unique": "United States"
+        "aff_country_unique": "United States",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7kJp;FqAX;bzx5;fssk;1igu",
+        "rating": "4;5;7;7;8",
+        "rating_avg": [
+            6.2,
+            1.469693845669907
+        ],
+        "confidence": "3;5;4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.6324555320336759
+        ],
+        "clarity": "3;2;3;3;3",
+        "clarity_avg": [
+            2.8,
+            0.4
+        ],
+        "quality": "4;3;3;4;3",
+        "quality_avg": [
+            3.4,
+            0.4898979485566356
+        ],
+        "impact": "3;4;3;3;4",
+        "impact_avg": [
+            3.4,
+            0.4898979485566356
+        ],
+        "wc_summary": "25;28;56;76;59",
+        "wc_summary_avg": [
+            48.8,
+            19.46689497583012
+        ],
+        "wc_contributions": "98;94;115;197;111",
+        "wc_contributions_avg": [
+            123.0,
+            37.815340802378074
+        ],
+        "wc_technical_quality": "43;83;122;8;52",
+        "wc_technical_quality_avg": [
+            61.6,
+            38.515451444842235
+        ],
+        "wc_impact": "42;112;68;104;39",
+        "wc_impact_avg": [
+            73.0,
+            30.41052449399714
+        ],
+        "wc_requested_changes": "97;34;11;1;66",
+        "wc_requested_changes_avg": [
+            41.8,
+            35.51563036185617
+        ],
+        "wc_clarity": "10;651;111;79;30",
+        "wc_clarity_avg": [
+            176.2,
+            240.05449381338397
+        ],
+        "wc_body": "82;334;165;58;185",
+        "wc_body_avg": [
+            164.8,
+            97.2612975442956
+        ],
+        "wc_review": "397;1336;648;523;542",
+        "wc_review_avg": [
+            689.2,
+            333.0822120738362
+        ],
+        "openreview": "https://openreview.net/forum?id=DoGmh8A39O",
+        "paper_id": "or:DoGmh8A39O"
     },
     {
-        "id": "9d9755c068",
+        "id": "y7rbX884LZrX",
         "title": "Exploiting Network Compressibility and Topology in Zero-Cost NAS",
         "site": "https://proceedings.mlr.press/v224/xiang23a.html",
         "author": "Lichuan Xiang; Rosco Hunter; Minghao Xu; \u0141ukasz Dudziak; Hongkai Wen",
@@ -280,10 +700,80 @@
         "aff_campus_unique_index": "1;1",
         "aff_campus_unique": ";Cambridge",
         "aff_country_unique_index": "0;0;0;0;0+0",
-        "aff_country_unique": "United Kingdom"
+        "aff_country_unique": "United Kingdom",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "6bMH;QQVT;Qh4i;2i84;7dfr",
+        "rating": "5;6;7;7;9",
+        "rating_avg": [
+            6.8,
+            1.3266499161421599
+        ],
+        "confidence": "5;2;3;4;3",
+        "confidence_avg": [
+            3.4,
+            1.019803902718557
+        ],
+        "clarity": "4;3;3;4;3",
+        "clarity_avg": [
+            3.4,
+            0.4898979485566356
+        ],
+        "quality": "3;2;3;3;4",
+        "quality_avg": [
+            3.0,
+            0.6324555320336759
+        ],
+        "impact": "1;4;3;4;4",
+        "impact_avg": [
+            3.2,
+            1.1661903789690602
+        ],
+        "wc_summary": "49;86;6;33;37",
+        "wc_summary_avg": [
+            42.2,
+            26.026140705068048
+        ],
+        "wc_contributions": "48;43;84;105;68",
+        "wc_contributions_avg": [
+            69.6,
+            22.96606191753388
+        ],
+        "wc_technical_quality": "166;61;10;71;17",
+        "wc_technical_quality_avg": [
+            65.0,
+            55.82472570465528
+        ],
+        "wc_impact": "29;77;79;27;87",
+        "wc_impact_avg": [
+            59.8,
+            26.187019685332654
+        ],
+        "wc_requested_changes": "36;30;6;20;42",
+        "wc_requested_changes_avg": [
+            26.8,
+            12.687001221722966
+        ],
+        "wc_clarity": "7;66;37;6;27",
+        "wc_clarity_avg": [
+            28.6,
+            22.132329294495868
+        ],
+        "wc_body": "95;165;153;20;77",
+        "wc_body_avg": [
+            102.0,
+            52.85451730930858
+        ],
+        "wc_review": "430;528;375;282;355",
+        "wc_review_avg": [
+            394.0,
+            82.07070122766102
+        ],
+        "openreview": "https://openreview.net/forum?id=y7rbX884LZrX",
+        "paper_id": "or:y7rbX884LZrX"
     },
     {
-        "id": "9dc95ea73c",
+        "id": "3dpOZ2dZcAa",
         "title": "Learning Activation Functions for Sparse Neural Networks",
         "site": "https://proceedings.mlr.press/v224/loni23a.html",
         "author": "Mohammad Loni; Aditya Mohan; Mehdi Asadi; Marius Lindauer",
@@ -311,7 +801,77 @@
         "aff_campus_unique_index": "1",
         "aff_campus_unique": ";Tehran",
         "aff_country_unique_index": "0;1;2;1",
-        "aff_country_unique": "Sweden;Germany;Iran"
+        "aff_country_unique": "Sweden;Germany;Iran",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "AwGP;JFfa;YVAr;ziJv;uT44",
+        "rating": "6;6;6;7;8",
+        "rating_avg": [
+            6.6,
+            0.8
+        ],
+        "confidence": "4;3;3;4;4",
+        "confidence_avg": [
+            3.6,
+            0.4898979485566356
+        ],
+        "clarity": "3;4;3;3;3",
+        "clarity_avg": [
+            3.2,
+            0.4
+        ],
+        "quality": "3;4;2;3;3",
+        "quality_avg": [
+            3.0,
+            0.6324555320336759
+        ],
+        "impact": "3;3;3;3;3",
+        "impact_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "57;36;21;30;37",
+        "wc_summary_avg": [
+            36.2,
+            11.855800268223145
+        ],
+        "wc_contributions": "38;75;119;98;43",
+        "wc_contributions_avg": [
+            74.6,
+            31.16793223811936
+        ],
+        "wc_technical_quality": "158;6;123;115;26",
+        "wc_technical_quality_avg": [
+            85.6,
+            58.979996609019906
+        ],
+        "wc_impact": "25;59;71;36;64",
+        "wc_impact_avg": [
+            51.0,
+            17.515707236649053
+        ],
+        "wc_requested_changes": "8;16;8;47;83",
+        "wc_requested_changes_avg": [
+            32.4,
+            29.097078891187685
+        ],
+        "wc_clarity": "3;8;1;220;21",
+        "wc_clarity_avg": [
+            50.6,
+            84.98611651322821
+        ],
+        "wc_body": "43;95;254;72;527",
+        "wc_body_avg": [
+            198.2,
+            179.93710012112567
+        ],
+        "wc_review": "332;295;597;618;801",
+        "wc_review_avg": [
+            528.6,
+            189.7857739663329
+        ],
+        "openreview": "https://openreview.net/forum?id=3dpOZ2dZcAa",
+        "paper_id": "or:3dpOZ2dZcAa"
     },
     {
         "id": "bf302a2b37",
@@ -336,7 +896,7 @@
         "status": "Poster"
     },
     {
-        "id": "d74f875be8",
+        "id": "Eyzx7rDo-JNh",
         "title": "MEOW - Multi-Objective Evolutionary Weapon Detection",
         "site": "https://proceedings.mlr.press/v224/dimanov23a.html",
         "author": "Daniel Dimanov; Colin Singleton; Shahin Rostami; Emili Balaguer-Ballester",
@@ -355,10 +915,80 @@
         "project": "",
         "author_num": 4,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Sh2H;SdUM;no5F",
+        "rating": "4;4;8",
+        "rating_avg": [
+            5.333333333333333,
+            1.8856180831641267
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "clarity": "2;2;4",
+        "clarity_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "quality": "3;3;3",
+        "quality_avg": [
+            3.0,
+            0.0
+        ],
+        "impact": "3;3;3",
+        "impact_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "36;34;70",
+        "wc_summary_avg": [
+            46.666666666666664,
+            16.519348924485158
+        ],
+        "wc_contributions": "72;147;144",
+        "wc_contributions_avg": [
+            121.0,
+            34.66987164671943
+        ],
+        "wc_technical_quality": "19;189;120",
+        "wc_technical_quality_avg": [
+            109.33333333333333,
+            69.81085557100383
+        ],
+        "wc_impact": "45;19;61",
+        "wc_impact_avg": [
+            41.666666666666664,
+            17.30767331432956
+        ],
+        "wc_requested_changes": "13;73;4",
+        "wc_requested_changes_avg": [
+            30.0,
+            30.62678566222711
+        ],
+        "wc_clarity": "13;167;77",
+        "wc_clarity_avg": [
+            85.66666666666667,
+            63.168205785998246
+        ],
+        "wc_body": "192;142;126",
+        "wc_body_avg": [
+            153.33333333333334,
+            28.110891523077353
+        ],
+        "wc_review": "390;771;602",
+        "wc_review_avg": [
+            587.6666666666666,
+            155.87245498234196
+        ],
+        "openreview": "https://openreview.net/forum?id=Eyzx7rDo-JNh",
+        "paper_id": "or:Eyzx7rDo-JNh"
     },
     {
-        "id": "a563ad8c7e",
+        "id": "7cUV9K3ns9Q",
         "title": "Meta-Learning for Fast Model Recommendation in Unsupervised Multivariate Time Series Anomaly Detection",
         "site": "https://proceedings.mlr.press/v224/navarro23a.html",
         "author": "Jose Manuel Navarro; Alexis Huet; Dario Rossi",
@@ -377,10 +1007,80 @@
         "project": "",
         "author_num": 3,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "dJd2;aCMM;6xX9;fynp;attc",
+        "rating": "4;7;7;7;8",
+        "rating_avg": [
+            6.6,
+            1.3564659966250536
+        ],
+        "confidence": "4;4;3;3;4",
+        "confidence_avg": [
+            3.6,
+            0.4898979485566356
+        ],
+        "clarity": "3;2;4;4;4",
+        "clarity_avg": [
+            3.4,
+            0.8
+        ],
+        "quality": "4;2;3;3;3",
+        "quality_avg": [
+            3.0,
+            0.6324555320336759
+        ],
+        "impact": "3;3;3;3;3",
+        "impact_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "46;19;116;40;39",
+        "wc_summary_avg": [
+            52.0,
+            33.26860381801436
+        ],
+        "wc_contributions": "79;100;133;112;38",
+        "wc_contributions_avg": [
+            92.4,
+            32.339449593337235
+        ],
+        "wc_technical_quality": "15;200;51;201;47",
+        "wc_technical_quality_avg": [
+            102.8,
+            80.74255383625167
+        ],
+        "wc_impact": "82;25;123;25;34",
+        "wc_impact_avg": [
+            57.8,
+            38.87106893307669
+        ],
+        "wc_requested_changes": "5;7;28;9;1",
+        "wc_requested_changes_avg": [
+            10.0,
+            9.38083151964686
+        ],
+        "wc_clarity": "239;87;21;53;67",
+        "wc_clarity_avg": [
+            93.4,
+            75.90941970533038
+        ],
+        "wc_body": "361;93;211;193;88",
+        "wc_body_avg": [
+            189.2,
+            99.49954773766562
+        ],
+        "wc_review": "827;531;683;633;314",
+        "wc_review_avg": [
+            597.6,
+            170.90067290680867
+        ],
+        "openreview": "https://openreview.net/forum?id=7cUV9K3ns9Q",
+        "paper_id": "or:7cUV9K3ns9Q"
     },
     {
-        "id": "1bd74589b5",
+        "id": "14U6uzrh-wr",
         "title": "Multi-Predict: Few Shot Predictors For Efficient Neural Architecture Search",
         "site": "https://proceedings.mlr.press/v224/akhauri23a.html",
         "author": "Yash Akhauri; Mohamed S Abdelfattah",
@@ -408,10 +1108,80 @@
         "aff_campus_unique_index": "",
         "aff_campus_unique": "",
         "aff_country_unique_index": "0;0",
-        "aff_country_unique": "United States"
+        "aff_country_unique": "United States",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "H8rP;ur9J;Updo;WcoC;NUxr",
+        "rating": "4;5;6;8;8",
+        "rating_avg": [
+            6.2,
+            1.6
+        ],
+        "confidence": "3;2;5;4;5",
+        "confidence_avg": [
+            3.8,
+            1.1661903789690602
+        ],
+        "clarity": "3;2;3;4;3",
+        "clarity_avg": [
+            3.0,
+            0.6324555320336759
+        ],
+        "quality": "3;2;2;4;2",
+        "quality_avg": [
+            2.6,
+            0.8
+        ],
+        "impact": "2;2;3;4;3",
+        "impact_avg": [
+            2.8,
+            0.7483314773547883
+        ],
+        "wc_summary": "50;40;28;74;39",
+        "wc_summary_avg": [
+            46.2,
+            15.548633380461448
+        ],
+        "wc_contributions": "86;61;83;112;77",
+        "wc_contributions_avg": [
+            83.8,
+            16.53360214835231
+        ],
+        "wc_technical_quality": "39;181;142;22;430",
+        "wc_technical_quality_avg": [
+            162.8,
+            146.4996928324425
+        ],
+        "wc_impact": "54;32;15;20;52",
+        "wc_impact_avg": [
+            34.6,
+            16.01998751560063
+        ],
+        "wc_requested_changes": "38;13;31;7;10",
+        "wc_requested_changes_avg": [
+            19.8,
+            12.351518125315609
+        ],
+        "wc_clarity": "34;158;329;11;182",
+        "wc_clarity_avg": [
+            142.8,
+            114.58341939390708
+        ],
+        "wc_body": "202;176;61;101;66",
+        "wc_body_avg": [
+            121.2,
+            57.63818178950478
+        ],
+        "wc_review": "503;661;689;347;856",
+        "wc_review_avg": [
+            611.2,
+            173.18706649169852
+        ],
+        "openreview": "https://openreview.net/forum?id=14U6uzrh-wr",
+        "paper_id": "or:14U6uzrh-wr"
     },
     {
-        "id": "6071c090a1",
+        "id": "O0XkkITcLJKu",
         "title": "Neural Architecture Search for Visual Anomaly Segmentation",
         "site": "https://proceedings.mlr.press/v224/kerssies23a.html",
         "author": "Tommie Kerssies; Joaquin Vanschoren",
@@ -439,10 +1209,80 @@
         "aff_campus_unique_index": "",
         "aff_campus_unique": "",
         "aff_country_unique_index": "0;0",
-        "aff_country_unique": "Netherlands"
+        "aff_country_unique": "Netherlands",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7MEw;63A5;nyA3;jVhD;LNNk",
+        "rating": "3;6;7;7;7",
+        "rating_avg": [
+            6.0,
+            1.5491933384829668
+        ],
+        "confidence": "4;4;3;3;3",
+        "confidence_avg": [
+            3.4,
+            0.4898979485566356
+        ],
+        "clarity": "3;3;3;3;3",
+        "clarity_avg": [
+            3.0,
+            0.0
+        ],
+        "quality": "3;2;3;4;3",
+        "quality_avg": [
+            3.0,
+            0.6324555320336759
+        ],
+        "impact": "2;2;2;2;3",
+        "impact_avg": [
+            2.2,
+            0.4
+        ],
+        "wc_summary": "17;146;38;56;36",
+        "wc_summary_avg": [
+            58.6,
+            45.41189271545505
+        ],
+        "wc_contributions": "72;154;90;82;85",
+        "wc_contributions_avg": [
+            96.6,
+            29.295733477760887
+        ],
+        "wc_technical_quality": "26;155;37;40;50",
+        "wc_technical_quality_avg": [
+            61.6,
+            47.32272181521262
+        ],
+        "wc_impact": "54;105;39;50;18",
+        "wc_impact_avg": [
+            53.2,
+            28.756912212544655
+        ],
+        "wc_requested_changes": "34;158;135;27;24",
+        "wc_requested_changes_avg": [
+            75.6,
+            58.434921066088556
+        ],
+        "wc_clarity": "56;89;144;51;8",
+        "wc_clarity_avg": [
+            69.6,
+            45.24864638859377
+        ],
+        "wc_body": "120;301;74;152;75",
+        "wc_body_avg": [
+            144.4,
+            83.60526299223034
+        ],
+        "wc_review": "379;1108;557;458;296",
+        "wc_review_avg": [
+            559.6,
+            287.4624149345441
+        ],
+        "openreview": "https://openreview.net/forum?id=O0XkkITcLJKu",
+        "paper_id": "or:O0XkkITcLJKu"
     },
     {
-        "id": "a784c9ba50",
+        "id": "lmtNt--6dw",
         "title": "Optimal Resource Allocation for Early Stopping-based Neural Architecture Search Methods",
         "site": "https://proceedings.mlr.press/v224/aach23a.html",
         "author": "Marcel Aach; Eray Inanc; Rakesh Sarma; Morris Riedel; Andreas Lintermann",
@@ -470,10 +1310,80 @@
         "aff_campus_unique_index": ";",
         "aff_campus_unique": "",
         "aff_country_unique_index": "0+1;0;0;0+1;0",
-        "aff_country_unique": "Germany;Iceland"
+        "aff_country_unique": "Germany;Iceland",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "XDAv;UhWx;oBzf;Kwnc",
+        "rating": "5;6;6;8",
+        "rating_avg": [
+            6.25,
+            1.0897247358851685
+        ],
+        "confidence": "4;4;3;3",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "clarity": "3;3;3;4",
+        "clarity_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "quality": "2;4;3;4",
+        "quality_avg": [
+            3.25,
+            0.82915619758885
+        ],
+        "impact": "2;3;4;3",
+        "impact_avg": [
+            3.0,
+            0.7071067811865476
+        ],
+        "wc_summary": "49;24;81;24",
+        "wc_summary_avg": [
+            44.5,
+            23.41473894793619
+        ],
+        "wc_contributions": "143;92;104;121",
+        "wc_contributions_avg": [
+            115.0,
+            19.170289512680814
+        ],
+        "wc_technical_quality": "160;15;281;14",
+        "wc_technical_quality_avg": [
+            117.5,
+            111.53138571720518
+        ],
+        "wc_impact": "67;19;34;32",
+        "wc_impact_avg": [
+            38.0,
+            17.705931209625774
+        ],
+        "wc_requested_changes": "34;81;37;15",
+        "wc_requested_changes_avg": [
+            41.75,
+            24.180312239505923
+        ],
+        "wc_clarity": "53;19;94;85",
+        "wc_clarity_avg": [
+            62.75,
+            29.498940658945703
+        ],
+        "wc_body": "273;115;171;47",
+        "wc_body_avg": [
+            151.5,
+            82.75717491553225
+        ],
+        "wc_review": "779;365;802;338",
+        "wc_review_avg": [
+            571.0,
+            219.85790865920652
+        ],
+        "openreview": "https://openreview.net/forum?id=lmtNt--6dw",
+        "paper_id": "or:lmtNt--6dw"
     },
     {
-        "id": "6cbb0ffec4",
+        "id": "j5IKxqbpE2w",
         "title": "PS-AAS: Portfolio Selection for Automated Algorithm Selection in Black-Box Optimization",
         "site": "https://proceedings.mlr.press/v224/kostovska23a.html",
         "author": "Ana Kostovska; Gjorgjina Cenikj; Diederick Vermetten; Anja Jankovic; Ana Nikolikj; Urban Skvorc; Peter Korosec; Carola Doerr; Tome Eftimov",
@@ -501,10 +1411,80 @@
         "aff_campus_unique_index": "0+0;0+0;1;2;0+0;0;0;2;0",
         "aff_campus_unique": "Ljubljana;Leiden;Paris",
         "aff_country_unique_index": "0+0;0+0;1;2;0+0;0;0;2;0",
-        "aff_country_unique": "Slovenia;Netherlands;France"
+        "aff_country_unique": "Slovenia;Netherlands;France",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "BXUD;C1SQ;i5Kx;ZKBW",
+        "rating": "4;6;7;7",
+        "rating_avg": [
+            6.0,
+            1.224744871391589
+        ],
+        "confidence": "3;4;3;3",
+        "confidence_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "clarity": "3;3;3;4",
+        "clarity_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "quality": "4;3;3;3",
+        "quality_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "impact": "2;3;3;3",
+        "impact_avg": [
+            2.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "41;150;38;51",
+        "wc_summary_avg": [
+            70.0,
+            46.438130884005226
+        ],
+        "wc_contributions": "70;193;173;55",
+        "wc_contributions_avg": [
+            122.75,
+            60.894888948088244
+        ],
+        "wc_technical_quality": "10;22;79;14",
+        "wc_technical_quality_avg": [
+            31.25,
+            27.904972675134445
+        ],
+        "wc_impact": "47;71;51;42",
+        "wc_impact_avg": [
+            52.75,
+            11.008519428151999
+        ],
+        "wc_requested_changes": "80;17;12;16",
+        "wc_requested_changes_avg": [
+            31.25,
+            28.207933281259724
+        ],
+        "wc_clarity": "20;12;289;46",
+        "wc_clarity_avg": [
+            91.75,
+            114.57393900883395
+        ],
+        "wc_body": "35;194;49;82",
+        "wc_body_avg": [
+            90.0,
+            62.42195126716242
+        ],
+        "wc_review": "303;659;691;306",
+        "wc_review_avg": [
+            489.75,
+            185.59818829934736
+        ],
+        "openreview": "https://openreview.net/forum?id=j5IKxqbpE2w",
+        "paper_id": "or:j5IKxqbpE2w"
     },
     {
-        "id": "394c091d11",
+        "id": "A9FUg5vrw7Y6",
         "title": "Poisson Process for Bayesian Optimization",
         "site": "https://proceedings.mlr.press/v224/wang23a.html",
         "author": "Xiaoxing Wang; Jiaxing Li; Chao Xue; Wei Liu; Weifeng Liu; Xiaokang Yang; Junchi Yan; Dacheng Tao",
@@ -532,10 +1512,80 @@
         "aff_campus_unique_index": "1;1",
         "aff_campus_unique": ";East China",
         "aff_country_unique_index": "0;0;2;0;0;0;2",
-        "aff_country_unique": "China;;Australia"
+        "aff_country_unique": "China;;Australia",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "itsg;22Se;46kD;j7Na;gM84",
+        "rating": "3;5;6;7;8",
+        "rating_avg": [
+            5.8,
+            1.7204650534085253
+        ],
+        "confidence": "5;4;4;2;5",
+        "confidence_avg": [
+            4.0,
+            1.0954451150103321
+        ],
+        "clarity": "3;3;3;2;4",
+        "clarity_avg": [
+            3.0,
+            0.6324555320336759
+        ],
+        "quality": "1;3;3;3;4",
+        "quality_avg": [
+            2.8,
+            0.9797958971132712
+        ],
+        "impact": "3;3;3;3;4",
+        "impact_avg": [
+            3.2,
+            0.4
+        ],
+        "wc_summary": "107;87;6;51;58",
+        "wc_summary_avg": [
+            61.8,
+            34.417437440925205
+        ],
+        "wc_contributions": "70;134;64;74;23",
+        "wc_contributions_avg": [
+            73.0,
+            35.53026878592393
+        ],
+        "wc_technical_quality": "488;18;9;46;42",
+        "wc_technical_quality_avg": [
+            120.6,
+            184.23202761734998
+        ],
+        "wc_impact": "43;40;26;61;42",
+        "wc_impact_avg": [
+            42.4,
+            11.146299834474219
+        ],
+        "wc_requested_changes": "26;42;21;47;68",
+        "wc_requested_changes_avg": [
+            40.8,
+            16.678129391511508
+        ],
+        "wc_clarity": "231;23;45;58;302",
+        "wc_clarity_avg": [
+            131.8,
+            112.80673738744508
+        ],
+        "wc_body": "269;154;193;126;375",
+        "wc_body_avg": [
+            223.4,
+            89.76547220396047
+        ],
+        "wc_review": "1234;498;364;463;910",
+        "wc_review_avg": [
+            693.8,
+            328.3086352808893
+        ],
+        "openreview": "https://openreview.net/forum?id=A9FUg5vrw7Y6",
+        "paper_id": "or:A9FUg5vrw7Y6"
     },
     {
-        "id": "d76257fac6",
+        "id": "zvV7hemQmtLl",
         "title": "Q(D)O-ES: Population-based Quality (Diversity) Optimisation for Post Hoc Ensemble Selection in AutoML",
         "site": "https://proceedings.mlr.press/v224/purucker23b.html",
         "author": "Lennart Oswald Purucker; Lennart Schneider; Marie Anastacio; Joeran Beel; Bernd Bischl; Holger Hoos",
@@ -554,10 +1604,80 @@
         "project": "",
         "author_num": 6,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "JBRh;wmVj;7tmR;e8Qx",
+        "rating": "5;6;8;8",
+        "rating_avg": [
+            6.75,
+            1.299038105676658
+        ],
+        "confidence": "3;2;4;3",
+        "confidence_avg": [
+            3.0,
+            0.7071067811865476
+        ],
+        "clarity": "3;3;3;2",
+        "clarity_avg": [
+            2.75,
+            0.4330127018922193
+        ],
+        "quality": "3;3;3;3",
+        "quality_avg": [
+            3.0,
+            0.0
+        ],
+        "impact": "2;3;3;3",
+        "impact_avg": [
+            2.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "52;17;87;24",
+        "wc_summary_avg": [
+            45.0,
+            27.55902755904134
+        ],
+        "wc_contributions": "79;20;82;44",
+        "wc_contributions_avg": [
+            56.25,
+            25.713566458194787
+        ],
+        "wc_technical_quality": "11;41;261;284",
+        "wc_technical_quality_avg": [
+            149.25,
+            123.97252719856928
+        ],
+        "wc_impact": "87;30;71;39",
+        "wc_impact_avg": [
+            56.75,
+            23.177305710543667
+        ],
+        "wc_requested_changes": "21;47;22;16",
+        "wc_requested_changes_avg": [
+            26.5,
+            12.05197079319395
+        ],
+        "wc_clarity": "16;4;223;23",
+        "wc_clarity_avg": [
+            66.5,
+            90.61042986323373
+        ],
+        "wc_body": "116;32;41;27",
+        "wc_body_avg": [
+            54.0,
+            36.145539143855636
+        ],
+        "wc_review": "382;191;787;457",
+        "wc_review_avg": [
+            454.25,
+            215.2038278005296
+        ],
+        "openreview": "https://openreview.net/forum?id=zvV7hemQmtLl",
+        "paper_id": "or:zvV7hemQmtLl"
     },
     {
-        "id": "2bb7aba595",
+        "id": "7Nbd1Ru1M_t",
         "title": "Searching for Fairer Machine Learning Ensembles",
         "site": "https://proceedings.mlr.press/v224/feffer23a.html",
         "author": "Michael Feffer; Martin Hirzel; Samuel C Hoffman; Kiran Kate; Parikshit Ram; Avraham Shinnar",
@@ -576,10 +1696,80 @@
         "project": "",
         "author_num": 6,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "y2RT;cvkx;MqGH;4CRV",
+        "rating": "5;6;6;8",
+        "rating_avg": [
+            6.25,
+            1.0897247358851685
+        ],
+        "confidence": "2;2;3;2",
+        "confidence_avg": [
+            2.25,
+            0.4330127018922193
+        ],
+        "clarity": "3;3;3;3",
+        "clarity_avg": [
+            3.0,
+            0.0
+        ],
+        "quality": "3;3;3;4",
+        "quality_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "impact": "2;3;3;3",
+        "impact_avg": [
+            2.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "17;34;42;42",
+        "wc_summary_avg": [
+            33.75,
+            10.207227831296802
+        ],
+        "wc_contributions": "45;129;41;33",
+        "wc_contributions_avg": [
+            62.0,
+            38.92300091205713
+        ],
+        "wc_technical_quality": "36;39;17;19",
+        "wc_technical_quality_avg": [
+            27.75,
+            9.832980219648569
+        ],
+        "wc_impact": "81;133;38;13",
+        "wc_impact_avg": [
+            66.25,
+            45.57068685021107
+        ],
+        "wc_requested_changes": "14;17;12;26",
+        "wc_requested_changes_avg": [
+            17.25,
+            5.356071321407137
+        ],
+        "wc_clarity": "68;51;86;141",
+        "wc_clarity_avg": [
+            86.5,
+            33.811980125393426
+        ],
+        "wc_body": "61;136;140;56",
+        "wc_body_avg": [
+            98.25,
+            39.814413219335535
+        ],
+        "wc_review": "322;539;376;330",
+        "wc_review_avg": [
+            391.75,
+            87.47678263402238
+        ],
+        "openreview": "https://openreview.net/forum?id=7Nbd1Ru1M_t",
+        "paper_id": "or:7Nbd1Ru1M_t"
     },
     {
-        "id": "7bdae4a442",
+        "id": "ydqqogDD5RW",
         "title": "Self-Adjusting Weighted Expected Improvement for Bayesian Optimization",
         "site": "https://proceedings.mlr.press/v224/benjamins23a.html",
         "author": "Carolin Benjamins; Elena Raponi; Anja Jankovic; Carola Doerr; Marius Lindauer",
@@ -607,10 +1797,80 @@
         "aff_campus_unique_index": "0;1+2;2;2;0",
         "aff_campus_unique": "Hannover;M\u00fcnchen;Paris",
         "aff_country_unique_index": "0;0+1;1;1;0",
-        "aff_country_unique": "Germany;France"
+        "aff_country_unique": "Germany;France",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "2V2m;7ELw;naa8;z9vf;D7zQ",
+        "rating": "4;4;6;7;7",
+        "rating_avg": [
+            5.6,
+            1.3564659966250536
+        ],
+        "confidence": "4;3;4;4;3",
+        "confidence_avg": [
+            3.6,
+            0.4898979485566356
+        ],
+        "clarity": "3;3;2;4;2",
+        "clarity_avg": [
+            2.8,
+            0.7483314773547883
+        ],
+        "quality": "2;2;3;3;3",
+        "quality_avg": [
+            2.6,
+            0.4898979485566356
+        ],
+        "impact": "3;2;3;2;3",
+        "impact_avg": [
+            2.6,
+            0.4898979485566356
+        ],
+        "wc_summary": "43;31;6;24;50",
+        "wc_summary_avg": [
+            30.8,
+            15.354478174135387
+        ],
+        "wc_contributions": "200;21;51;53;33",
+        "wc_contributions_avg": [
+            71.6,
+            65.27970588169036
+        ],
+        "wc_technical_quality": "364;58;8;21;81",
+        "wc_technical_quality_avg": [
+            106.4,
+            131.393454935929
+        ],
+        "wc_impact": "13;13;19;18;43",
+        "wc_impact_avg": [
+            21.2,
+            11.178550889985695
+        ],
+        "wc_requested_changes": "71;4;23;120;27",
+        "wc_requested_changes_avg": [
+            49.0,
+            41.737273509418415
+        ],
+        "wc_clarity": "58;49;25;6;709",
+        "wc_clarity_avg": [
+            169.4,
+            270.41641961981526
+        ],
+        "wc_body": "160;110;159;51;167",
+        "wc_body_avg": [
+            129.4,
+            44.15699265122117
+        ],
+        "wc_review": "909;286;291;293;1110",
+        "wc_review_avg": [
+            577.8,
+            358.1739242323483
+        ],
+        "openreview": "https://openreview.net/forum?id=ydqqogDD5RW",
+        "paper_id": "or:ydqqogDD5RW"
     },
     {
-        "id": "c3767149a3",
+        "id": "JQwAc91sg_x",
         "title": "Symbolic Explanations for Hyperparameter Optimization",
         "site": "https://proceedings.mlr.press/v224/segel23a.html",
         "author": "Sarah Segel; Helena Graf; Alexander Tornede; Bernd Bischl; Marius Lindauer",
@@ -629,10 +1889,80 @@
         "project": "",
         "author_num": 5,
         "track": "main",
-        "status": "Poster"
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "bYyg;8gQo;PYEc;7csY",
+        "rating": "7;7;7;8",
+        "rating_avg": [
+            7.25,
+            0.4330127018922193
+        ],
+        "confidence": "4;4;3;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "clarity": "3;3;3;4",
+        "clarity_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "quality": "2;4;3;4",
+        "quality_avg": [
+            3.25,
+            0.82915619758885
+        ],
+        "impact": "4;3;3;4",
+        "impact_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "31;52;26;131",
+        "wc_summary_avg": [
+            60.0,
+            42.13668235635074
+        ],
+        "wc_contributions": "101;139;77;108",
+        "wc_contributions_avg": [
+            106.25,
+            22.128883839904805
+        ],
+        "wc_technical_quality": "455;22;97;30",
+        "wc_technical_quality_avg": [
+            151.0,
+            177.9143052146173
+        ],
+        "wc_impact": "62;72;77;49",
+        "wc_impact_avg": [
+            65.0,
+            10.700467279516348
+        ],
+        "wc_requested_changes": "44;3;13;3",
+        "wc_requested_changes_avg": [
+            15.75,
+            16.813313177360374
+        ],
+        "wc_clarity": "136;67;0;29",
+        "wc_clarity_avg": [
+            58.0,
+            50.91659847240387
+        ],
+        "wc_body": "107;180;107;125",
+        "wc_body_avg": [
+            129.75,
+            29.92803869283786
+        ],
+        "wc_review": "936;535;397;475",
+        "wc_review_avg": [
+            585.75,
+            208.0521268817024
+        ],
+        "openreview": "https://openreview.net/forum?id=JQwAc91sg_x",
+        "paper_id": "or:JQwAc91sg_x"
     },
     {
-        "id": "5e53e9f37c",
+        "id": "EMys3eIDJ2",
         "title": "\u201cNo Free Lunch\u201d in Neural Architectures? A Joint Analysis of Expressivity, Convergence, and Generalization",
         "site": "https://proceedings.mlr.press/v224/chen23a.html",
         "author": "Wuyang Chen; Wei Huang; Zhangyang Wang",
@@ -660,6 +1990,846 @@
         "aff_campus_unique_index": "0;0",
         "aff_campus_unique": "Austin;",
         "aff_country_unique_index": "0;1;0",
-        "aff_country_unique": "United States;Japan"
+        "aff_country_unique": "United States;Japan",
+        "primary_area": "Unknown",
+        "review_value_format": "nullable-v1",
+        "reviewers": "VWUy;73uc;YQ71;7Zmj",
+        "rating": "4;5;7;7",
+        "rating_avg": [
+            5.75,
+            1.299038105676658
+        ],
+        "confidence": "4;2;3;2",
+        "confidence_avg": [
+            2.75,
+            0.82915619758885
+        ],
+        "clarity": "3;2;3;4",
+        "clarity_avg": [
+            3.0,
+            0.7071067811865476
+        ],
+        "quality": "2;4;3;4",
+        "quality_avg": [
+            3.25,
+            0.82915619758885
+        ],
+        "impact": "3;2;2;3",
+        "impact_avg": [
+            2.5,
+            0.5
+        ],
+        "wc_summary": "41;29;134;64",
+        "wc_summary_avg": [
+            67.0,
+            40.675545478825484
+        ],
+        "wc_contributions": "50;103;86;104",
+        "wc_contributions_avg": [
+            85.75,
+            21.84462176372024
+        ],
+        "wc_technical_quality": "396;26;16;200",
+        "wc_technical_quality_avg": [
+            159.5,
+            154.90884416326912
+        ],
+        "wc_impact": "175;46;72;63",
+        "wc_impact_avg": [
+            89.0,
+            50.52227231627651
+        ],
+        "wc_requested_changes": "5;10;35;16",
+        "wc_requested_changes_avg": [
+            16.5,
+            11.368817000902073
+        ],
+        "wc_clarity": "179;75;20;26",
+        "wc_clarity_avg": [
+            75.0,
+            63.72205269763365
+        ],
+        "wc_body": "97;147;102;104",
+        "wc_body_avg": [
+            112.5,
+            20.081085628023203
+        ],
+        "wc_review": "943;436;465;577",
+        "wc_review_avg": [
+            605.25,
+            201.98313667234697
+        ],
+        "openreview": "https://openreview.net/forum?id=EMys3eIDJ2",
+        "paper_id": "or:EMys3eIDJ2"
+    },
+    {
+        "id": "0yj3LL-0KcX",
+        "title": "OFA\u00b3: Automatic selection of the best non-dominated sub-networks for ensembles",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=0yj3LL-0KcX",
+        "review_value_format": "nullable-v1",
+        "reviewers": "6Qzm;tDcb;z1tG;TFUH;e426",
+        "rating": "3;3;3;5;6",
+        "rating_avg": [
+            4.0,
+            1.2649110640673518
+        ],
+        "confidence": "4;3;4;3;3",
+        "confidence_avg": [
+            3.4,
+            0.4898979485566356
+        ],
+        "clarity": "3;3;3;2;3",
+        "clarity_avg": [
+            2.8,
+            0.4
+        ],
+        "quality": "2;2;2;2;4",
+        "quality_avg": [
+            2.4,
+            0.8
+        ],
+        "impact": "2;2;2;2;3",
+        "impact_avg": [
+            2.2,
+            0.4
+        ],
+        "wc_summary": "35;33;60;65;6",
+        "wc_summary_avg": [
+            39.8,
+            21.235818797494012
+        ],
+        "wc_contributions": "34;64;55;87;230",
+        "wc_contributions_avg": [
+            94.0,
+            70.09422230112835
+        ],
+        "wc_technical_quality": "55;163;253;101;6",
+        "wc_technical_quality_avg": [
+            115.6,
+            86.05021789629588
+        ],
+        "wc_impact": "191;29;107;30;31",
+        "wc_impact_avg": [
+            77.6,
+            64.0674644417898
+        ],
+        "wc_requested_changes": "3;26;45;24;6",
+        "wc_requested_changes_avg": [
+            20.8,
+            15.223665787188052
+        ],
+        "wc_clarity": "130;24;155;57;65",
+        "wc_clarity_avg": [
+            86.2,
+            48.626741614054296
+        ],
+        "wc_body": "56;65;52;124;151",
+        "wc_body_avg": [
+            89.6,
+            40.252204908551285
+        ],
+        "wc_review": "504;404;727;488;495",
+        "wc_review_avg": [
+            523.6,
+            107.83802668817712
+        ],
+        "openreview": "https://openreview.net/forum?id=0yj3LL-0KcX",
+        "paper_id": "or:0yj3LL-0KcX"
+    },
+    {
+        "id": "1tZY0La5GFRp",
+        "title": "ELENAS: Elementary Neural Architecture Search",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=1tZY0La5GFRp",
+        "review_value_format": "nullable-v1",
+        "reviewers": "LpEh;s9Zr;v8Xm;y13y;NxY5",
+        "rating": "4;5;5;7;7",
+        "rating_avg": [
+            5.6,
+            1.2
+        ],
+        "confidence": "5;3;3;4;3",
+        "confidence_avg": [
+            3.6,
+            0.8
+        ],
+        "clarity": "4;3;3;3;3",
+        "clarity_avg": [
+            3.2,
+            0.4
+        ],
+        "quality": "3;3;3;3;3",
+        "quality_avg": [
+            3.0,
+            0.0
+        ],
+        "impact": "3;3;3;3;3",
+        "impact_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "38;36;53;51;136",
+        "wc_summary_avg": [
+            62.8,
+            37.22042450053465
+        ],
+        "wc_contributions": "64;87;107;77;128",
+        "wc_contributions_avg": [
+            92.6,
+            22.597344976788754
+        ],
+        "wc_technical_quality": "186;181;62;48;184",
+        "wc_technical_quality_avg": [
+            132.2,
+            63.208860138433124
+        ],
+        "wc_impact": "46;16;36;39;75",
+        "wc_impact_avg": [
+            42.4,
+            19.106019993708788
+        ],
+        "wc_requested_changes": "38;29;16;6;91",
+        "wc_requested_changes_avg": [
+            36.0,
+            29.59053902854762
+        ],
+        "wc_clarity": "93;116;14;94;269",
+        "wc_clarity_avg": [
+            117.2,
+            83.44914619095871
+        ],
+        "wc_body": "103;109;78;83;291",
+        "wc_body_avg": [
+            132.8,
+            79.95598789334042
+        ],
+        "wc_review": "568;574;366;398;1174",
+        "wc_review_avg": [
+            616.0,
+            291.7039595206071
+        ],
+        "openreview": "https://openreview.net/forum?id=1tZY0La5GFRp",
+        "paper_id": "or:1tZY0La5GFRp"
+    },
+    {
+        "id": "9ZE9L4tzO7D",
+        "title": "Class-attribute Priors: Adapting Optimization to Heterogeneity and Fairness Objective",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=9ZE9L4tzO7D",
+        "review_value_format": "nullable-v1",
+        "reviewers": "6kuv;MKuD;Nafb;2WMX;mnow",
+        "rating": "3;3;6;8;9",
+        "rating_avg": [
+            5.8,
+            2.4819347291981715
+        ],
+        "confidence": "4;2;3;3;4",
+        "confidence_avg": [
+            3.2,
+            0.7483314773547883
+        ],
+        "clarity": "1;2;2;4;4",
+        "clarity_avg": [
+            2.6,
+            1.2
+        ],
+        "quality": "3;2;3;3;4",
+        "quality_avg": [
+            3.0,
+            0.6324555320336759
+        ],
+        "impact": "2;2;3;4;4",
+        "impact_avg": [
+            3.0,
+            0.8944271909999159
+        ],
+        "wc_summary": "26;28;14;54;40",
+        "wc_summary_avg": [
+            32.4,
+            13.588230201170422
+        ],
+        "wc_contributions": "480;121;22;37;195",
+        "wc_contributions_avg": [
+            171.0,
+            166.56170027950603
+        ],
+        "wc_technical_quality": "25;428;73;116;122",
+        "wc_technical_quality_avg": [
+            152.8,
+            141.94280538301334
+        ],
+        "wc_impact": "69;47;20;26;39",
+        "wc_impact_avg": [
+            40.2,
+            17.2441294358399
+        ],
+        "wc_requested_changes": "44;31;3;18;39",
+        "wc_requested_changes_avg": [
+            27.0,
+            14.872793954062566
+        ],
+        "wc_clarity": "34;297;60;39;272",
+        "wc_clarity_avg": [
+            140.4,
+            118.24483075382196
+        ],
+        "wc_body": "1099;232;28;81;135",
+        "wc_body_avg": [
+            315.0,
+            397.76123491360994
+        ],
+        "wc_review": "1777;1184;220;371;842",
+        "wc_review_avg": [
+            878.8,
+            564.4719302144262
+        ],
+        "openreview": "https://openreview.net/forum?id=9ZE9L4tzO7D",
+        "paper_id": "or:9ZE9L4tzO7D"
+    },
+    {
+        "id": "AwL9ZZOPVlN",
+        "title": "Learning Debuggable Models Through Multi-Objective NAS",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=AwL9ZZOPVlN",
+        "review_value_format": "nullable-v1",
+        "reviewers": "XTyx;mmgM;iLB7",
+        "rating": "3;5;7",
+        "rating_avg": [
+            5.0,
+            1.632993161855452
+        ],
+        "confidence": "3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "clarity": "4;3;3",
+        "clarity_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "quality": "2;2;4",
+        "quality_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "impact": "2;2;3",
+        "impact_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "23;72;42",
+        "wc_summary_avg": [
+            45.666666666666664,
+            20.171487027209693
+        ],
+        "wc_contributions": "43;67;78",
+        "wc_contributions_avg": [
+            62.666666666666664,
+            14.613540144521982
+        ],
+        "wc_technical_quality": "59;206;42",
+        "wc_technical_quality_avg": [
+            102.33333333333333,
+            73.631213188128
+        ],
+        "wc_impact": "14;35;43",
+        "wc_impact_avg": [
+            30.666666666666668,
+            12.229290885229426
+        ],
+        "wc_requested_changes": "29;23;87",
+        "wc_requested_changes_avg": [
+            46.333333333333336,
+            28.859814429217817
+        ],
+        "wc_clarity": "8;27;54",
+        "wc_clarity_avg": [
+            29.666666666666668,
+            18.873850222522755
+        ],
+        "wc_body": "64;33;269",
+        "wc_body_avg": [
+            122.0,
+            104.71230427541295
+        ],
+        "wc_review": "240;463;615",
+        "wc_review_avg": [
+            439.3333333333333,
+            154.00505042223634
+        ],
+        "openreview": "https://openreview.net/forum?id=AwL9ZZOPVlN",
+        "paper_id": "or:AwL9ZZOPVlN"
+    },
+    {
+        "id": "CF7FzuUkUck",
+        "title": "Oversampling to Repair Bias and Imbalance Simultaneously",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=CF7FzuUkUck",
+        "review_value_format": "nullable-v1",
+        "reviewers": "3CZ2;cDaz;cM3T;6LDz",
+        "rating": "3;3;7;8",
+        "rating_avg": [
+            5.25,
+            2.277608394786075
+        ],
+        "confidence": "4;3;3;3",
+        "confidence_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "clarity": "2;3;4;4",
+        "clarity_avg": [
+            3.25,
+            0.82915619758885
+        ],
+        "quality": "3;2;3;3",
+        "quality_avg": [
+            2.75,
+            0.4330127018922193
+        ],
+        "impact": "2;1;4;3",
+        "impact_avg": [
+            2.5,
+            1.118033988749895
+        ],
+        "wc_summary": "103;24;53;37",
+        "wc_summary_avg": [
+            54.25,
+            29.961433543807612
+        ],
+        "wc_contributions": "182;20;49;42",
+        "wc_contributions_avg": [
+            73.25,
+            63.69213059711537
+        ],
+        "wc_technical_quality": "25;140;87;12",
+        "wc_technical_quality_avg": [
+            66.0,
+            51.268898954434356
+        ],
+        "wc_impact": "107;11;69;34",
+        "wc_impact_avg": [
+            55.25,
+            36.32062086473743
+        ],
+        "wc_requested_changes": "73;19;27;14",
+        "wc_requested_changes_avg": [
+            33.25,
+            23.41340428045439
+        ],
+        "wc_clarity": "76;89;117;20",
+        "wc_clarity_avg": [
+            75.5,
+            35.302266216207705
+        ],
+        "wc_body": "1500;48;42;80",
+        "wc_body_avg": [
+            417.5,
+            625.148582338631
+        ],
+        "wc_review": "2066;351;444;239",
+        "wc_review_avg": [
+            775.0,
+            748.8848376085605
+        ],
+        "openreview": "https://openreview.net/forum?id=CF7FzuUkUck",
+        "paper_id": "or:CF7FzuUkUck"
+    },
+    {
+        "id": "HRiwg7ssO7c",
+        "title": "Adaptive Regularization for Class-Incremental Learning",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=HRiwg7ssO7c",
+        "review_value_format": "nullable-v1",
+        "reviewers": "6HjX;Cbki;wAxZ;Pz2q;fLq8",
+        "rating": "3;5;5;5;6",
+        "rating_avg": [
+            4.8,
+            0.9797958971132712
+        ],
+        "confidence": "4;2;4;4;4",
+        "confidence_avg": [
+            3.6,
+            0.8
+        ],
+        "clarity": "4;3;4;3;3",
+        "clarity_avg": [
+            3.4,
+            0.4898979485566356
+        ],
+        "quality": "2;2;2;3;3",
+        "quality_avg": [
+            2.4,
+            0.4898979485566356
+        ],
+        "impact": "2;3;2;2;2",
+        "impact_avg": [
+            2.2,
+            0.4
+        ],
+        "wc_summary": "17;6;100;56;49",
+        "wc_summary_avg": [
+            45.6,
+            33.06115545470242
+        ],
+        "wc_contributions": "31;56;68;154;110",
+        "wc_contributions_avg": [
+            83.8,
+            43.41612603630131
+        ],
+        "wc_technical_quality": "853;23;277;8;376",
+        "wc_technical_quality_avg": [
+            307.4,
+            307.8419074784978
+        ],
+        "wc_impact": "99;20;101;32;56",
+        "wc_impact_avg": [
+            61.6,
+            33.43411431457397
+        ],
+        "wc_requested_changes": "71;6;70;95;78",
+        "wc_requested_changes_avg": [
+            64.0,
+            30.35127674415032
+        ],
+        "wc_clarity": "12;4;15;47;223",
+        "wc_clarity_avg": [
+            60.2,
+            82.70767799908302
+        ],
+        "wc_body": "91;240;198;119;89",
+        "wc_body_avg": [
+            147.4,
+            60.88218130126416
+        ],
+        "wc_review": "1174;355;829;511;981",
+        "wc_review_avg": [
+            770.0,
+            300.1746158488422
+        ],
+        "openreview": "https://openreview.net/forum?id=HRiwg7ssO7c",
+        "paper_id": "or:HRiwg7ssO7c"
+    },
+    {
+        "id": "LV-5kHj-uV5",
+        "title": "Differentiable Architecture Search: a One-Shot Method?",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=LV-5kHj-uV5",
+        "review_value_format": "nullable-v1",
+        "reviewers": "PEcP;GfZK;wSGU;4Z5E",
+        "rating": "3;5;6;9",
+        "rating_avg": [
+            5.75,
+            2.165063509461097
+        ],
+        "confidence": "4;4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "clarity": "2;3;3;4",
+        "clarity_avg": [
+            3.0,
+            0.7071067811865476
+        ],
+        "quality": "2;2;2;4",
+        "quality_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "impact": "2;2;2;4",
+        "impact_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "wc_summary": "36;37;69;1",
+        "wc_summary_avg": [
+            35.75,
+            24.055924426219832
+        ],
+        "wc_contributions": "61;97;63;95",
+        "wc_contributions_avg": [
+            79.0,
+            17.029386365926403
+        ],
+        "wc_technical_quality": "154;208;10;73",
+        "wc_technical_quality_avg": [
+            111.25,
+            75.66827274360107
+        ],
+        "wc_impact": "75;94;63;46",
+        "wc_impact_avg": [
+            69.5,
+            17.5
+        ],
+        "wc_requested_changes": "24;50;20;10",
+        "wc_requested_changes_avg": [
+            26.0,
+            14.7648230602334
+        ],
+        "wc_clarity": "63;95;13;23",
+        "wc_clarity_avg": [
+            48.5,
+            32.72231654391235
+        ],
+        "wc_body": "22;492;443;56",
+        "wc_body_avg": [
+            253.25,
+            215.2851306988014
+        ],
+        "wc_review": "435;1073;681;304",
+        "wc_review_avg": [
+            623.25,
+            292.81766937806196
+        ],
+        "openreview": "https://openreview.net/forum?id=LV-5kHj-uV5",
+        "paper_id": "or:LV-5kHj-uV5"
+    },
+    {
+        "id": "XM_v85teqN",
+        "title": "On the selection of neural architectures from a supernet",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=XM_v85teqN",
+        "review_value_format": "nullable-v1",
+        "reviewers": "QfjP;FmZd;B96n;64dj",
+        "rating": "3;4;5;6",
+        "rating_avg": [
+            4.5,
+            1.118033988749895
+        ],
+        "confidence": "5;2;4;4",
+        "confidence_avg": [
+            3.75,
+            1.0897247358851685
+        ],
+        "clarity": "4;3;3;3",
+        "clarity_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "quality": "2;2;3;3",
+        "quality_avg": [
+            2.5,
+            0.5
+        ],
+        "impact": "1;2;2;4",
+        "impact_avg": [
+            2.25,
+            1.0897247358851685
+        ],
+        "wc_summary": "25;55;72;37",
+        "wc_summary_avg": [
+            47.25,
+            17.83781096435322
+        ],
+        "wc_contributions": "47;64;65;97",
+        "wc_contributions_avg": [
+            68.25,
+            18.07449860992
+        ],
+        "wc_technical_quality": "67;113;99;58",
+        "wc_technical_quality_avg": [
+            84.25,
+            22.531921799970814
+        ],
+        "wc_impact": "20;80;96;44",
+        "wc_impact_avg": [
+            60.0,
+            29.79932885150268
+        ],
+        "wc_requested_changes": "37;42;46;123",
+        "wc_requested_changes_avg": [
+            62.0,
+            35.36240942017385
+        ],
+        "wc_clarity": "6;68;34;26",
+        "wc_clarity_avg": [
+            33.5,
+            22.377444000600246
+        ],
+        "wc_body": "153;111;103;202",
+        "wc_body_avg": [
+            142.25,
+            39.37876966082104
+        ],
+        "wc_review": "355;533;515;587",
+        "wc_review_avg": [
+            497.5,
+            86.43350044976773
+        ],
+        "openreview": "https://openreview.net/forum?id=XM_v85teqN",
+        "paper_id": "or:XM_v85teqN"
+    },
+    {
+        "id": "lRFxsSgeYdE",
+        "title": "Efficient Multi-stage Inference on Tabular Data",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=lRFxsSgeYdE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "LbfZ;UffP;DuT1;BtQb",
+        "rating": "3;4;4;8",
+        "rating_avg": [
+            4.75,
+            1.920286436967152
+        ],
+        "confidence": "3;3;4;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "clarity": "2;3;3;3",
+        "clarity_avg": [
+            2.75,
+            0.4330127018922193
+        ],
+        "quality": "2;3;3;3",
+        "quality_avg": [
+            2.75,
+            0.4330127018922193
+        ],
+        "impact": "2;2;1;2",
+        "impact_avg": [
+            1.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "12;149;214;71",
+        "wc_summary_avg": [
+            111.5,
+            76.57186167254915
+        ],
+        "wc_contributions": "127;125;66;95",
+        "wc_contributions_avg": [
+            103.25,
+            24.963723680572976
+        ],
+        "wc_technical_quality": "174;78;54;124",
+        "wc_technical_quality_avg": [
+            107.5,
+            45.89934640057525
+        ],
+        "wc_impact": "60;54;83;66",
+        "wc_impact_avg": [
+            65.75,
+            10.825317547305483
+        ],
+        "wc_requested_changes": "7;14;5;1",
+        "wc_requested_changes_avg": [
+            6.75,
+            4.710360920354193
+        ],
+        "wc_clarity": "128;40;72;149",
+        "wc_clarity_avg": [
+            97.25,
+            43.41298768801797
+        ],
+        "wc_body": "114;172;406;194",
+        "wc_body_avg": [
+            221.5,
+            110.45700521017216
+        ],
+        "wc_review": "622;632;900;700",
+        "wc_review_avg": [
+            713.5,
+            111.77991769544295
+        ],
+        "openreview": "https://openreview.net/forum?id=lRFxsSgeYdE",
+        "paper_id": "or:lRFxsSgeYdE"
+    },
+    {
+        "id": "zaBJZmaSOf7",
+        "title": "Obeying the Order: Introducing Ordered Transfer Hyperparameter Optimisation",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=zaBJZmaSOf7",
+        "review_value_format": "nullable-v1",
+        "reviewers": "4oaY;9SXD;rDoP",
+        "rating": "3;5;8",
+        "rating_avg": [
+            5.333333333333333,
+            2.0548046676563256
+        ],
+        "confidence": "5;2;5",
+        "confidence_avg": [
+            4.0,
+            1.4142135623730951
+        ],
+        "clarity": "3;3;3",
+        "clarity_avg": [
+            3.0,
+            0.0
+        ],
+        "quality": "3;3;4",
+        "quality_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "impact": "2;2;3",
+        "impact_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "58;23;28",
+        "wc_summary_avg": [
+            36.333333333333336,
+            15.456030825826172
+        ],
+        "wc_contributions": "144;107;78",
+        "wc_contributions_avg": [
+            109.66666666666667,
+            27.010286106510527
+        ],
+        "wc_technical_quality": "13;7;22",
+        "wc_technical_quality_avg": [
+            14.0,
+            6.164414002968976
+        ],
+        "wc_impact": "32;159;21",
+        "wc_impact_avg": [
+            70.66666666666667,
+            62.622324737712795
+        ],
+        "wc_requested_changes": "74;3;6",
+        "wc_requested_changes_avg": [
+            27.666666666666668,
+            32.78549814916481
+        ],
+        "wc_clarity": "4;13;102",
+        "wc_clarity_avg": [
+            39.666666666666664,
+            44.229201012704515
+        ],
+        "wc_body": "396;206;54",
+        "wc_body_avg": [
+            218.66666666666666,
+            139.90790621770532
+        ],
+        "wc_review": "721;518;311",
+        "wc_review_avg": [
+            516.6666666666666,
+            167.384454342557
+        ],
+        "openreview": "https://openreview.net/forum?id=zaBJZmaSOf7",
+        "paper_id": "or:zaBJZmaSOf7"
     }
 ]

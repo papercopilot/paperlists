@@ -1,0 +1,3003 @@
+[
+    {
+        "id": "28tyK2xhCE",
+        "title": "MAFFuse: Multi-Attention Fusion Network for Efficient and Robust Image Fusion",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=28tyK2xhCE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "5Uny;aAmJ;4hCM;jwhV",
+        "rating": "2;2;2;4",
+        "rating_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "confidence": "3;4;4;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "71;91;101;34",
+        "wc_summary_avg": [
+            74.25,
+            25.625914617823888
+        ],
+        "wc_strengths": "45;137;39;73",
+        "wc_strengths_avg": [
+            73.5,
+            38.84263121880391
+        ],
+        "wc_weaknesses": "316;420;294;76",
+        "wc_weaknesses_avg": [
+            276.5,
+            125.15889900442556
+        ],
+        "wc_justification": "71;229;100;23",
+        "wc_justification_avg": [
+            105.75,
+            76.28687632876313
+        ],
+        "wc_final_justification": "138;154;;",
+        "wc_final_justification_avg": [
+            146.0,
+            8.0
+        ],
+        "wc_review": "641;1031;534;206",
+        "wc_review_avg": [
+            603.0,
+            294.53268069944295
+        ],
+        "openreview": "https://openreview.net/forum?id=28tyK2xhCE",
+        "paper_id": "or:28tyK2xhCE"
+    },
+    {
+        "id": "2cJYppUX2E",
+        "title": "Rule-Augmented Neural Networks for Trustworthy Decision-Making: Bridging Symbolic Logic and Deep Learning in High-Stakes Domains",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=2cJYppUX2E",
+        "review_value_format": "nullable-v1",
+        "reviewers": "XB8w;mDxJ;sDGo;6pyz",
+        "rating": "1;2;2;4",
+        "rating_avg": [
+            2.25,
+            1.0897247358851685
+        ],
+        "confidence": "4;3;5;3",
+        "confidence_avg": [
+            3.75,
+            0.82915619758885
+        ],
+        "wc_summary": "110;322;119;73",
+        "wc_summary_avg": [
+            156.0,
+            97.37812896128165
+        ],
+        "wc_strengths": "47;162;68;79",
+        "wc_strengths_avg": [
+            89.0,
+            43.68638231760556
+        ],
+        "wc_weaknesses": "305;793;382;118",
+        "wc_weaknesses_avg": [
+            399.5,
+            246.63789246585773
+        ],
+        "wc_justification": "186;267;140;1",
+        "wc_justification_avg": [
+            148.5,
+            96.53626261669757
+        ],
+        "wc_final_justification": "73;20;;",
+        "wc_final_justification_avg": [
+            46.5,
+            26.5
+        ],
+        "wc_review": "721;1564;709;271",
+        "wc_review_avg": [
+            816.25,
+            468.24212486703925
+        ],
+        "openreview": "https://openreview.net/forum?id=2cJYppUX2E",
+        "paper_id": "or:2cJYppUX2E"
+    },
+    {
+        "id": "3upHbaUyR4",
+        "title": "Improving Vision Model Robustness against Misclassification and Uncertainty Attacks via Underconfidence Adversarial Training",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=3upHbaUyR4",
+        "review_value_format": "nullable-v1",
+        "reviewers": "afRX;XHmx;ZkJV;vvc8",
+        "rating": "1;2;2;5",
+        "rating_avg": [
+            2.5,
+            1.5
+        ],
+        "confidence": "5;4;4;4",
+        "confidence_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "wc_summary": "17;85;139;52",
+        "wc_summary_avg": [
+            73.25,
+            44.93537025551253
+        ],
+        "wc_strengths": "1;63;33;36",
+        "wc_strengths_avg": [
+            33.25,
+            21.98152633462927
+        ],
+        "wc_weaknesses": "204;107;345;79",
+        "wc_weaknesses_avg": [
+            183.75,
+            104.01291987056223
+        ],
+        "wc_justification": "43;241;149;24",
+        "wc_justification_avg": [
+            114.25,
+            87.31373030629261
+        ],
+        "wc_final_justification": "105;241;;32",
+        "wc_final_justification_avg": [
+            126.0,
+            86.60638929470889
+        ],
+        "wc_review": "370;737;666;223",
+        "wc_review_avg": [
+            499.0,
+            210.56471689245566
+        ],
+        "openreview": "https://openreview.net/forum?id=3upHbaUyR4",
+        "paper_id": "or:3upHbaUyR4"
+    },
+    {
+        "id": "44vMSJUmTi",
+        "title": "Assessing the Fragility of SHAP-Based Model Explanations Using Counterfactuals",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=44vMSJUmTi",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Vg63;x1GQ;UFqr;bB97",
+        "rating": "2;4;4;5",
+        "rating_avg": [
+            3.75,
+            1.0897247358851685
+        ],
+        "confidence": "3;3;4;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "89;222;70;132",
+        "wc_summary_avg": [
+            128.25,
+            58.601941094131
+        ],
+        "wc_strengths": "59;117;32;93",
+        "wc_strengths_avg": [
+            75.25,
+            32.37572393013012
+        ],
+        "wc_weaknesses": "293;181;323;181",
+        "wc_weaknesses_avg": [
+            244.5,
+            64.37973283573022
+        ],
+        "wc_justification": "98;57;19;54",
+        "wc_justification_avg": [
+            57.0,
+            27.99107000455681
+        ],
+        "wc_final_justification": "45;112;;46",
+        "wc_final_justification_avg": [
+            67.66666666666667,
+            31.351058816073323
+        ],
+        "wc_review": "584;689;444;506",
+        "wc_review_avg": [
+            555.75,
+            91.53790198600797
+        ],
+        "openreview": "https://openreview.net/forum?id=44vMSJUmTi",
+        "paper_id": "or:44vMSJUmTi"
+    },
+    {
+        "id": "7o4nocapUr",
+        "title": "Using Ensemble Diffusion to Estimate Uncertainty for End-to-End Autonomous Driving",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=7o4nocapUr",
+        "review_value_format": "nullable-v1",
+        "reviewers": "eJaC;Lwn5;zCbr;7BS6",
+        "rating": "4;4;4;4",
+        "rating_avg": [
+            4.0,
+            0.0
+        ],
+        "confidence": "4;3;2;4",
+        "confidence_avg": [
+            3.25,
+            0.82915619758885
+        ],
+        "wc_summary": "174;148;99;62",
+        "wc_summary_avg": [
+            120.75,
+            43.30920802785477
+        ],
+        "wc_strengths": "132;162;161;63",
+        "wc_strengths_avg": [
+            129.5,
+            40.23990556648959
+        ],
+        "wc_weaknesses": "226;125;289;38",
+        "wc_weaknesses_avg": [
+            169.5,
+            95.84492683496607
+        ],
+        "wc_justification": "132;97;107;27",
+        "wc_justification_avg": [
+            90.75,
+            38.95109112720721
+        ],
+        "wc_final_justification": "16;;107;17",
+        "wc_final_justification_avg": [
+            46.666666666666664,
+            42.66406242052229
+        ],
+        "wc_review": "680;532;763;207",
+        "wc_review_avg": [
+            545.5,
+            212.22688331123368
+        ],
+        "openreview": "https://openreview.net/forum?id=7o4nocapUr",
+        "paper_id": "or:7o4nocapUr"
+    },
+    {
+        "id": "8wgwRsfTuH",
+        "title": "Reducing Manual Workload in SAR-Based Oil Spill Detection Through Uncertainty-Aware Deep Learning",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=8wgwRsfTuH",
+        "review_value_format": "nullable-v1",
+        "reviewers": "h3T6;xWz6;7UMx;KmQD",
+        "rating": "4;4;4;4",
+        "rating_avg": [
+            4.0,
+            0.0
+        ],
+        "confidence": "4;3;3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "206;57;109;95",
+        "wc_summary_avg": [
+            116.75,
+            54.92893135679958
+        ],
+        "wc_strengths": "217;62;125;59",
+        "wc_strengths_avg": [
+            115.75,
+            64.12244146942629
+        ],
+        "wc_weaknesses": "486;68;234;55",
+        "wc_weaknesses_avg": [
+            210.75,
+            173.88124539466583
+        ],
+        "wc_justification": "147;28;65;62",
+        "wc_justification_avg": [
+            75.5,
+            43.76356932426787
+        ],
+        "wc_final_justification": ";23;56;54",
+        "wc_final_justification_avg": [
+            44.333333333333336,
+            15.107025591499546
+        ],
+        "wc_review": "1056;238;589;325",
+        "wc_review_avg": [
+            552.0,
+            318.3983354227845
+        ],
+        "openreview": "https://openreview.net/forum?id=8wgwRsfTuH",
+        "paper_id": "or:8wgwRsfTuH"
+    },
+    {
+        "id": "91igqpzV9M",
+        "title": "Spatio-Temporal Landmark Detection via Selective Fine-Tuning of Echocardiography Foundation Models",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=91igqpzV9M",
+        "review_value_format": "nullable-v1",
+        "reviewers": "CkBM;bZBB;URHt;at8w",
+        "rating": "2;4;4;5",
+        "rating_avg": [
+            3.75,
+            1.0897247358851685
+        ],
+        "confidence": "5;5;3;4",
+        "confidence_avg": [
+            4.25,
+            0.82915619758885
+        ],
+        "wc_summary": "109;76;53;119",
+        "wc_summary_avg": [
+            89.25,
+            26.290445032368698
+        ],
+        "wc_strengths": "69;99;42;69",
+        "wc_strengths_avg": [
+            69.75,
+            20.16649448962313
+        ],
+        "wc_weaknesses": "170;231;288;354",
+        "wc_weaknesses_avg": [
+            260.75,
+            68.11525159609997
+        ],
+        "wc_justification": "90;92;42;51",
+        "wc_justification_avg": [
+            68.75,
+            22.487496525847426
+        ],
+        "wc_final_justification": "71;;;",
+        "wc_final_justification_avg": [
+            71.0,
+            0.0
+        ],
+        "wc_review": "509;498;425;593",
+        "wc_review_avg": [
+            506.25,
+            59.58764553160328
+        ],
+        "openreview": "https://openreview.net/forum?id=91igqpzV9M",
+        "paper_id": "or:91igqpzV9M"
+    },
+    {
+        "id": "9TLLdpCeX0",
+        "title": "SimGroupAttn: Similarity-Guided Group Attention for Vision Transformer to Incorporate Population Information in Plant Disease Detection",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=9TLLdpCeX0",
+        "review_value_format": "nullable-v1",
+        "reviewers": "cXzx;4fj5;iKdi",
+        "rating": "2;4;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "confidence": "4;4;2",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "wc_summary": "85;120;97",
+        "wc_summary_avg": [
+            100.66666666666667,
+            14.522013940527977
+        ],
+        "wc_strengths": "31;104;109",
+        "wc_strengths_avg": [
+            81.33333333333333,
+            35.64952859280034
+        ],
+        "wc_weaknesses": "273;127;181",
+        "wc_weaknesses_avg": [
+            193.66666666666666,
+            60.273450945577096
+        ],
+        "wc_justification": "31;62;23",
+        "wc_justification_avg": [
+            38.666666666666664,
+            16.81930108205715
+        ],
+        "wc_final_justification": "51;;",
+        "wc_final_justification_avg": [
+            51.0,
+            0.0
+        ],
+        "wc_review": "471;413;410",
+        "wc_review_avg": [
+            431.3333333333333,
+            28.075295585660754
+        ],
+        "openreview": "https://openreview.net/forum?id=9TLLdpCeX0",
+        "paper_id": "or:9TLLdpCeX0"
+    },
+    {
+        "id": "9WPzJnNvNy",
+        "title": "Deep Learning-Based Anomaly Detection in Industrial Images: Evaluation and Comparison of Modern Methods",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=9WPzJnNvNy",
+        "review_value_format": "nullable-v1",
+        "reviewers": "znvi;9W3U;GnTN",
+        "rating": "2;4;5",
+        "rating_avg": [
+            3.6666666666666665,
+            1.247219128924647
+        ],
+        "confidence": "3;3;4",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "42;58;58",
+        "wc_summary_avg": [
+            52.666666666666664,
+            7.542472332656507
+        ],
+        "wc_strengths": "54;47;54",
+        "wc_strengths_avg": [
+            51.666666666666664,
+            3.2998316455372216
+        ],
+        "wc_weaknesses": "186;42;190",
+        "wc_weaknesses_avg": [
+            139.33333333333334,
+            68.8444300982698
+        ],
+        "wc_justification": "72;15;43",
+        "wc_justification_avg": [
+            43.333333333333336,
+            23.27134623427608
+        ],
+        "wc_final_justification": ";10;",
+        "wc_final_justification_avg": [
+            10.0,
+            0.0
+        ],
+        "wc_review": "354;172;345",
+        "wc_review_avg": [
+            290.3333333333333,
+            83.75493351969715
+        ],
+        "openreview": "https://openreview.net/forum?id=9WPzJnNvNy",
+        "paper_id": "or:9WPzJnNvNy"
+    },
+    {
+        "id": "Aj9r4Qzmm0",
+        "title": "Deep learning based polyp image comparisons",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Aj9r4Qzmm0",
+        "review_value_format": "nullable-v1",
+        "reviewers": "RiaK;3ZVX;9nxB;Rzru",
+        "rating": "1;2;2;4",
+        "rating_avg": [
+            2.25,
+            1.0897247358851685
+        ],
+        "confidence": "4;5;2;4",
+        "confidence_avg": [
+            3.75,
+            1.0897247358851685
+        ],
+        "wc_summary": "61;72;108;109",
+        "wc_summary_avg": [
+            87.5,
+            21.360009363293827
+        ],
+        "wc_strengths": "22;33;84;117",
+        "wc_strengths_avg": [
+            64.0,
+            38.516230345141516
+        ],
+        "wc_weaknesses": "160;325;289;212",
+        "wc_weaknesses_avg": [
+            246.5,
+            64.5
+        ],
+        "wc_justification": "31;81;67;105",
+        "wc_justification_avg": [
+            71.0,
+            26.795522013948524
+        ],
+        "wc_final_justification": "68;67;55;68",
+        "wc_final_justification_avg": [
+            64.5,
+            5.5
+        ],
+        "wc_review": "342;578;603;611",
+        "wc_review_avg": [
+            533.5,
+            111.23061628886177
+        ],
+        "openreview": "https://openreview.net/forum?id=Aj9r4Qzmm0",
+        "paper_id": "or:Aj9r4Qzmm0"
+    },
+    {
+        "id": "BU05pCEfNj",
+        "title": "Joint Denoising and 3D Point Cloud Reconstruction from Single Medical Images",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=BU05pCEfNj",
+        "review_value_format": "nullable-v1",
+        "reviewers": "onRm;BFG4;CMvn;YayM",
+        "rating": "1;1;1;2",
+        "rating_avg": [
+            1.25,
+            0.4330127018922193
+        ],
+        "confidence": "4;4;5;3",
+        "confidence_avg": [
+            4.0,
+            0.7071067811865476
+        ],
+        "wc_summary": "42;80;20;56",
+        "wc_summary_avg": [
+            49.5,
+            21.788758569500924
+        ],
+        "wc_strengths": "67;34;10;27",
+        "wc_strengths_avg": [
+            34.5,
+            20.694202086574876
+        ],
+        "wc_weaknesses": "107;582;71;43",
+        "wc_weaknesses_avg": [
+            200.75,
+            221.2807888181891
+        ],
+        "wc_justification": "59;76;16;24",
+        "wc_justification_avg": [
+            43.75,
+            24.661457783350926
+        ],
+        "wc_final_justification": "24;69;;",
+        "wc_final_justification_avg": [
+            46.5,
+            22.5
+        ],
+        "wc_review": "299;841;117;150",
+        "wc_review_avg": [
+            351.75,
+            290.67109849450117
+        ],
+        "openreview": "https://openreview.net/forum?id=BU05pCEfNj",
+        "paper_id": "or:BU05pCEfNj"
+    },
+    {
+        "id": "BcJ2k17u5C",
+        "title": "TISSUE-SPECIFIC VIRTUAL STAINING USING TRANSFER LEARNING BASED ON GENERATIVE ADVERSARIAL NETWORK",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=BcJ2k17u5C",
+        "review_value_format": "nullable-v1",
+        "reviewers": "oa28;d7as;CnA8",
+        "rating": "1;2;2",
+        "rating_avg": [
+            1.6666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "5;4;5",
+        "confidence_avg": [
+            4.666666666666667,
+            0.4714045207910317
+        ],
+        "wc_summary": "44;72;70",
+        "wc_summary_avg": [
+            62.0,
+            12.754084313139327
+        ],
+        "wc_strengths": "21;12;127",
+        "wc_strengths_avg": [
+            53.333333333333336,
+            52.21962168465881
+        ],
+        "wc_weaknesses": "464;389;379",
+        "wc_weaknesses_avg": [
+            410.6666666666667,
+            37.93268892247014
+        ],
+        "wc_justification": "46;39;30",
+        "wc_justification_avg": [
+            38.333333333333336,
+            6.548960901462833
+        ],
+        "wc_final_justification": ";;13",
+        "wc_final_justification_avg": [
+            13.0,
+            0.0
+        ],
+        "wc_review": "575;512;619",
+        "wc_review_avg": [
+            568.6666666666666,
+            43.911527213503085
+        ],
+        "openreview": "https://openreview.net/forum?id=BcJ2k17u5C",
+        "paper_id": "or:BcJ2k17u5C"
+    },
+    {
+        "id": "C11afeqaV7",
+        "title": "Towards Agnostic and Holistic Universal Image Segmentation with Bit Diffusion",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=C11afeqaV7",
+        "review_value_format": "nullable-v1",
+        "reviewers": "xooQ;b332;NLoe;6oXo;CnWb",
+        "rating": "2;2;4;4;5",
+        "rating_avg": [
+            3.4,
+            1.2
+        ],
+        "confidence": "3;2;1;4;4",
+        "confidence_avg": [
+            2.8,
+            1.1661903789690602
+        ],
+        "wc_summary": "111;686;47;39;136",
+        "wc_summary_avg": [
+            203.8,
+            243.91424722635617
+        ],
+        "wc_strengths": "66;110;21;31;44",
+        "wc_strengths_avg": [
+            54.4,
+            31.613920984275268
+        ],
+        "wc_weaknesses": "365;119;111;78;62",
+        "wc_weaknesses_avg": [
+            147.0,
+            110.98648566379602
+        ],
+        "wc_justification": "57;184;15;43;46",
+        "wc_justification_avg": [
+            69.0,
+            59.14389233048498
+        ],
+        "wc_final_justification": "39;;;;",
+        "wc_final_justification_avg": [
+            39.0,
+            0.0
+        ],
+        "wc_review": "638;1099;194;191;288",
+        "wc_review_avg": [
+            482.0,
+            349.36685589792285
+        ],
+        "openreview": "https://openreview.net/forum?id=C11afeqaV7",
+        "paper_id": "or:C11afeqaV7"
+    },
+    {
+        "id": "E0KjGR4WIs",
+        "title": "EEG Guided Token Selection in VQ for Visual Brain Decoding",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=E0KjGR4WIs",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Rmcb;ELVt;bf3s",
+        "rating": "1;4;4",
+        "rating_avg": [
+            3.0,
+            1.4142135623730951
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "83;128;94",
+        "wc_summary_avg": [
+            101.66666666666667,
+            19.154343864744856
+        ],
+        "wc_strengths": "62;90;123",
+        "wc_strengths_avg": [
+            91.66666666666667,
+            24.931015935086872
+        ],
+        "wc_weaknesses": "116;89;85",
+        "wc_weaknesses_avg": [
+            96.66666666666667,
+            13.767917618708921
+        ],
+        "wc_justification": "45;82;61",
+        "wc_justification_avg": [
+            62.666666666666664,
+            15.15109090315135
+        ],
+        "wc_final_justification": ";;36",
+        "wc_final_justification_avg": [
+            36.0,
+            0.0
+        ],
+        "wc_review": "306;389;399",
+        "wc_review_avg": [
+            364.6666666666667,
+            41.68399639616571
+        ],
+        "openreview": "https://openreview.net/forum?id=E0KjGR4WIs",
+        "paper_id": "or:E0KjGR4WIs"
+    },
+    {
+        "id": "E44d5hzEV0",
+        "title": "Wildfire Spread Scenarios: Increasing Sample Diversity of Segmentation Diffusion Models with Training-Free Methods",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=E44d5hzEV0",
+        "review_value_format": "nullable-v1",
+        "reviewers": "aXxE;YUjj;D1xz;N3hm",
+        "rating": "1;2;4;4",
+        "rating_avg": [
+            2.75,
+            1.299038105676658
+        ],
+        "confidence": "4;4;3;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "95;101;69;65",
+        "wc_summary_avg": [
+            82.5,
+            15.708278072405008
+        ],
+        "wc_strengths": "122;244;96;194",
+        "wc_strengths_avg": [
+            164.0,
+            58.497863208838666
+        ],
+        "wc_weaknesses": "447;626;36;208",
+        "wc_weaknesses_avg": [
+            329.25,
+            225.06818411317047
+        ],
+        "wc_justification": "66;222;60;110",
+        "wc_justification_avg": [
+            114.5,
+            64.9980768946282
+        ],
+        "wc_final_justification": ";;9;",
+        "wc_final_justification_avg": [
+            9.0,
+            0.0
+        ],
+        "wc_review": "730;1193;270;577",
+        "wc_review_avg": [
+            692.5,
+            333.07394073989036
+        ],
+        "openreview": "https://openreview.net/forum?id=E44d5hzEV0",
+        "paper_id": "or:E44d5hzEV0"
+    },
+    {
+        "id": "EiX4I37Xmr",
+        "title": "Extremal Contours: Gradient-driven contours for compact visual attribution",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=EiX4I37Xmr",
+        "review_value_format": "nullable-v1",
+        "reviewers": "bwpZ;uUNh;3o42;VFKL",
+        "rating": "2;4;4;5",
+        "rating_avg": [
+            3.75,
+            1.0897247358851685
+        ],
+        "confidence": "4;4;3;3",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "87;77;80;44",
+        "wc_summary_avg": [
+            72.0,
+            16.56804152578089
+        ],
+        "wc_strengths": "171;124;77;85",
+        "wc_strengths_avg": [
+            114.25,
+            37.278512577623054
+        ],
+        "wc_weaknesses": "447;158;109;70",
+        "wc_weaknesses_avg": [
+            196.0,
+            148.23123827317912
+        ],
+        "wc_justification": "311;80;36;40",
+        "wc_justification_avg": [
+            116.75,
+            113.46227346567669
+        ],
+        "wc_final_justification": "165;52;;14",
+        "wc_final_justification_avg": [
+            77.0,
+            64.13007614736371
+        ],
+        "wc_review": "1181;491;302;253",
+        "wc_review_avg": [
+            556.75,
+            371.20504778356667
+        ],
+        "openreview": "https://openreview.net/forum?id=EiX4I37Xmr",
+        "paper_id": "or:EiX4I37Xmr"
+    },
+    {
+        "id": "GRk65sJxpn",
+        "title": "Staying on the Manifold: Geometry-Aware Noise Injection",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=GRk65sJxpn",
+        "review_value_format": "nullable-v1",
+        "reviewers": "xjoU;srDo;pAVX;JDRu",
+        "rating": "1;4;4;4",
+        "rating_avg": [
+            3.25,
+            1.299038105676658
+        ],
+        "confidence": "3;3;2;3",
+        "confidence_avg": [
+            2.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "79;70;99;76",
+        "wc_summary_avg": [
+            81.0,
+            10.88577052853862
+        ],
+        "wc_strengths": "8;26;185;62",
+        "wc_strengths_avg": [
+            70.25,
+            69.04482239820739
+        ],
+        "wc_weaknesses": "416;217;45;51",
+        "wc_weaknesses_avg": [
+            182.25,
+            151.58392889749229
+        ],
+        "wc_justification": "114;70;1;17",
+        "wc_justification_avg": [
+            50.5,
+            44.67941360403021
+        ],
+        "wc_final_justification": ";;12;",
+        "wc_final_justification_avg": [
+            12.0,
+            0.0
+        ],
+        "wc_review": "617;383;342;206",
+        "wc_review_avg": [
+            387.0,
+            148.07261732001632
+        ],
+        "openreview": "https://openreview.net/forum?id=GRk65sJxpn",
+        "paper_id": "or:GRk65sJxpn"
+    },
+    {
+        "id": "GzfDFVRtsB",
+        "title": "Application of NLP Techniques for Detecting Movements Related to Disinformation Strategies on Social Media",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=GzfDFVRtsB",
+        "review_value_format": "nullable-v1",
+        "reviewers": "icgZ;3Uhf;2eZ1;PYCm",
+        "rating": "1;1;1;2",
+        "rating_avg": [
+            1.25,
+            0.4330127018922193
+        ],
+        "confidence": "5;4;5;4",
+        "confidence_avg": [
+            4.5,
+            0.5
+        ],
+        "wc_summary": "17;39;25;131",
+        "wc_summary_avg": [
+            53.0,
+            45.71651780264984
+        ],
+        "wc_strengths": "34;24;10;88",
+        "wc_strengths_avg": [
+            39.0,
+            29.546573405388315
+        ],
+        "wc_weaknesses": "93;156;198;160",
+        "wc_weaknesses_avg": [
+            151.75,
+            37.67210506462308
+        ],
+        "wc_justification": "18;13;63;101",
+        "wc_justification_avg": [
+            48.75,
+            35.90525727522364
+        ],
+        "wc_final_justification": "9;;63;",
+        "wc_final_justification_avg": [
+            36.0,
+            27.0
+        ],
+        "wc_review": "171;232;359;480",
+        "wc_review_avg": [
+            310.5,
+            119.06405838875139
+        ],
+        "openreview": "https://openreview.net/forum?id=GzfDFVRtsB",
+        "paper_id": "or:GzfDFVRtsB"
+    },
+    {
+        "id": "JEYdTb0lUH",
+        "title": "Bayesian Multi-Scale Neural Network for Crowd Counting",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=JEYdTb0lUH",
+        "review_value_format": "nullable-v1",
+        "reviewers": "5RmA;7S4K;Aubc;WooD",
+        "rating": "2;2;2;4",
+        "rating_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "confidence": "4;4;3;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "323;132;39;49",
+        "wc_summary_avg": [
+            135.75,
+            113.97669717973056
+        ],
+        "wc_strengths": "75;89;17;44",
+        "wc_strengths_avg": [
+            56.25,
+            27.904972675134445
+        ],
+        "wc_weaknesses": "122;119;42;33",
+        "wc_weaknesses_avg": [
+            79.0,
+            41.6353215431321
+        ],
+        "wc_justification": "137;66;10;22",
+        "wc_justification_avg": [
+            58.75,
+            49.75628101054178
+        ],
+        "wc_final_justification": "106;;;13",
+        "wc_final_justification_avg": [
+            59.5,
+            46.5
+        ],
+        "wc_review": "763;406;108;161",
+        "wc_review_avg": [
+            359.5,
+            258.66435780756495
+        ],
+        "openreview": "https://openreview.net/forum?id=JEYdTb0lUH",
+        "paper_id": "or:JEYdTb0lUH"
+    },
+    {
+        "id": "Khtjo6nLG8",
+        "title": "Investigating the relationship between diversity and generalization in over-parameterized deep neural networks",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Khtjo6nLG8",
+        "review_value_format": "nullable-v1",
+        "reviewers": "q5rq;LjMm;p4MW",
+        "rating": "2;4;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "44;121;99",
+        "wc_summary_avg": [
+            88.0,
+            32.38312317653544
+        ],
+        "wc_strengths": "58;39;42",
+        "wc_strengths_avg": [
+            46.333333333333336,
+            8.339997335464536
+        ],
+        "wc_weaknesses": "102;114;359",
+        "wc_weaknesses_avg": [
+            191.66666666666666,
+            118.42390899739048
+        ],
+        "wc_justification": "14;247;72",
+        "wc_justification_avg": [
+            111.0,
+            99.03871296955886
+        ],
+        "wc_final_justification": "51;;6",
+        "wc_final_justification_avg": [
+            28.5,
+            22.5
+        ],
+        "wc_review": "269;521;578",
+        "wc_review_avg": [
+            456.0,
+            134.2609399639374
+        ],
+        "openreview": "https://openreview.net/forum?id=Khtjo6nLG8",
+        "paper_id": "or:Khtjo6nLG8"
+    },
+    {
+        "id": "LGUIspPaxb",
+        "title": "Reflective Agents for Knowledge Graph Traversal",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=LGUIspPaxb",
+        "review_value_format": "nullable-v1",
+        "reviewers": "G4fr;KPc5;wVcL",
+        "rating": "2;4;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "confidence": "2;4;2",
+        "confidence_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "91;81;46",
+        "wc_summary_avg": [
+            72.66666666666667,
+            19.293061504650375
+        ],
+        "wc_strengths": "90;43;60",
+        "wc_strengths_avg": [
+            64.33333333333333,
+            19.430788855719562
+        ],
+        "wc_weaknesses": "274;91;42",
+        "wc_weaknesses_avg": [
+            135.66666666666666,
+            99.84098468175392
+        ],
+        "wc_justification": "83;84;25",
+        "wc_justification_avg": [
+            64.0,
+            27.58018612458347
+        ],
+        "wc_final_justification": "75;;",
+        "wc_final_justification_avg": [
+            75.0,
+            0.0
+        ],
+        "wc_review": "613;299;173",
+        "wc_review_avg": [
+            361.6666666666667,
+            185.01411357575458
+        ],
+        "openreview": "https://openreview.net/forum?id=LGUIspPaxb",
+        "paper_id": "or:LGUIspPaxb"
+    },
+    {
+        "id": "MKNQxmmF29",
+        "title": "Case study of machine learning using meteorological data",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=MKNQxmmF29",
+        "review_value_format": "nullable-v1",
+        "reviewers": "YrPv;hntX;M2z5;ZVW7",
+        "rating": "1;1;1;2",
+        "rating_avg": [
+            1.25,
+            0.4330127018922193
+        ],
+        "confidence": "4;5;5;4",
+        "confidence_avg": [
+            4.5,
+            0.5
+        ],
+        "wc_summary": "69;204;46;151",
+        "wc_summary_avg": [
+            117.5,
+            63.381779716256
+        ],
+        "wc_strengths": "51;25;17;58",
+        "wc_strengths_avg": [
+            37.75,
+            17.166464400102893
+        ],
+        "wc_weaknesses": "403;338;38;173",
+        "wc_weaknesses_avg": [
+            238.0,
+            142.69723192830335
+        ],
+        "wc_justification": "92;218;136;78",
+        "wc_justification_avg": [
+            131.0,
+            54.59853477887479
+        ],
+        "wc_final_justification": "62;;56;81",
+        "wc_final_justification_avg": [
+            66.33333333333333,
+            10.656244908763854
+        ],
+        "wc_review": "677;785;293;541",
+        "wc_review_avg": [
+            574.0,
+            183.83416439824236
+        ],
+        "openreview": "https://openreview.net/forum?id=MKNQxmmF29",
+        "paper_id": "or:MKNQxmmF29"
+    },
+    {
+        "id": "MXUyWxQJIu",
+        "title": "Impact of Optimizing Synthetic Image Similarity on  Downstream Task Augmentation",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=MXUyWxQJIu",
+        "review_value_format": "nullable-v1",
+        "reviewers": "o9rv;dKRN;6TiN;TkBz",
+        "rating": "2;2;2;4",
+        "rating_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "confidence": "4;4;4;3",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "85;114;58;79",
+        "wc_summary_avg": [
+            84.0,
+            20.0124960961895
+        ],
+        "wc_strengths": "138;88;60;142",
+        "wc_strengths_avg": [
+            107.0,
+            34.48187929913333
+        ],
+        "wc_weaknesses": "413;376;62;68",
+        "wc_weaknesses_avg": [
+            229.75,
+            165.28214513370764
+        ],
+        "wc_justification": "57;170;49;64",
+        "wc_justification_avg": [
+            85.0,
+            49.36091571273774
+        ],
+        "wc_final_justification": "3;22;;15",
+        "wc_final_justification_avg": [
+            13.333333333333334,
+            7.84573486395988
+        ],
+        "wc_review": "696;770;229;368",
+        "wc_review_avg": [
+            515.75,
+            224.2703446735658
+        ],
+        "openreview": "https://openreview.net/forum?id=MXUyWxQJIu",
+        "paper_id": "or:MXUyWxQJIu"
+    },
+    {
+        "id": "N5Y1FoRfiY",
+        "title": "Predicting Calving Events in Antarctica using Machine Learning",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=N5Y1FoRfiY",
+        "review_value_format": "nullable-v1",
+        "reviewers": "t1tR;CjxL;vmBi",
+        "rating": "2;2;4",
+        "rating_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "58;172;73",
+        "wc_summary_avg": [
+            101.0,
+            50.57667446560717
+        ],
+        "wc_strengths": "42;200;63",
+        "wc_strengths_avg": [
+            101.66666666666667,
+            70.05870554201114
+        ],
+        "wc_weaknesses": "370;1342;166",
+        "wc_weaknesses_avg": [
+            626.0,
+            513.0925842379717
+        ],
+        "wc_justification": "26;224;116",
+        "wc_justification_avg": [
+            122.0,
+            80.94442537939224
+        ],
+        "wc_final_justification": "28;;",
+        "wc_final_justification_avg": [
+            28.0,
+            0.0
+        ],
+        "wc_review": "524;1938;418",
+        "wc_review_avg": [
+            960.0,
+            692.9030716244998
+        ],
+        "openreview": "https://openreview.net/forum?id=N5Y1FoRfiY",
+        "paper_id": "or:N5Y1FoRfiY"
+    },
+    {
+        "id": "Np3uIwXltO",
+        "title": "Hybrid Concept-based Models: Using Concepts to Improve Neural Networks\u2019 Accuracy",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Np3uIwXltO",
+        "review_value_format": "nullable-v1",
+        "reviewers": "qsqB;Ypkq;W8Xe;YWSc",
+        "rating": "1;2;4;5",
+        "rating_avg": [
+            3.0,
+            1.5811388300841898
+        ],
+        "confidence": "5;4;4;4",
+        "confidence_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "wc_summary": "52;124;56;119",
+        "wc_summary_avg": [
+            87.75,
+            33.825840713868445
+        ],
+        "wc_strengths": "14;254;53;125",
+        "wc_strengths_avg": [
+            111.5,
+            91.40158641949274
+        ],
+        "wc_weaknesses": "194;890;39;95",
+        "wc_weaknesses_avg": [
+            304.5,
+            342.5642275544836
+        ],
+        "wc_justification": "21;151;47;16",
+        "wc_justification_avg": [
+            58.75,
+            54.545279355779265
+        ],
+        "wc_final_justification": "79;;;",
+        "wc_final_justification_avg": [
+            79.0,
+            0.0
+        ],
+        "wc_review": "360;1419;195;355",
+        "wc_review_avg": [
+            582.25,
+            487.634789058369
+        ],
+        "openreview": "https://openreview.net/forum?id=Np3uIwXltO",
+        "paper_id": "or:Np3uIwXltO"
+    },
+    {
+        "id": "O1hGYdFm7K",
+        "title": "CID: Measuring Feature Importance Through Counterfactual Distributions",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=O1hGYdFm7K",
+        "review_value_format": "nullable-v1",
+        "reviewers": "2ZQu;reje;FdrB",
+        "rating": "4;4;4",
+        "rating_avg": [
+            4.0,
+            0.0
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "84;118;235",
+        "wc_summary_avg": [
+            145.66666666666666,
+            64.6752571613665
+        ],
+        "wc_strengths": "34;54;113",
+        "wc_strengths_avg": [
+            67.0,
+            33.53605025441527
+        ],
+        "wc_weaknesses": "406;173;67",
+        "wc_weaknesses_avg": [
+            215.33333333333334,
+            141.59645318847345
+        ],
+        "wc_justification": "46;57;415",
+        "wc_justification_avg": [
+            172.66666666666666,
+            171.4143777192826
+        ],
+        "wc_final_justification": "33;;",
+        "wc_final_justification_avg": [
+            33.0,
+            0.0
+        ],
+        "wc_review": "603;402;830",
+        "wc_review_avg": [
+            611.6666666666666,
+            174.83770251928564
+        ],
+        "openreview": "https://openreview.net/forum?id=O1hGYdFm7K",
+        "paper_id": "or:O1hGYdFm7K"
+    },
+    {
+        "id": "ORr6j65FbA",
+        "title": "Kolmogorov\u2013Arnold Networks for Cross-Domain Time-Series Modeling in Health and Activity Monitoring",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ORr6j65FbA",
+        "review_value_format": "nullable-v1",
+        "reviewers": "nHgn;B7hZ;QeyQ",
+        "rating": "4;4;5",
+        "rating_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "222;63;83",
+        "wc_summary_avg": [
+            122.66666666666667,
+            70.71224944959836
+        ],
+        "wc_strengths": "169;81;215",
+        "wc_strengths_avg": [
+            155.0,
+            55.59376463837169
+        ],
+        "wc_weaknesses": "315;206;401",
+        "wc_weaknesses_avg": [
+            307.3333333333333,
+            79.79278719839839
+        ],
+        "wc_justification": "149;61;70",
+        "wc_justification_avg": [
+            93.33333333333333,
+            39.53338954464807
+        ],
+        "wc_final_justification": ";74;80",
+        "wc_final_justification_avg": [
+            77.0,
+            3.0
+        ],
+        "wc_review": "855;485;849",
+        "wc_review_avg": [
+            729.6666666666666,
+            173.0227987546407
+        ],
+        "openreview": "https://openreview.net/forum?id=ORr6j65FbA",
+        "paper_id": "or:ORr6j65FbA"
+    },
+    {
+        "id": "Pr22XVnMW1",
+        "title": "Learning Normal Patterns in Musical Loops",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Pr22XVnMW1",
+        "review_value_format": "nullable-v1",
+        "reviewers": "JZWr;iTmE;fwgg;BdVZ",
+        "rating": "2;4;4;5",
+        "rating_avg": [
+            3.75,
+            1.0897247358851685
+        ],
+        "confidence": "3;3;4;3",
+        "confidence_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "wc_summary": "73;83;134;100",
+        "wc_summary_avg": [
+            97.5,
+            23.178653972998518
+        ],
+        "wc_strengths": "55;70;122;45",
+        "wc_strengths_avg": [
+            73.0,
+            29.656365252673833
+        ],
+        "wc_weaknesses": "147;88;98;351",
+        "wc_weaknesses_avg": [
+            171.0,
+            106.29440248667848
+        ],
+        "wc_justification": "28;273;81;27",
+        "wc_justification_avg": [
+            102.25,
+            100.9736970700786
+        ],
+        "wc_final_justification": ";;194;71",
+        "wc_final_justification_avg": [
+            132.5,
+            61.5
+        ],
+        "wc_review": "303;514;629;594",
+        "wc_review_avg": [
+            510.0,
+            126.572113832392
+        ],
+        "openreview": "https://openreview.net/forum?id=Pr22XVnMW1",
+        "paper_id": "or:Pr22XVnMW1"
+    },
+    {
+        "id": "QAvfZz2GXL",
+        "title": "FLEX: Feature Importance from Layered Counterfactual Explanations",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=QAvfZz2GXL",
+        "review_value_format": "nullable-v1",
+        "reviewers": "jYcN;wYv9;E9hH",
+        "rating": "2;2;4",
+        "rating_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "66;72;98",
+        "wc_summary_avg": [
+            78.66666666666667,
+            13.888444437333106
+        ],
+        "wc_strengths": "71;52;81",
+        "wc_strengths_avg": [
+            68.0,
+            12.027745701779143
+        ],
+        "wc_weaknesses": "267;152;39",
+        "wc_weaknesses_avg": [
+            152.66666666666666,
+            93.08180392655818
+        ],
+        "wc_justification": "104;104;200",
+        "wc_justification_avg": [
+            136.0,
+            45.254833995939045
+        ],
+        "wc_final_justification": "75;;",
+        "wc_final_justification_avg": [
+            75.0,
+            0.0
+        ],
+        "wc_review": "583;380;418",
+        "wc_review_avg": [
+            460.3333333333333,
+            88.11482407757632
+        ],
+        "openreview": "https://openreview.net/forum?id=QAvfZz2GXL",
+        "paper_id": "or:QAvfZz2GXL"
+    },
+    {
+        "id": "QbuKvsQ2BE",
+        "title": "How PARTs assemble into wholes: Learning the relative composition of images",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=QbuKvsQ2BE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "zTG3;KDLR;7a23;8Dwr",
+        "rating": "2;4;4;4",
+        "rating_avg": [
+            3.5,
+            0.8660254037844386
+        ],
+        "confidence": "3;4;3;3",
+        "confidence_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "wc_summary": "67;94;198;43",
+        "wc_summary_avg": [
+            100.5,
+            59.112181485714096
+        ],
+        "wc_strengths": "41;67;134;74",
+        "wc_strengths_avg": [
+            79.0,
+            34.05143168796284
+        ],
+        "wc_weaknesses": "122;78;71;181",
+        "wc_weaknesses_avg": [
+            113.0,
+            43.85772451917678
+        ],
+        "wc_justification": "97;55;153;47",
+        "wc_justification_avg": [
+            88.0,
+            42.05948168962618
+        ],
+        "wc_final_justification": ";;;55",
+        "wc_final_justification_avg": [
+            55.0,
+            0.0
+        ],
+        "wc_review": "327;294;556;400",
+        "wc_review_avg": [
+            394.25,
+            100.95636433628144
+        ],
+        "openreview": "https://openreview.net/forum?id=QbuKvsQ2BE",
+        "paper_id": "or:QbuKvsQ2BE"
+    },
+    {
+        "id": "RISwTDr6gO",
+        "title": "Zero-Shot Pedestrian Detection in Autonomous Driving Systems under Day vs Night Conditions",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=RISwTDr6gO",
+        "review_value_format": "nullable-v1",
+        "reviewers": "gWgz;6S3e;VMRN;xSMA",
+        "rating": "1;2;2;4",
+        "rating_avg": [
+            2.25,
+            1.0897247358851685
+        ],
+        "confidence": "4;4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "128;148;45;103",
+        "wc_summary_avg": [
+            106.0,
+            38.658763560155414
+        ],
+        "wc_strengths": "73;212;17;97",
+        "wc_strengths_avg": [
+            99.75,
+            71.0118828084427
+        ],
+        "wc_weaknesses": "626;144;211;206",
+        "wc_weaknesses_avg": [
+            296.75,
+            191.9158344170694
+        ],
+        "wc_justification": "65;104;28;14",
+        "wc_justification_avg": [
+            52.75,
+            34.966948680146515
+        ],
+        "wc_final_justification": "16;;16;42",
+        "wc_final_justification_avg": [
+            24.666666666666668,
+            12.256517540566824
+        ],
+        "wc_review": "908;608;317;462",
+        "wc_review_avg": [
+            573.75,
+            218.69199230881776
+        ],
+        "openreview": "https://openreview.net/forum?id=RISwTDr6gO",
+        "paper_id": "or:RISwTDr6gO"
+    },
+    {
+        "id": "RPWfbmZFdO",
+        "title": "RAG in the Aerospace Domain: A Retrieval, Generation, and User Evaluation for NASA Documentation",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=RPWfbmZFdO",
+        "review_value_format": "nullable-v1",
+        "reviewers": "rCXu;B72E;1rUX",
+        "rating": "2;2;4",
+        "rating_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "confidence": "4;4;5",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "37;315;553",
+        "wc_summary_avg": [
+            301.6666666666667,
+            210.86699336048042
+        ],
+        "wc_strengths": "34;107;189",
+        "wc_strengths_avg": [
+            110.0,
+            63.31403214664713
+        ],
+        "wc_weaknesses": "125;368;356",
+        "wc_weaknesses_avg": [
+            283.0,
+            111.83022847155415
+        ],
+        "wc_justification": "33;143;98",
+        "wc_justification_avg": [
+            91.33333333333333,
+            45.154057280480224
+        ],
+        "wc_final_justification": ";59;",
+        "wc_final_justification_avg": [
+            59.0,
+            0.0
+        ],
+        "wc_review": "229;992;1196",
+        "wc_review_avg": [
+            805.6666666666666,
+            416.18291918605
+        ],
+        "openreview": "https://openreview.net/forum?id=RPWfbmZFdO",
+        "paper_id": "or:RPWfbmZFdO"
+    },
+    {
+        "id": "ReVYgZMAut",
+        "title": "Towards Visual Re-Identification of Fish using Fine-Grained Classification for Electronic Monitoring in Fisheries",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ReVYgZMAut",
+        "review_value_format": "nullable-v1",
+        "reviewers": "tZ22;vvrf;ggpc",
+        "rating": "2;4;5",
+        "rating_avg": [
+            3.6666666666666665,
+            1.247219128924647
+        ],
+        "confidence": "4;4;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "70;168;121",
+        "wc_summary_avg": [
+            119.66666666666667,
+            40.0194397206602
+        ],
+        "wc_strengths": "68;212;160",
+        "wc_strengths_avg": [
+            146.66666666666666,
+            59.53896949804295
+        ],
+        "wc_weaknesses": "270;130;198",
+        "wc_weaknesses_avg": [
+            199.33333333333334,
+            57.16253629393604
+        ],
+        "wc_justification": "41;129;39",
+        "wc_justification_avg": [
+            69.66666666666667,
+            41.96294661828324
+        ],
+        "wc_final_justification": "75;;",
+        "wc_final_justification_avg": [
+            75.0,
+            0.0
+        ],
+        "wc_review": "524;639;518",
+        "wc_review_avg": [
+            560.3333333333334,
+            55.67963920700476
+        ],
+        "openreview": "https://openreview.net/forum?id=ReVYgZMAut",
+        "paper_id": "or:ReVYgZMAut"
+    },
+    {
+        "id": "TFQYxIUglD",
+        "title": "Preserving Ordinality in Diabetic Retinopathy Grading through a Distribution-Based Loss Function",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=TFQYxIUglD",
+        "review_value_format": "nullable-v1",
+        "reviewers": "g3yL;1gRT;Gm2L;UYJy",
+        "rating": "2;5;5;5",
+        "rating_avg": [
+            4.25,
+            1.299038105676658
+        ],
+        "confidence": "4;4;4;3",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "52;57;103;180",
+        "wc_summary_avg": [
+            98.0,
+            51.34685968976097
+        ],
+        "wc_strengths": "50;40;35;300",
+        "wc_strengths_avg": [
+            106.25,
+            111.99190818983307
+        ],
+        "wc_weaknesses": "228;44;384;475",
+        "wc_weaknesses_avg": [
+            282.75,
+            163.71526349122124
+        ],
+        "wc_justification": "65;31;87;146",
+        "wc_justification_avg": [
+            82.25,
+            41.86511077257529
+        ],
+        "wc_final_justification": ";31;;",
+        "wc_final_justification_avg": [
+            31.0,
+            0.0
+        ],
+        "wc_review": "395;203;609;1101",
+        "wc_review_avg": [
+            577.0,
+            334.888040992807
+        ],
+        "openreview": "https://openreview.net/forum?id=TFQYxIUglD",
+        "paper_id": "or:TFQYxIUglD"
+    },
+    {
+        "id": "TGk5TQNh18",
+        "title": "AI-Enabled Vessels Segmentation Model for Real-Time Laparoscopic Ultrasound Imaging",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=TGk5TQNh18",
+        "review_value_format": "nullable-v1",
+        "reviewers": "8EyZ;sXEu;U6LV;sg7C",
+        "rating": "4;4;4;4",
+        "rating_avg": [
+            4.0,
+            0.0
+        ],
+        "confidence": "4;5;4;4",
+        "confidence_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "wc_summary": "295;83;52;50",
+        "wc_summary_avg": [
+            120.0,
+            101.87983117379024
+        ],
+        "wc_strengths": "71;71;42;30",
+        "wc_strengths_avg": [
+            53.5,
+            18.006943105369107
+        ],
+        "wc_weaknesses": "172;705;50;69",
+        "wc_weaknesses_avg": [
+            249.0,
+            267.3321903549963
+        ],
+        "wc_justification": "310;31;25;11",
+        "wc_justification_avg": [
+            94.25,
+            124.77454668320779
+        ],
+        "wc_review": "848;890;169;160",
+        "wc_review_avg": [
+            516.75,
+            352.5772078566622
+        ],
+        "openreview": "https://openreview.net/forum?id=TGk5TQNh18",
+        "paper_id": "or:TGk5TQNh18"
+    },
+    {
+        "id": "TM2j0oWC0Y",
+        "title": "Agentic AI for Enhanced Research Paper Authoring: A System Featuring Verifiable Citation and Intelligent Data Integration NLDL #42",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=TM2j0oWC0Y",
+        "review_value_format": "nullable-v1",
+        "reviewers": "2S7y;wmNV;6VZ7;9CLL",
+        "rating": "1;1;1;1",
+        "rating_avg": [
+            1.0,
+            0.0
+        ],
+        "confidence": "5;5;5;5",
+        "confidence_avg": [
+            5.0,
+            0.0
+        ],
+        "wc_summary": "30;149;22;52",
+        "wc_summary_avg": [
+            63.25,
+            50.71180828958873
+        ],
+        "wc_strengths": "2;84;12;21",
+        "wc_strengths_avg": [
+            29.75,
+            32.03416145304884
+        ],
+        "wc_weaknesses": "18;248;28;238",
+        "wc_weaknesses_avg": [
+            133.0,
+            110.11357772772621
+        ],
+        "wc_justification": "18;102;64;75",
+        "wc_justification_avg": [
+            64.75,
+            30.326349928733592
+        ],
+        "wc_final_justification": "5;;10;12",
+        "wc_final_justification_avg": [
+            9.0,
+            2.943920288775949
+        ],
+        "wc_review": "73;583;136;398",
+        "wc_review_avg": [
+            297.5,
+            204.9957316628812
+        ],
+        "openreview": "https://openreview.net/forum?id=TM2j0oWC0Y",
+        "paper_id": "or:TM2j0oWC0Y"
+    },
+    {
+        "id": "UWmKMU50sk",
+        "title": "GTVMin-Enhanced Federated Learning for Regional Energy Forecasting in Europe",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=UWmKMU50sk",
+        "review_value_format": "nullable-v1",
+        "reviewers": "YaSU;vSTP;2H2n",
+        "rating": "1;2;2",
+        "rating_avg": [
+            1.6666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "13;195;50",
+        "wc_summary_avg": [
+            86.0,
+            78.54085985438832
+        ],
+        "wc_strengths": "8;65;8",
+        "wc_strengths_avg": [
+            27.0,
+            26.870057685088806
+        ],
+        "wc_weaknesses": "143;250;122",
+        "wc_weaknesses_avg": [
+            171.66666666666666,
+            56.04958122551457
+        ],
+        "wc_justification": "74;46;13",
+        "wc_justification_avg": [
+            44.333333333333336,
+            24.931015935086872
+        ],
+        "wc_final_justification": ";;39",
+        "wc_final_justification_avg": [
+            39.0,
+            0.0
+        ],
+        "wc_review": "238;556;232",
+        "wc_review_avg": [
+            342.0,
+            151.3406752991409
+        ],
+        "openreview": "https://openreview.net/forum?id=UWmKMU50sk",
+        "paper_id": "or:UWmKMU50sk"
+    },
+    {
+        "id": "V1aCgqLTeY",
+        "title": "Comparing Foundation Models for Medical Images: A Study on Limited Data and Generalization",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=V1aCgqLTeY",
+        "review_value_format": "nullable-v1",
+        "reviewers": "y93V;p5JL;tvQC;mVyE",
+        "rating": "2;2;4;4",
+        "rating_avg": [
+            3.0,
+            1.0
+        ],
+        "confidence": "4;5;4;4",
+        "confidence_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "wc_summary": "94;114;189;247",
+        "wc_summary_avg": [
+            161.0,
+            60.987703678692476
+        ],
+        "wc_strengths": "96;66;72;156",
+        "wc_strengths_avg": [
+            97.5,
+            35.59143155311401
+        ],
+        "wc_weaknesses": "184;179;512;153",
+        "wc_weaknesses_avg": [
+            257.0,
+            147.6939402954637
+        ],
+        "wc_justification": "68;99;51;68",
+        "wc_justification_avg": [
+            71.5,
+            17.327723451163457
+        ],
+        "wc_final_justification": "9;110;35;51",
+        "wc_final_justification_avg": [
+            51.25,
+            37.08352059877811
+        ],
+        "wc_review": "451;568;859;675",
+        "wc_review_avg": [
+            638.25,
+            150.06561065080834
+        ],
+        "openreview": "https://openreview.net/forum?id=V1aCgqLTeY",
+        "paper_id": "or:V1aCgqLTeY"
+    },
+    {
+        "id": "XVcAe5V5bW",
+        "title": "MTVNet: Multi-Contextual Transformers for Volumes \u2013 Network for Super-Resolution with Long-Range Interactions",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=XVcAe5V5bW",
+        "review_value_format": "nullable-v1",
+        "reviewers": "v6ki;KGvZ;ohW5;qmrh",
+        "rating": "4;4;4;4",
+        "rating_avg": [
+            4.0,
+            0.0
+        ],
+        "confidence": "3;5;4;3",
+        "confidence_avg": [
+            3.75,
+            0.82915619758885
+        ],
+        "wc_summary": "91;98;96;484",
+        "wc_summary_avg": [
+            192.25,
+            168.46123441314325
+        ],
+        "wc_strengths": "85;101;51;194",
+        "wc_strengths_avg": [
+            107.75,
+            52.96874078171011
+        ],
+        "wc_weaknesses": "196;165;106;349",
+        "wc_weaknesses_avg": [
+            204.0,
+            89.74129484245255
+        ],
+        "wc_justification": "53;52;22;120",
+        "wc_justification_avg": [
+            61.75,
+            35.86345633092271
+        ],
+        "wc_final_justification": "19;;;",
+        "wc_final_justification_avg": [
+            19.0,
+            0.0
+        ],
+        "wc_review": "444;416;275;1147",
+        "wc_review_avg": [
+            570.5,
+            338.948742437555
+        ],
+        "openreview": "https://openreview.net/forum?id=XVcAe5V5bW",
+        "paper_id": "or:XVcAe5V5bW"
+    },
+    {
+        "id": "aHHQByxsjB",
+        "title": "Design and Evaluation of a Geometric Algebra-Based Graph Neural Network for Molecular Property Prediction",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=aHHQByxsjB",
+        "review_value_format": "nullable-v1",
+        "reviewers": "n5a5;Ngnf;28Uk;ydoS",
+        "rating": "2;2;4;4",
+        "rating_avg": [
+            3.0,
+            1.0
+        ],
+        "confidence": "5;3;4;3",
+        "confidence_avg": [
+            3.75,
+            0.82915619758885
+        ],
+        "wc_summary": "48;45;149;23",
+        "wc_summary_avg": [
+            66.25,
+            48.74102481483129
+        ],
+        "wc_strengths": "141;46;160;66",
+        "wc_strengths_avg": [
+            103.25,
+            48.24611383313686
+        ],
+        "wc_weaknesses": "352;183;190;105",
+        "wc_weaknesses_avg": [
+            207.5,
+            89.85126598996811
+        ],
+        "wc_justification": "81;40;93;32",
+        "wc_justification_avg": [
+            61.5,
+            26.004807247891687
+        ],
+        "wc_final_justification": ";;67;",
+        "wc_final_justification_avg": [
+            67.0,
+            0.0
+        ],
+        "wc_review": "622;314;659;226",
+        "wc_review_avg": [
+            455.25,
+            188.29946229344364
+        ],
+        "openreview": "https://openreview.net/forum?id=aHHQByxsjB",
+        "paper_id": "or:aHHQByxsjB"
+    },
+    {
+        "id": "dIvjbeaZFL",
+        "title": "Near-future extreme sea level predictions from physics-informed deep networks",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=dIvjbeaZFL",
+        "review_value_format": "nullable-v1",
+        "reviewers": "JKX5;cyHJ;qXR7;FCHA",
+        "rating": "1;1;4;4",
+        "rating_avg": [
+            2.5,
+            1.5
+        ],
+        "confidence": "4;2;3;4",
+        "confidence_avg": [
+            3.25,
+            0.82915619758885
+        ],
+        "wc_summary": "43;61;48;340",
+        "wc_summary_avg": [
+            123.0,
+            125.45716400429272
+        ],
+        "wc_strengths": "47;31;93;158",
+        "wc_strengths_avg": [
+            82.25,
+            49.30200300190653
+        ],
+        "wc_weaknesses": "329;293;175;72",
+        "wc_weaknesses_avg": [
+            217.25,
+            101.37646423110247
+        ],
+        "wc_justification": "114;59;43;59",
+        "wc_justification_avg": [
+            68.75,
+            26.929305598176867
+        ],
+        "wc_final_justification": "83;;;",
+        "wc_final_justification_avg": [
+            83.0,
+            0.0
+        ],
+        "wc_review": "616;444;359;629",
+        "wc_review_avg": [
+            512.0,
+            114.60584627321592
+        ],
+        "openreview": "https://openreview.net/forum?id=dIvjbeaZFL",
+        "paper_id": "or:dIvjbeaZFL"
+    },
+    {
+        "id": "dngwxhOy5A",
+        "title": "Geometrically Constrained and Token-Based Probabilistic Spatial Transformers",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=dngwxhOy5A",
+        "review_value_format": "nullable-v1",
+        "reviewers": "GK1R;b24N;k21x;vrwj",
+        "rating": "2;2;2;4",
+        "rating_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "confidence": "4;3;3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "132;76;136;133",
+        "wc_summary_avg": [
+            119.25,
+            25.01374622082826
+        ],
+        "wc_strengths": "59;103;71;91",
+        "wc_strengths_avg": [
+            81.0,
+            17.08800749063506
+        ],
+        "wc_weaknesses": "582;352;494;170",
+        "wc_weaknesses_avg": [
+            399.5,
+            155.8549004683523
+        ],
+        "wc_justification": "70;254;77;112",
+        "wc_justification_avg": [
+            128.25,
+            74.32487806919026
+        ],
+        "wc_final_justification": "15;85;150;8",
+        "wc_final_justification_avg": [
+            64.5,
+            57.82084399245656
+        ],
+        "wc_review": "858;870;928;514",
+        "wc_review_avg": [
+            792.5,
+            162.95628248091572
+        ],
+        "openreview": "https://openreview.net/forum?id=dngwxhOy5A",
+        "paper_id": "or:dngwxhOy5A"
+    },
+    {
+        "id": "gIAWv3jFzH",
+        "title": "Predictive and Explanatory Uncertainties in Graph Neural Networks: A Case Study in Molecular Property Prediction",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=gIAWv3jFzH",
+        "review_value_format": "nullable-v1",
+        "reviewers": "XuLc;MNpF;beeu;ABYC",
+        "rating": "1;2;2;4",
+        "rating_avg": [
+            2.25,
+            1.0897247358851685
+        ],
+        "confidence": "5;4;4;3",
+        "confidence_avg": [
+            4.0,
+            0.7071067811865476
+        ],
+        "wc_summary": "61;65;128;61",
+        "wc_summary_avg": [
+            78.75,
+            28.481353549296074
+        ],
+        "wc_strengths": "8;54;71;99",
+        "wc_strengths_avg": [
+            58.0,
+            33.03785707336358
+        ],
+        "wc_weaknesses": "875;213;108;75",
+        "wc_weaknesses_avg": [
+            317.75,
+            325.73867977260545
+        ],
+        "wc_justification": "22;38;99;86",
+        "wc_justification_avg": [
+            61.25,
+            32.08874413248359
+        ],
+        "wc_final_justification": "50;;45;",
+        "wc_final_justification_avg": [
+            47.5,
+            2.5
+        ],
+        "wc_review": "1016;370;451;321",
+        "wc_review_avg": [
+            539.5,
+            278.99686378165615
+        ],
+        "openreview": "https://openreview.net/forum?id=gIAWv3jFzH",
+        "paper_id": "or:gIAWv3jFzH"
+    },
+    {
+        "id": "gVdQBlZ0Cj",
+        "title": "Analyzing Fairness of Neural Network Prediction via Counterfactual Dataset Generation",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=gVdQBlZ0Cj",
+        "review_value_format": "nullable-v1",
+        "reviewers": "L1sa;cfFj;fMrK",
+        "rating": "4;4;4",
+        "rating_avg": [
+            4.0,
+            0.0
+        ],
+        "confidence": "3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "137;262;80",
+        "wc_summary_avg": [
+            159.66666666666666,
+            76.010233229188
+        ],
+        "wc_strengths": "86;72;123",
+        "wc_strengths_avg": [
+            93.66666666666667,
+            21.51485275080657
+        ],
+        "wc_weaknesses": "274;100;148",
+        "wc_weaknesses_avg": [
+            174.0,
+            73.37574531137656
+        ],
+        "wc_justification": "95;53;46",
+        "wc_justification_avg": [
+            64.66666666666667,
+            21.638443156156644
+        ],
+        "wc_final_justification": "79;;",
+        "wc_final_justification_avg": [
+            79.0,
+            0.0
+        ],
+        "wc_review": "671;487;397",
+        "wc_review_avg": [
+            518.3333333333334,
+            114.03313358649562
+        ],
+        "openreview": "https://openreview.net/forum?id=gVdQBlZ0Cj",
+        "paper_id": "or:gVdQBlZ0Cj"
+    },
+    {
+        "id": "gys1CGbZ93",
+        "title": "Liver, vessel, and tumor segmentation from partially labeled CT and multi-label masked learning",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=gys1CGbZ93",
+        "review_value_format": "nullable-v1",
+        "reviewers": "arAZ;GzSH;ecTN;Qn1g",
+        "rating": "2;2;2;4",
+        "rating_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "confidence": "4;3;5;4",
+        "confidence_avg": [
+            4.0,
+            0.7071067811865476
+        ],
+        "wc_summary": "64;71;99;159",
+        "wc_summary_avg": [
+            98.25,
+            37.43911724386674
+        ],
+        "wc_strengths": "27;43;96;150",
+        "wc_strengths_avg": [
+            79.0,
+            48.295962564173
+        ],
+        "wc_weaknesses": "33;130;186;481",
+        "wc_weaknesses_avg": [
+            207.5,
+            167.12345736012045
+        ],
+        "wc_justification": "13;53;80;81",
+        "wc_justification_avg": [
+            56.75,
+            27.643941470058138
+        ],
+        "wc_final_justification": ";;;129",
+        "wc_final_justification_avg": [
+            129.0,
+            0.0
+        ],
+        "wc_review": "137;297;461;1000",
+        "wc_review_avg": [
+            473.75,
+            324.70861938051473
+        ],
+        "openreview": "https://openreview.net/forum?id=gys1CGbZ93",
+        "paper_id": "or:gys1CGbZ93"
+    },
+    {
+        "id": "hbzpEmhMvx",
+        "title": "On the Generalisation of Koopman Representations for Chaotic System Control",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=hbzpEmhMvx",
+        "review_value_format": "nullable-v1",
+        "reviewers": "MyzZ;xDwC;MsmV;FT8w",
+        "rating": "4;4;4;5",
+        "rating_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "confidence": "3;5;2;3",
+        "confidence_avg": [
+            3.25,
+            1.0897247358851685
+        ],
+        "wc_summary": "179;141;152;41",
+        "wc_summary_avg": [
+            128.25,
+            52.236840448097546
+        ],
+        "wc_strengths": "100;79;72;95",
+        "wc_strengths_avg": [
+            86.5,
+            11.412712210513327
+        ],
+        "wc_weaknesses": "97;60;85;405",
+        "wc_weaknesses_avg": [
+            161.75,
+            141.07334085503186
+        ],
+        "wc_justification": "117;65;29;33",
+        "wc_justification_avg": [
+            61.0,
+            35.21363372331802
+        ],
+        "wc_final_justification": ";;;26",
+        "wc_final_justification_avg": [
+            26.0,
+            0.0
+        ],
+        "wc_review": "493;345;338;600",
+        "wc_review_avg": [
+            444.0,
+            109.28632119345953
+        ],
+        "openreview": "https://openreview.net/forum?id=hbzpEmhMvx",
+        "paper_id": "or:hbzpEmhMvx"
+    },
+    {
+        "id": "k4zOV54nP4",
+        "title": "Explaining Latent Representations of Neural Networks with Archetypal Analysis",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=k4zOV54nP4",
+        "review_value_format": "nullable-v1",
+        "reviewers": "ePsb;KjZL;TsX6",
+        "rating": "2;4;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "confidence": "4;2;4",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "wc_summary": "202;55;14",
+        "wc_summary_avg": [
+            90.33333333333333,
+            80.7148616358158
+        ],
+        "wc_strengths": "66;38;87",
+        "wc_strengths_avg": [
+            63.666666666666664,
+            20.07209228976613
+        ],
+        "wc_weaknesses": "215;249;165",
+        "wc_weaknesses_avg": [
+            209.66666666666666,
+            34.49959742116163
+        ],
+        "wc_justification": "109;38;42",
+        "wc_justification_avg": [
+            63.0,
+            32.567877834864625
+        ],
+        "wc_final_justification": "143;;48",
+        "wc_final_justification_avg": [
+            95.5,
+            47.5
+        ],
+        "wc_review": "735;380;356",
+        "wc_review_avg": [
+            490.3333333333333,
+            173.2826849078952
+        ],
+        "openreview": "https://openreview.net/forum?id=k4zOV54nP4",
+        "paper_id": "or:k4zOV54nP4"
+    },
+    {
+        "id": "lPzJY3otYB",
+        "title": "Physiological Signal Imputation using Reservoir Computing Energy-Based Models",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=lPzJY3otYB",
+        "review_value_format": "nullable-v1",
+        "reviewers": "PtK4;cWCH;iayJ",
+        "rating": "2;2;4",
+        "rating_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "72;97;89",
+        "wc_summary_avg": [
+            86.0,
+            10.424330514074594
+        ],
+        "wc_strengths": "235;110;78",
+        "wc_strengths_avg": [
+            141.0,
+            67.73969786370964
+        ],
+        "wc_weaknesses": "456;135;23",
+        "wc_weaknesses_avg": [
+            204.66666666666666,
+            183.507190292067
+        ],
+        "wc_justification": "75;179;55",
+        "wc_justification_avg": [
+            103.0,
+            54.35684562837202
+        ],
+        "wc_final_justification": "188;;",
+        "wc_final_justification_avg": [
+            188.0,
+            0.0
+        ],
+        "wc_review": "1026;521;245",
+        "wc_review_avg": [
+            597.3333333333334,
+            323.3783473820651
+        ],
+        "openreview": "https://openreview.net/forum?id=lPzJY3otYB",
+        "paper_id": "or:lPzJY3otYB"
+    },
+    {
+        "id": "ntlTZh2Imr",
+        "title": "Counterfactual generation for Out-of-Distribution data",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ntlTZh2Imr",
+        "review_value_format": "nullable-v1",
+        "reviewers": "HyHp;hEGH;bGp9;sVBK",
+        "rating": "4;4;4;5",
+        "rating_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "confidence": "4;4;1;3",
+        "confidence_avg": [
+            3.0,
+            1.224744871391589
+        ],
+        "wc_summary": "103;166;54;104",
+        "wc_summary_avg": [
+            106.75,
+            39.73270063813936
+        ],
+        "wc_strengths": "49;29;106;82",
+        "wc_strengths_avg": [
+            66.5,
+            29.635283025474887
+        ],
+        "wc_weaknesses": "107;248;116;66",
+        "wc_weaknesses_avg": [
+            134.25,
+            68.32413555984445
+        ],
+        "wc_justification": "70;50;65;90",
+        "wc_justification_avg": [
+            68.75,
+            14.306903927824496
+        ],
+        "wc_final_justification": "56;;;86",
+        "wc_final_justification_avg": [
+            71.0,
+            15.0
+        ],
+        "wc_review": "385;493;341;428",
+        "wc_review_avg": [
+            411.75,
+            56.09534294395569
+        ],
+        "openreview": "https://openreview.net/forum?id=ntlTZh2Imr",
+        "paper_id": "or:ntlTZh2Imr"
+    },
+    {
+        "id": "qp5lal8QhP",
+        "title": "Incorporating the Cycle Inductive Bias in Masked Autoencoders",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=qp5lal8QhP",
+        "review_value_format": "nullable-v1",
+        "reviewers": "sqRU;5G22;LSKK;FgbH",
+        "rating": "4;4;4;4",
+        "rating_avg": [
+            4.0,
+            0.0
+        ],
+        "confidence": "3;4;4;2",
+        "confidence_avg": [
+            3.25,
+            0.82915619758885
+        ],
+        "wc_summary": "112;124;265;50",
+        "wc_summary_avg": [
+            137.75,
+            78.65232037263745
+        ],
+        "wc_strengths": "74;59;389;89",
+        "wc_strengths_avg": [
+            152.75,
+            136.81077260216026
+        ],
+        "wc_weaknesses": "122;118;296;82",
+        "wc_weaknesses_avg": [
+            154.5,
+            83.16700066733199
+        ],
+        "wc_justification": "197;58;185;61",
+        "wc_justification_avg": [
+            125.25,
+            65.895276765486
+        ],
+        "wc_review": "505;359;1135;282",
+        "wc_review_avg": [
+            570.25,
+            335.75093075075756
+        ],
+        "openreview": "https://openreview.net/forum?id=qp5lal8QhP",
+        "paper_id": "or:qp5lal8QhP"
+    },
+    {
+        "id": "rLzas2xQGs",
+        "title": "HetGSMOTE: Oversampling for Heterogeneous Graphs",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=rLzas2xQGs",
+        "review_value_format": "nullable-v1",
+        "reviewers": "wvP5;7G29;Bmww;UhiY",
+        "rating": "2;2;4;5",
+        "rating_avg": [
+            3.25,
+            1.299038105676658
+        ],
+        "confidence": "4;3;3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "28;97;115;77",
+        "wc_summary_avg": [
+            79.25,
+            32.4990384473141
+        ],
+        "wc_strengths": "56;71;56;78",
+        "wc_strengths_avg": [
+            65.25,
+            9.575359001102779
+        ],
+        "wc_weaknesses": "368;87;82;7",
+        "wc_weaknesses_avg": [
+            136.0,
+            137.64265327288632
+        ],
+        "wc_justification": "59;84;136;13",
+        "wc_justification_avg": [
+            73.0,
+            44.401576548586654
+        ],
+        "wc_final_justification": "39;;13;",
+        "wc_final_justification_avg": [
+            26.0,
+            13.0
+        ],
+        "wc_review": "550;339;402;175",
+        "wc_review_avg": [
+            366.5,
+            134.5
+        ],
+        "openreview": "https://openreview.net/forum?id=rLzas2xQGs",
+        "paper_id": "or:rLzas2xQGs"
+    },
+    {
+        "id": "ssVa9qrGDg",
+        "title": "Structured Covariance Modeling Using Learned Mixture-of-Bases for Uncertainty in 3D Segmentation",
+        "track": "main",
+        "status": "Spotlight",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ssVa9qrGDg",
+        "review_value_format": "nullable-v1",
+        "reviewers": "DB8r;x5GA;CEVP",
+        "rating": "2;4;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "confidence": "2;3;2",
+        "confidence_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "74;81;134",
+        "wc_summary_avg": [
+            96.33333333333333,
+            26.78722747048592
+        ],
+        "wc_strengths": "54;61;189",
+        "wc_strengths_avg": [
+            101.33333333333333,
+            62.055530687352025
+        ],
+        "wc_weaknesses": "206;78;148",
+        "wc_weaknesses_avg": [
+            144.0,
+            52.33227175144097
+        ],
+        "wc_justification": "63;45;100",
+        "wc_justification_avg": [
+            69.33333333333333,
+            22.895899681432528
+        ],
+        "wc_final_justification": "14;21;47",
+        "wc_final_justification_avg": [
+            27.333333333333332,
+            14.197026292697903
+        ],
+        "wc_review": "411;286;618",
+        "wc_review_avg": [
+            438.3333333333333,
+            136.90954028928087
+        ],
+        "openreview": "https://openreview.net/forum?id=ssVa9qrGDg",
+        "paper_id": "or:ssVa9qrGDg"
+    },
+    {
+        "id": "uE4z7O300n",
+        "title": "Navigating the Impossibility of Universally Ethical AI  -- a Practical Guide for Researchers",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=uE4z7O300n",
+        "review_value_format": "nullable-v1",
+        "reviewers": "DWmS;AF2x;YLGZ",
+        "rating": "1;2;2",
+        "rating_avg": [
+            1.6666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;2",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_summary": "83;248;80",
+        "wc_summary_avg": [
+            137.0,
+            78.49840762716146
+        ],
+        "wc_strengths": "51;23;100",
+        "wc_strengths_avg": [
+            58.0,
+            31.822423959633664
+        ],
+        "wc_weaknesses": "538;217;205",
+        "wc_weaknesses_avg": [
+            320.0,
+            154.22710527011782
+        ],
+        "wc_justification": "139;166;123",
+        "wc_justification_avg": [
+            142.66666666666666,
+            17.745108872274887
+        ],
+        "wc_final_justification": "70;72;",
+        "wc_final_justification_avg": [
+            71.0,
+            1.0
+        ],
+        "wc_review": "881;726;508",
+        "wc_review_avg": [
+            705.0,
+            152.99891067150338
+        ],
+        "openreview": "https://openreview.net/forum?id=uE4z7O300n",
+        "paper_id": "or:uE4z7O300n"
+    },
+    {
+        "id": "xFMoxTu1Te",
+        "title": "Self-Supervised and Unsupervised Multispectral Anomaly Detection for Unknown Substance and Surface Defect Identification",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=xFMoxTu1Te",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Y6bb;X3hs;8tkE",
+        "rating": "2;4;5",
+        "rating_avg": [
+            3.6666666666666665,
+            1.247219128924647
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "221;116;335",
+        "wc_summary_avg": [
+            224.0,
+            89.43153806124549
+        ],
+        "wc_strengths": "105;99;53",
+        "wc_strengths_avg": [
+            85.66666666666667,
+            23.22833518691246
+        ],
+        "wc_weaknesses": "193;109;208",
+        "wc_weaknesses_avg": [
+            170.0,
+            43.56604182158393
+        ],
+        "wc_justification": "170;74;93",
+        "wc_justification_avg": [
+            112.33333333333333,
+            41.507696742759514
+        ],
+        "wc_final_justification": ";;242",
+        "wc_final_justification_avg": [
+            242.0,
+            0.0
+        ],
+        "wc_review": "689;398;931",
+        "wc_review_avg": [
+            672.6666666666666,
+            217.90262861093612
+        ],
+        "openreview": "https://openreview.net/forum?id=xFMoxTu1Te",
+        "paper_id": "or:xFMoxTu1Te"
+    },
+    {
+        "id": "yWICEIsa8Y",
+        "title": "Few-Shot Learning for Industrial Defect Detection on Novel Scanning Electron Microscopy Datasets",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=yWICEIsa8Y",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7Jcc;N9yL;SUfm;Gg9Z",
+        "rating": "2;2;2;4",
+        "rating_avg": [
+            2.5,
+            0.8660254037844386
+        ],
+        "confidence": "4;4;4;3",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "93;78;75;24",
+        "wc_summary_avg": [
+            67.5,
+            26.02402735934621
+        ],
+        "wc_strengths": "66;30;148;49",
+        "wc_strengths_avg": [
+            73.25,
+            44.99652764380825
+        ],
+        "wc_weaknesses": "178;343;181;122",
+        "wc_weaknesses_avg": [
+            206.0,
+            82.5136352368504
+        ],
+        "wc_justification": "78;83;173;33",
+        "wc_justification_avg": [
+            91.75,
+            50.79062413477511
+        ],
+        "wc_review": "415;534;577;228",
+        "wc_review_avg": [
+            438.5,
+            135.24514778726814
+        ],
+        "openreview": "https://openreview.net/forum?id=yWICEIsa8Y",
+        "paper_id": "or:yWICEIsa8Y"
+    },
+    {
+        "id": "yeV0JUOWkl",
+        "title": "Climate-Aware Deep Learning: Optimizing Training Schedules via Synthetic Energy Simulations",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=yeV0JUOWkl",
+        "review_value_format": "nullable-v1",
+        "reviewers": "m59h;FMvL;rBKe;XBsV",
+        "rating": "2;2;4;4",
+        "rating_avg": [
+            3.0,
+            1.0
+        ],
+        "confidence": "3;3;5;4",
+        "confidence_avg": [
+            3.75,
+            0.82915619758885
+        ],
+        "wc_summary": "38;104;261;75",
+        "wc_summary_avg": [
+            119.5,
+            84.97793831342344
+        ],
+        "wc_strengths": "25;29;257;21",
+        "wc_strengths_avg": [
+            83.0,
+            100.4987562112089
+        ],
+        "wc_weaknesses": "109;34;213;116",
+        "wc_weaknesses_avg": [
+            118.0,
+            63.57279292275903
+        ],
+        "wc_justification": "41;335;164;22",
+        "wc_justification_avg": [
+            140.5,
+            124.82487732819929
+        ],
+        "wc_final_justification": "22;;31;32",
+        "wc_final_justification_avg": [
+            28.333333333333332,
+            4.496912521077347
+        ],
+        "wc_review": "235;502;926;266",
+        "wc_review_avg": [
+            482.25,
+            276.2248857362421
+        ],
+        "openreview": "https://openreview.net/forum?id=yeV0JUOWkl",
+        "paper_id": "or:yeV0JUOWkl"
+    },
+    {
+        "id": "zfd7OEUG0o",
+        "title": "Unreliable Monte Carlo Dropout Uncertainty Estimation",
+        "track": "main",
+        "status": "Poster",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=zfd7OEUG0o",
+        "review_value_format": "nullable-v1",
+        "reviewers": "3z4w;gFgf;FpF9;AGjx",
+        "rating": "1;2;4;4",
+        "rating_avg": [
+            2.75,
+            1.299038105676658
+        ],
+        "confidence": "4;3;3;5",
+        "confidence_avg": [
+            3.75,
+            0.82915619758885
+        ],
+        "wc_summary": "106;198;34;37",
+        "wc_summary_avg": [
+            93.75,
+            66.72471431186499
+        ],
+        "wc_strengths": "69;190;40;27",
+        "wc_strengths_avg": [
+            81.5,
+            64.4612286572324
+        ],
+        "wc_weaknesses": "236;244;260;54",
+        "wc_weaknesses_avg": [
+            198.5,
+            83.87341652752677
+        ],
+        "wc_justification": "126;104;21;37",
+        "wc_justification_avg": [
+            72.0,
+            44.06245567373657
+        ],
+        "wc_final_justification": "104;23;15;",
+        "wc_final_justification_avg": [
+            47.333333333333336,
+            40.202266381663385
+        ],
+        "wc_review": "641;759;370;155",
+        "wc_review_avg": [
+            481.25,
+            235.30870680873667
+        ],
+        "openreview": "https://openreview.net/forum?id=zfd7OEUG0o",
+        "paper_id": "or:zfd7OEUG0o"
+    },
+    {
+        "id": "zvi2FgDSUJ",
+        "title": "THIR: Topological Histopathological Image Retrieval",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=zvi2FgDSUJ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "2fjP;h2ZS;tkRx;Dga7",
+        "rating": "2;4;4;4",
+        "rating_avg": [
+            3.5,
+            0.8660254037844386
+        ],
+        "confidence": "3;4;4;3",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "105;72;107;72",
+        "wc_summary_avg": [
+            89.0,
+            17.014699527173555
+        ],
+        "wc_strengths": "47;82;35;66",
+        "wc_strengths_avg": [
+            57.5,
+            17.95132307101624
+        ],
+        "wc_weaknesses": "641;269;105;39",
+        "wc_weaknesses_avg": [
+            263.5,
+            233.4839394904926
+        ],
+        "wc_justification": "45;67;27;44",
+        "wc_justification_avg": [
+            45.75,
+            14.201672436723781
+        ],
+        "wc_final_justification": "94;21;;",
+        "wc_final_justification_avg": [
+            57.5,
+            36.5
+        ],
+        "wc_review": "932;511;274;221",
+        "wc_review_avg": [
+            484.5,
+            280.4910872024279
+        ],
+        "openreview": "https://openreview.net/forum?id=zvi2FgDSUJ",
+        "paper_id": "or:zvi2FgDSUJ"
+    }
+]

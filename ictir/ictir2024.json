@@ -1,0 +1,964 @@
+[
+    {
+        "id": "32sxUgA0R9",
+        "title": "Pb-Hash: Partitioned b-bit Hashing",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=32sxUgA0R9",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Lp5E;RkTr;S2bf",
+        "rating": "-1;1;2",
+        "rating_avg": [
+            0.6666666666666666,
+            1.247219128924647
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_objective": "91;351;77",
+        "wc_objective_avg": [
+            173.0,
+            125.9947088836141
+        ],
+        "wc_subjective": "55;135;54",
+        "wc_subjective_avg": [
+            81.33333333333333,
+            37.950259843935484
+        ],
+        "wc_review": "146;486;131",
+        "wc_review_avg": [
+            254.33333333333334,
+            163.92749074582403
+        ],
+        "openreview": "https://openreview.net/forum?id=32sxUgA0R9",
+        "paper_id": "or:32sxUgA0R9"
+    },
+    {
+        "id": "3zDXNwPl6u",
+        "title": "Target Span Detection for Implicit Harmful Content",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=3zDXNwPl6u",
+        "review_value_format": "nullable-v1",
+        "reviewers": "s8SE;FWE1;eZ1Z;zoVP",
+        "rating": "-2;-1;0;1",
+        "rating_avg": [
+            -0.5,
+            1.118033988749895
+        ],
+        "confidence": "5;4;4;3",
+        "confidence_avg": [
+            4.0,
+            0.7071067811865476
+        ],
+        "wc_objective": "206;98;243;116",
+        "wc_objective_avg": [
+            165.75,
+            60.524271990665035
+        ],
+        "wc_subjective": "17;160;64;40",
+        "wc_subjective_avg": [
+            70.25,
+            54.41679428264771
+        ],
+        "wc_review": "223;258;307;156",
+        "wc_review_avg": [
+            236.0,
+            54.98636194548608
+        ],
+        "openreview": "https://openreview.net/forum?id=3zDXNwPl6u",
+        "paper_id": "or:3zDXNwPl6u"
+    },
+    {
+        "id": "4SXEZSNxTe",
+        "title": "Coherence-based Query Performance Measures for Dense Retrieval",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=4SXEZSNxTe",
+        "review_value_format": "nullable-v1",
+        "reviewers": "KqV8;ZN4X;Y8gy;JH1Q",
+        "rating": "-1;0;0;0",
+        "rating_avg": [
+            -0.25,
+            0.4330127018922193
+        ],
+        "confidence": "5;3;4;4",
+        "confidence_avg": [
+            4.0,
+            0.7071067811865476
+        ],
+        "wc_objective": "62;133;315;95",
+        "wc_objective_avg": [
+            151.25,
+            97.82222395754454
+        ],
+        "wc_subjective": "230;123;125;121",
+        "wc_subjective_avg": [
+            149.75,
+            46.35393726534996
+        ],
+        "wc_review": "292;256;440;216",
+        "wc_review_avg": [
+            301.0,
+            84.63450832845902
+        ],
+        "openreview": "https://openreview.net/forum?id=4SXEZSNxTe",
+        "paper_id": "or:4SXEZSNxTe"
+    },
+    {
+        "id": "5MtqqSwfdR",
+        "title": "Distillation vs. Sampling for Efficient  Training of Learning to Rank Models",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=5MtqqSwfdR",
+        "review_value_format": "nullable-v1",
+        "reviewers": "xLYE;Dzin;byoZ;mii2",
+        "rating": "-1;0;1;2",
+        "rating_avg": [
+            0.5,
+            1.118033988749895
+        ],
+        "confidence": "4;4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_objective": "299;186;177;110",
+        "wc_objective_avg": [
+            193.0,
+            67.87856804618082
+        ],
+        "wc_subjective": "47;84;131;18",
+        "wc_subjective_avg": [
+            70.0,
+            42.27883631321941
+        ],
+        "wc_review": "346;270;308;128",
+        "wc_review_avg": [
+            263.0,
+            82.44392033376384
+        ],
+        "openreview": "https://openreview.net/forum?id=5MtqqSwfdR",
+        "paper_id": "or:5MtqqSwfdR"
+    },
+    {
+        "id": "84vTskBRPU",
+        "title": "Scalable Range Search over Temporal and Numerical Expressions",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=84vTskBRPU",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7xh4;em64;LFQN;A1V3",
+        "rating": "-2;0;1;2",
+        "rating_avg": [
+            0.25,
+            1.479019945774904
+        ],
+        "confidence": "4;3;4;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_objective": "138;87;222;144",
+        "wc_objective_avg": [
+            147.75,
+            48.25129531940049
+        ],
+        "wc_subjective": "110;14;410;9",
+        "wc_subjective_avg": [
+            135.75,
+            163.37437834617765
+        ],
+        "wc_review": "248;101;632;153",
+        "wc_review_avg": [
+            283.5,
+            207.99579322669004
+        ],
+        "openreview": "https://openreview.net/forum?id=84vTskBRPU",
+        "paper_id": "or:84vTskBRPU"
+    },
+    {
+        "id": "G3a15oOyJQ",
+        "title": "CFE2: Counterfactual Editing for Search Result Explanation",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=G3a15oOyJQ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7JXf;zA7J;AkPE;26kB",
+        "rating": "-2;1;1;2",
+        "rating_avg": [
+            0.5,
+            1.5
+        ],
+        "confidence": "4;4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_objective": "685;239;422;130",
+        "wc_objective_avg": [
+            369.0,
+            210.17016914871624
+        ],
+        "wc_subjective": "65;109;97;56",
+        "wc_subjective_avg": [
+            81.75,
+            21.901769334919038
+        ],
+        "wc_review": "750;348;519;186",
+        "wc_review_avg": [
+            450.75,
+            209.08057657276535
+        ],
+        "openreview": "https://openreview.net/forum?id=G3a15oOyJQ",
+        "paper_id": "or:G3a15oOyJQ"
+    },
+    {
+        "id": "G9mSu0Ijzu",
+        "title": "The Art of Asking: Prompting Large Language Models for Serendipity Recommendations",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=G9mSu0Ijzu",
+        "review_value_format": "nullable-v1",
+        "reviewers": "ZRaG;jNPZ;czj9;86fz",
+        "rating": "0;0;1;1",
+        "rating_avg": [
+            0.5,
+            0.5
+        ],
+        "confidence": "3;4;4;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_objective": "48;50;60;310",
+        "wc_objective_avg": [
+            117.0,
+            111.5212984142491
+        ],
+        "wc_subjective": "321;123;253;198",
+        "wc_subjective_avg": [
+            223.75,
+            72.67521929791475
+        ],
+        "wc_review": "369;173;313;508",
+        "wc_review_avg": [
+            340.75,
+            120.08408512371653
+        ],
+        "openreview": "https://openreview.net/forum?id=G9mSu0Ijzu",
+        "paper_id": "or:G9mSu0Ijzu"
+    },
+    {
+        "id": "GJpkvHMd7H",
+        "title": "Normalised Precision at Fixed Recall for Evaluating TAR",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=GJpkvHMd7H",
+        "review_value_format": "nullable-v1",
+        "reviewers": "PUjr;HPCB;Ai75;hQwc",
+        "rating": "0;2;2;2",
+        "rating_avg": [
+            1.5,
+            0.8660254037844386
+        ],
+        "confidence": "4;4;4;3",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_objective": "141;70;99;176",
+        "wc_objective_avg": [
+            121.5,
+            40.33918690305991
+        ],
+        "wc_subjective": "115;45;24;65",
+        "wc_subjective_avg": [
+            62.25,
+            33.72962347847957
+        ],
+        "wc_review": "256;115;123;241",
+        "wc_review_avg": [
+            183.75,
+            65.02835919812217
+        ],
+        "openreview": "https://openreview.net/forum?id=GJpkvHMd7H",
+        "paper_id": "or:GJpkvHMd7H"
+    },
+    {
+        "id": "IYcJxgnJ9Q",
+        "title": "CrossMath: Towards Cross-lingual Math Information Retrieval",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=IYcJxgnJ9Q",
+        "review_value_format": "nullable-v1",
+        "reviewers": "yiW6;CoAH;wZ3x;z8Z2",
+        "rating": "-1;-1;-1;1",
+        "rating_avg": [
+            -0.5,
+            0.8660254037844386
+        ],
+        "confidence": "3;4;3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_objective": "75;31;55;114",
+        "wc_objective_avg": [
+            68.75,
+            30.416894976312097
+        ],
+        "wc_subjective": "92;168;253;89",
+        "wc_subjective_avg": [
+            150.5,
+            67.11370947876448
+        ],
+        "wc_review": "167;199;308;203",
+        "wc_review_avg": [
+            219.25,
+            53.10543757469662
+        ],
+        "openreview": "https://openreview.net/forum?id=IYcJxgnJ9Q",
+        "paper_id": "or:IYcJxgnJ9Q"
+    },
+    {
+        "id": "JVh7rytFjh",
+        "title": "Sponsored Question Answering",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=JVh7rytFjh",
+        "review_value_format": "nullable-v1",
+        "reviewers": "6RZY;PMRg;pi1S;6goK",
+        "rating": "-2;-1;1;2",
+        "rating_avg": [
+            0.0,
+            1.5811388300841898
+        ],
+        "confidence": "4;3;4;3",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_objective": "82;219;235;287",
+        "wc_objective_avg": [
+            205.75,
+            75.74092354863386
+        ],
+        "wc_subjective": "77;134;15;60",
+        "wc_subjective_avg": [
+            71.5,
+            42.60575078554537
+        ],
+        "wc_review": "159;353;250;347",
+        "wc_review_avg": [
+            277.25,
+            79.57504319822893
+        ],
+        "openreview": "https://openreview.net/forum?id=JVh7rytFjh",
+        "paper_id": "or:JVh7rytFjh"
+    },
+    {
+        "id": "Nm0y8CrOlN",
+        "title": "A Quantum Annealing Instance Selection Approach for Efficient and Effective Transformer Fine-Tuning",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Nm0y8CrOlN",
+        "review_value_format": "nullable-v1",
+        "reviewers": "ZXYf;eUHP;MAnW;L6fy",
+        "rating": "-1;1;1;2",
+        "rating_avg": [
+            0.75,
+            1.0897247358851685
+        ],
+        "confidence": "3;3;4;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_objective": "185;93;95;151",
+        "wc_objective_avg": [
+            131.0,
+            38.91015291668744
+        ],
+        "wc_subjective": "84;52;68;50",
+        "wc_subjective_avg": [
+            63.5,
+            13.738631664034086
+        ],
+        "wc_review": "269;145;163;201",
+        "wc_review_avg": [
+            194.5,
+            47.52630850381713
+        ],
+        "openreview": "https://openreview.net/forum?id=Nm0y8CrOlN",
+        "paper_id": "or:Nm0y8CrOlN"
+    },
+    {
+        "id": "NzClXBOEJz",
+        "title": "An Analysis of Stopping Strategies in Conversational Search Systems",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=NzClXBOEJz",
+        "review_value_format": "nullable-v1",
+        "reviewers": "8ynJ;3LJK;bTLH;s1Zh",
+        "rating": "-1;0;1;2",
+        "rating_avg": [
+            0.5,
+            1.118033988749895
+        ],
+        "confidence": "4;4;5;4",
+        "confidence_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "wc_objective": "200;506;465;1291",
+        "wc_objective_avg": [
+            615.5,
+            407.30240608177115
+        ],
+        "wc_subjective": "201;269;53;312",
+        "wc_subjective_avg": [
+            208.75,
+            98.24554697287812
+        ],
+        "wc_review": "401;775;518;1603",
+        "wc_review_avg": [
+            824.25,
+            469.52282958339737
+        ],
+        "openreview": "https://openreview.net/forum?id=NzClXBOEJz",
+        "paper_id": "or:NzClXBOEJz"
+    },
+    {
+        "id": "PhVAMqWhdN",
+        "title": "Cognitively Biased Users Interacting with Algorithmically Biased Results in Whole-Session Search on Debated Topics",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=PhVAMqWhdN",
+        "review_value_format": "nullable-v1",
+        "reviewers": "fCLK;fMxN;nhc8;PTVc",
+        "rating": "-2;0;0;1",
+        "rating_avg": [
+            -0.25,
+            1.0897247358851685
+        ],
+        "confidence": "4;3;4;3",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_objective": "23;463;119;107",
+        "wc_objective_avg": [
+            178.0,
+            168.65052623694953
+        ],
+        "wc_subjective": "123;114;85;248",
+        "wc_subjective_avg": [
+            142.5,
+            62.50799948806552
+        ],
+        "wc_review": "146;577;204;355",
+        "wc_review_avg": [
+            320.5,
+            166.58706432373432
+        ],
+        "openreview": "https://openreview.net/forum?id=PhVAMqWhdN",
+        "paper_id": "or:PhVAMqWhdN"
+    },
+    {
+        "id": "PuB0qKOx5H",
+        "title": "Towards Group-aware Search Success",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=PuB0qKOx5H",
+        "review_value_format": "nullable-v1",
+        "reviewers": "mGyZ;oBgC;m5g4",
+        "rating": "-1;0;1",
+        "rating_avg": [
+            0.0,
+            0.816496580927726
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_objective": "275;249;161",
+        "wc_objective_avg": [
+            228.33333333333334,
+            48.780688346471244
+        ],
+        "wc_subjective": "25;109;31",
+        "wc_subjective_avg": [
+            55.0,
+            38.262252939417984
+        ],
+        "wc_review": "300;358;192",
+        "wc_review_avg": [
+            283.3333333333333,
+            68.78630354624063
+        ],
+        "openreview": "https://openreview.net/forum?id=PuB0qKOx5H",
+        "paper_id": "or:PuB0qKOx5H"
+    },
+    {
+        "id": "TCkshxuQ7u",
+        "title": "The Impacts of Data, Ordering, and Intrinsic Dimensionality on Recall in Hierarchical Navigable Small Worlds",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=TCkshxuQ7u",
+        "review_value_format": "nullable-v1",
+        "reviewers": "1pZU;iQxQ;3m6t;xh7t",
+        "rating": "0;0;1;2",
+        "rating_avg": [
+            0.75,
+            0.82915619758885
+        ],
+        "confidence": "2;3;4;4",
+        "confidence_avg": [
+            3.25,
+            0.82915619758885
+        ],
+        "wc_objective": "107;189;324;128",
+        "wc_objective_avg": [
+            187.0,
+            84.63746215476927
+        ],
+        "wc_subjective": "137;39;129;130",
+        "wc_subjective_avg": [
+            108.75,
+            40.38796231552169
+        ],
+        "wc_review": "244;228;453;258",
+        "wc_review_avg": [
+            295.75,
+            91.40671474240828
+        ],
+        "openreview": "https://openreview.net/forum?id=TCkshxuQ7u",
+        "paper_id": "or:TCkshxuQ7u"
+    },
+    {
+        "id": "Ypq7SAZKxv",
+        "title": "Capturing the Spectrum of Social Media Conflict: A Novel Multi-objective Classification Model",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Ypq7SAZKxv",
+        "review_value_format": "nullable-v1",
+        "reviewers": "NFzY;tHvg;WPug;JZqG",
+        "rating": "0;1;1;1",
+        "rating_avg": [
+            0.75,
+            0.4330127018922193
+        ],
+        "confidence": "4;4;3;3",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_objective": "411;145;137;118",
+        "wc_objective_avg": [
+            202.75,
+            120.63244795659251
+        ],
+        "wc_subjective": "329;42;102;100",
+        "wc_subjective_avg": [
+            143.25,
+            109.91672984582465
+        ],
+        "wc_review": "740;187;239;218",
+        "wc_review_avg": [
+            346.0,
+            228.2268608205441
+        ],
+        "openreview": "https://openreview.net/forum?id=Ypq7SAZKxv",
+        "paper_id": "or:Ypq7SAZKxv"
+    },
+    {
+        "id": "Z7JgoQ7R9Y",
+        "title": "Retrieval Augmented Zero-Shot Text Classification",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Z7JgoQ7R9Y",
+        "review_value_format": "nullable-v1",
+        "reviewers": "CtNi;94Kz;8nip;yiGT",
+        "rating": "-1;-1;1;1",
+        "rating_avg": [
+            0.0,
+            1.0
+        ],
+        "confidence": "3;4;3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_objective": "68;276;138;96",
+        "wc_objective_avg": [
+            144.5,
+            79.90463065429938
+        ],
+        "wc_subjective": "146;97;117;14",
+        "wc_subjective_avg": [
+            93.5,
+            49.094297021140854
+        ],
+        "wc_review": "214;373;255;110",
+        "wc_review_avg": [
+            238.0,
+            94.1727136701497
+        ],
+        "openreview": "https://openreview.net/forum?id=Z7JgoQ7R9Y",
+        "paper_id": "or:Z7JgoQ7R9Y"
+    },
+    {
+        "id": "ZnLa0TkhRg",
+        "title": "Evaluation of Temporal Change in IR Test Collections",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ZnLa0TkhRg",
+        "review_value_format": "nullable-v1",
+        "reviewers": "w6Ah;rr3x;zHKN;dEGx",
+        "rating": "0;1;1;2",
+        "rating_avg": [
+            1.0,
+            0.7071067811865476
+        ],
+        "confidence": "4;4;4;5",
+        "confidence_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "wc_objective": "135;277;379;100",
+        "wc_objective_avg": [
+            222.75,
+            111.94278672607717
+        ],
+        "wc_subjective": "252;99;315;65",
+        "wc_subjective_avg": [
+            182.75,
+            103.88064064107421
+        ],
+        "wc_review": "387;376;694;165",
+        "wc_review_avg": [
+            405.5,
+            188.6034199053665
+        ],
+        "openreview": "https://openreview.net/forum?id=ZnLa0TkhRg",
+        "paper_id": "or:ZnLa0TkhRg"
+    },
+    {
+        "id": "b6TSaRWbvg",
+        "title": "Pencils Down! Automatic Rubric-based Evaluation of Retrieve/Generate Systems",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=b6TSaRWbvg",
+        "review_value_format": "nullable-v1",
+        "reviewers": "AHR8;dn6h;ej3k;1dX7",
+        "rating": "-1;0;1;1",
+        "rating_avg": [
+            0.25,
+            0.82915619758885
+        ],
+        "confidence": "4;4;4;5",
+        "confidence_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "wc_objective": "54;1346;285;632",
+        "wc_objective_avg": [
+            579.25,
+            488.14924715705547
+        ],
+        "wc_subjective": "124;383;143;246",
+        "wc_subjective_avg": [
+            224.0,
+            102.86641823257968
+        ],
+        "wc_review": "178;1729;428;878",
+        "wc_review_avg": [
+            803.25,
+            590.4131498366207
+        ],
+        "openreview": "https://openreview.net/forum?id=b6TSaRWbvg",
+        "paper_id": "or:b6TSaRWbvg"
+    },
+    {
+        "id": "eNfytqRHDE",
+        "title": "Towards a Formal Characterization of User Simulation Objectives in Conversational Information Access",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=eNfytqRHDE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "xZ3T;89Ad;sCyr",
+        "rating": "0;1;2",
+        "rating_avg": [
+            1.0,
+            0.816496580927726
+        ],
+        "confidence": "1;4;3",
+        "confidence_avg": [
+            2.6666666666666665,
+            1.247219128924647
+        ],
+        "wc_objective": "83;154;90",
+        "wc_objective_avg": [
+            109.0,
+            31.94787421201396
+        ],
+        "wc_subjective": "46;237;74",
+        "wc_subjective_avg": [
+            119.0,
+            84.21797116213776
+        ],
+        "wc_review": "129;391;164",
+        "wc_review_avg": [
+            228.0,
+            116.14071924465883
+        ],
+        "openreview": "https://openreview.net/forum?id=eNfytqRHDE",
+        "paper_id": "or:eNfytqRHDE"
+    },
+    {
+        "id": "el0ESsfbHT",
+        "title": "On Adaptive Knowledge Distillation with Generalized KL-Divergence Loss for Ranking Model Refinement",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=el0ESsfbHT",
+        "review_value_format": "nullable-v1",
+        "reviewers": "RDer;ro2g;TLEw;VpJq",
+        "rating": "-1;1;1;2",
+        "rating_avg": [
+            0.75,
+            1.0897247358851685
+        ],
+        "confidence": "4;3;4;4",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_objective": "17;199;227;132",
+        "wc_objective_avg": [
+            143.75,
+            80.91160299981703
+        ],
+        "wc_subjective": "300;46;146;45",
+        "wc_subjective_avg": [
+            134.25,
+            104.12102333342676
+        ],
+        "wc_review": "317;245;373;177",
+        "wc_review_avg": [
+            278.0,
+            73.8850458482635
+        ],
+        "openreview": "https://openreview.net/forum?id=el0ESsfbHT",
+        "paper_id": "or:el0ESsfbHT"
+    },
+    {
+        "id": "fqMkcHumZy",
+        "title": "Ranking-Incentivized Document Manipulations for Multiple Queries",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=fqMkcHumZy",
+        "review_value_format": "nullable-v1",
+        "reviewers": "13EE;jPYA;BzFc;1bcy",
+        "rating": "-1;1;2;2",
+        "rating_avg": [
+            1.0,
+            1.224744871391589
+        ],
+        "confidence": "4;3;3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_objective": "130;249;169;291",
+        "wc_objective_avg": [
+            209.75,
+            63.56640228925969
+        ],
+        "wc_subjective": "201;31;83;162",
+        "wc_subjective_avg": [
+            119.25,
+            66.35651814253066
+        ],
+        "wc_review": "331;280;252;453",
+        "wc_review_avg": [
+            329.0,
+            76.99025912412557
+        ],
+        "openreview": "https://openreview.net/forum?id=fqMkcHumZy",
+        "paper_id": "or:fqMkcHumZy"
+    },
+    {
+        "id": "hMdCIBgL8O",
+        "title": "Which Neurons Matter in IR? Applying Integrated Gradients-based Methods to Understand Cross-Encoders",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=hMdCIBgL8O",
+        "review_value_format": "nullable-v1",
+        "reviewers": "tfhS;YzNF;F6YR",
+        "rating": "1;1;2",
+        "rating_avg": [
+            1.3333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "3;5;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_objective": "246;74;176",
+        "wc_objective_avg": [
+            165.33333333333334,
+            70.62262778710203
+        ],
+        "wc_subjective": "60;221;50",
+        "wc_subjective_avg": [
+            110.33333333333333,
+            78.35957007425591
+        ],
+        "wc_review": "306;295;226",
+        "wc_review_avg": [
+            275.6666666666667,
+            35.405586502069916
+        ],
+        "openreview": "https://openreview.net/forum?id=hMdCIBgL8O",
+        "paper_id": "or:hMdCIBgL8O"
+    },
+    {
+        "id": "hOAhzO10Z1",
+        "title": "Personalized Beyond-accuracy Calibration in Recommendation",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=hOAhzO10Z1",
+        "review_value_format": "nullable-v1",
+        "reviewers": "rNwv;iWa7;Yhrb;EVxN",
+        "rating": "-1;1;1;1",
+        "rating_avg": [
+            0.5,
+            0.8660254037844386
+        ],
+        "confidence": "4;3;3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_objective": "177;77;212;439",
+        "wc_objective_avg": [
+            226.25,
+            132.4450357695599
+        ],
+        "wc_subjective": "126;39;332;67",
+        "wc_subjective_avg": [
+            141.0,
+            114.65818767100761
+        ],
+        "wc_review": "303;116;544;506",
+        "wc_review_avg": [
+            367.25,
+            171.5712315628701
+        ],
+        "openreview": "https://openreview.net/forum?id=hOAhzO10Z1",
+        "paper_id": "or:hOAhzO10Z1"
+    },
+    {
+        "id": "vDdWAA4iVQ",
+        "title": "Learning to Rank for Non Independent and Identically Distributed Datasets",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=vDdWAA4iVQ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "rU9M;vAD1;wWeP;2488",
+        "rating": "-1;-1;0;1",
+        "rating_avg": [
+            -0.25,
+            0.82915619758885
+        ],
+        "confidence": "4;5;4;4",
+        "confidence_avg": [
+            4.25,
+            0.4330127018922193
+        ],
+        "wc_objective": "279;875;210;104",
+        "wc_objective_avg": [
+            367.0,
+            299.84412617224973
+        ],
+        "wc_subjective": "84;168;50;63",
+        "wc_subjective_avg": [
+            91.25,
+            45.94221914535692
+        ],
+        "wc_review": "363;1043;260;167",
+        "wc_review_avg": [
+            458.25,
+            344.65009429855087
+        ],
+        "openreview": "https://openreview.net/forum?id=vDdWAA4iVQ",
+        "paper_id": "or:vDdWAA4iVQ"
+    },
+    {
+        "id": "whXJjPqXE6",
+        "title": "Query Variability and Experimental Consistency: A Concerning Case Study",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=whXJjPqXE6",
+        "review_value_format": "nullable-v1",
+        "reviewers": "gHLk;xFBr;wXqn;EuAr",
+        "rating": "-1;-1;2;2",
+        "rating_avg": [
+            0.5,
+            1.5
+        ],
+        "confidence": "5;3;5;5",
+        "confidence_avg": [
+            4.5,
+            0.8660254037844386
+        ],
+        "wc_objective": "44;409;163;510",
+        "wc_objective_avg": [
+            281.5,
+            186.35785467749943
+        ],
+        "wc_subjective": "188;247;126;291",
+        "wc_subjective_avg": [
+            213.0,
+            62.11682541791716
+        ],
+        "wc_review": "232;656;289;801",
+        "wc_review_avg": [
+            494.5,
+            240.39602742141975
+        ],
+        "openreview": "https://openreview.net/forum?id=whXJjPqXE6",
+        "paper_id": "or:whXJjPqXE6"
+    }
+]
