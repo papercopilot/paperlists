@@ -1,0 +1,2000 @@
+[
+    {
+        "id": "09wqHDxwbG",
+        "title": "Testing AIware Systems: A Software Engineering Survey",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=09wqHDxwbG",
+        "review_value_format": "nullable-v1",
+        "reviewers": "g59b;EtC6;J6Kh",
+        "rating": "3;3;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "5;3;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "39;54;50",
+        "wc_summary_avg": [
+            47.666666666666664,
+            6.342099196813483
+        ],
+        "wc_body": "301;495;240",
+        "wc_body_avg": [
+            345.3333333333333,
+            108.72084538956742
+        ],
+        "wc_review": "301;495;240",
+        "wc_review_avg": [
+            345.3333333333333,
+            108.72084538956742
+        ],
+        "openreview": "https://openreview.net/forum?id=09wqHDxwbG",
+        "paper_id": "or:09wqHDxwbG"
+    },
+    {
+        "id": "0NO5gMLfCE",
+        "title": "AGENTS.md for Reconstructing a Tiny GenAI Library: Initial Analysis of Trivial PyPI Packages",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=0NO5gMLfCE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "VeZK;6ZRX;dH9N",
+        "rating": "2;2;3",
+        "rating_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "63;129;74",
+        "wc_summary_avg": [
+            88.66666666666667,
+            28.871362204709975
+        ],
+        "wc_body": "294;224;249",
+        "wc_body_avg": [
+            255.66666666666666,
+            28.963578661637946
+        ],
+        "wc_review": "294;224;249",
+        "wc_review_avg": [
+            255.66666666666666,
+            28.963578661637946
+        ],
+        "openreview": "https://openreview.net/forum?id=0NO5gMLfCE",
+        "paper_id": "or:0NO5gMLfCE"
+    },
+    {
+        "id": "2WgHyQZ2iO",
+        "title": "An Empirical Study of Reasoning Steps in Thinking Code LLMs",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=2WgHyQZ2iO",
+        "review_value_format": "nullable-v1",
+        "reviewers": "qLiF;C7PR;RHJ2",
+        "rating": "3;3;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "103;139;74",
+        "wc_summary_avg": [
+            105.33333333333333,
+            26.58738213681236
+        ],
+        "wc_body": "384;763;383",
+        "wc_body_avg": [
+            510.0,
+            178.89848145433396
+        ],
+        "wc_review": "384;763;383",
+        "wc_review_avg": [
+            510.0,
+            178.89848145433396
+        ],
+        "openreview": "https://openreview.net/forum?id=2WgHyQZ2iO",
+        "paper_id": "or:2WgHyQZ2iO"
+    },
+    {
+        "id": "3YXggj1M3u",
+        "title": "HEJ-Robust: A Robustness Benchmark for LLM-based Automated Program Repair",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=3YXggj1M3u",
+        "review_value_format": "nullable-v1",
+        "reviewers": "gmrG;qqtv;9UoC",
+        "rating": "2;2;3",
+        "rating_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "129;47;76",
+        "wc_summary_avg": [
+            84.0,
+            33.95094500402996
+        ],
+        "wc_body": "428;134;257",
+        "wc_body_avg": [
+            273.0,
+            120.55704044144414
+        ],
+        "wc_review": "428;134;257",
+        "wc_review_avg": [
+            273.0,
+            120.55704044144414
+        ],
+        "openreview": "https://openreview.net/forum?id=3YXggj1M3u",
+        "paper_id": "or:3YXggj1M3u"
+    },
+    {
+        "id": "6vjnMGdx5i",
+        "title": "Detecting Unsoundness in Neural Network Verifiers via Concrete\u2013Abstract Consistency",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=6vjnMGdx5i",
+        "review_value_format": "nullable-v1",
+        "reviewers": "rEQh;4LVT;SvsZ",
+        "rating": "3;3;3",
+        "rating_avg": [
+            3.0,
+            0.0
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "161;117;112",
+        "wc_summary_avg": [
+            130.0,
+            22.015146301277824
+        ],
+        "wc_body": "483;335;489",
+        "wc_body_avg": [
+            435.6666666666667,
+            71.2242156073964
+        ],
+        "wc_review": "483;335;489",
+        "wc_review_avg": [
+            435.6666666666667,
+            71.2242156073964
+        ],
+        "openreview": "https://openreview.net/forum?id=6vjnMGdx5i",
+        "paper_id": "or:6vjnMGdx5i"
+    },
+    {
+        "id": "7Vt35rSTCE",
+        "title": "VeriTrans: Fine-Tuned LLM-Assisted NL\u2192PL Translation via a Deterministic Neuro-Symbolic Pipeline",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=7Vt35rSTCE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "jMtF;VQrH;LDpM",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;2",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "wc_summary": "78;90;85",
+        "wc_summary_avg": [
+            84.33333333333333,
+            4.9216076867444665
+        ],
+        "wc_body": "397;381;547",
+        "wc_body_avg": [
+            441.6666666666667,
+            74.76778866746176
+        ],
+        "wc_review": "397;381;547",
+        "wc_review_avg": [
+            441.6666666666667,
+            74.76778866746176
+        ],
+        "openreview": "https://openreview.net/forum?id=7Vt35rSTCE",
+        "paper_id": "or:7Vt35rSTCE"
+    },
+    {
+        "id": "9dWOZTo7hM",
+        "title": "Beyond Translation Accuracy: Addressing False Failures in LLM-Based Code Translation",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=9dWOZTo7hM",
+        "review_value_format": "nullable-v1",
+        "reviewers": "HtQg;vqx3;QoG6",
+        "rating": "2;3;4",
+        "rating_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "109;76;136",
+        "wc_summary_avg": [
+            107.0,
+            24.535688292770594
+        ],
+        "wc_body": "657;324;252",
+        "wc_body_avg": [
+            411.0,
+            176.41428513586987
+        ],
+        "wc_review": "657;324;252",
+        "wc_review_avg": [
+            411.0,
+            176.41428513586987
+        ],
+        "openreview": "https://openreview.net/forum?id=9dWOZTo7hM",
+        "paper_id": "or:9dWOZTo7hM"
+    },
+    {
+        "id": "9vptLwVQJt",
+        "title": "Everything is Context: Agentic File System Abstraction for Context Engineering",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=9vptLwVQJt",
+        "review_value_format": "nullable-v1",
+        "reviewers": "CNAg;oi3Y;WGAy;U5HE",
+        "rating": "2;2;2;3",
+        "rating_avg": [
+            2.25,
+            0.4330127018922193
+        ],
+        "confidence": "3;4;3;3",
+        "confidence_avg": [
+            3.25,
+            0.4330127018922193
+        ],
+        "wc_summary": "60;43;138;79",
+        "wc_summary_avg": [
+            80.0,
+            35.82596823534571
+        ],
+        "wc_body": "196;141;321;184",
+        "wc_body_avg": [
+            210.5,
+            66.99440275127468
+        ],
+        "wc_review": "196;141;321;184",
+        "wc_review_avg": [
+            210.5,
+            66.99440275127468
+        ],
+        "openreview": "https://openreview.net/forum?id=9vptLwVQJt",
+        "paper_id": "or:9vptLwVQJt"
+    },
+    {
+        "id": "A4r85nPr5Z",
+        "title": "How Robustly do LLMs Understand Execution Semantics?",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=A4r85nPr5Z",
+        "review_value_format": "nullable-v1",
+        "reviewers": "trNk;FJWD;v1Xv",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "4;5;3",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "108;181;99",
+        "wc_summary_avg": [
+            129.33333333333334,
+            36.718145680606234
+        ],
+        "wc_body": "1348;375;613",
+        "wc_body_avg": [
+            778.6666666666666,
+            414.1387314522621
+        ],
+        "wc_review": "1348;375;613",
+        "wc_review_avg": [
+            778.6666666666666,
+            414.1387314522621
+        ],
+        "openreview": "https://openreview.net/forum?id=A4r85nPr5Z",
+        "paper_id": "or:A4r85nPr5Z"
+    },
+    {
+        "id": "AUfwGQYa63",
+        "title": "Towards Migrating Neural Network Implementations",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=AUfwGQYa63",
+        "review_value_format": "nullable-v1",
+        "reviewers": "4o5p;1K5K;ZYdX",
+        "rating": "3;3;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "4;5;3",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "58;139;81",
+        "wc_summary_avg": [
+            92.66666666666667,
+            34.081601422990026
+        ],
+        "wc_body": "674;515;155",
+        "wc_body_avg": [
+            448.0,
+            217.1128738697915
+        ],
+        "wc_review": "674;515;155",
+        "wc_review_avg": [
+            448.0,
+            217.1128738697915
+        ],
+        "openreview": "https://openreview.net/forum?id=AUfwGQYa63",
+        "paper_id": "or:AUfwGQYa63"
+    },
+    {
+        "id": "ArurxAmCtR",
+        "title": "When Code Authors Are Agents: A Large-Scale Study of Human\u2013Agent Collaboration in Pull Requests",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ArurxAmCtR",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7U3s;HEMK;ajba",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "5;4;4",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "94;162;168",
+        "wc_summary_avg": [
+            141.33333333333334,
+            33.559234529741914
+        ],
+        "wc_body": "649;627;679",
+        "wc_body_avg": [
+            651.6666666666666,
+            21.31248981752771
+        ],
+        "wc_review": "649;627;679",
+        "wc_review_avg": [
+            651.6666666666666,
+            21.31248981752771
+        ],
+        "openreview": "https://openreview.net/forum?id=ArurxAmCtR",
+        "paper_id": "or:ArurxAmCtR"
+    },
+    {
+        "id": "BlVgsZzg0N",
+        "title": "Zombie Agents: Detecting Semantic Livelock in Long-Horizon Autonomous Software",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=BlVgsZzg0N",
+        "review_value_format": "nullable-v1",
+        "reviewers": "bx9M;ZfzD;YJ1t",
+        "rating": "2;3;4",
+        "rating_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "46;130;115",
+        "wc_summary_avg": [
+            97.0,
+            36.578682316343766
+        ],
+        "wc_body": "300;296;198",
+        "wc_body_avg": [
+            264.6666666666667,
+            47.16872787015661
+        ],
+        "wc_review": "300;296;198",
+        "wc_review_avg": [
+            264.6666666666667,
+            47.16872787015661
+        ],
+        "openreview": "https://openreview.net/forum?id=BlVgsZzg0N",
+        "paper_id": "or:BlVgsZzg0N"
+    },
+    {
+        "id": "CgWAm88z6d",
+        "title": "Identifying \u201cCandidates for University Projects\u201d in Open Source Software",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=CgWAm88z6d",
+        "review_value_format": "nullable-v1",
+        "reviewers": "WKVS;wjiZ;nKKY",
+        "rating": "1;1;2",
+        "rating_avg": [
+            1.3333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "5;4;3",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "39;106;78",
+        "wc_summary_avg": [
+            74.33333333333333,
+            27.475241379993168
+        ],
+        "wc_body": "330;673;404",
+        "wc_body_avg": [
+            469.0,
+            147.37932917022886
+        ],
+        "wc_review": "330;673;404",
+        "wc_review_avg": [
+            469.0,
+            147.37932917022886
+        ],
+        "openreview": "https://openreview.net/forum?id=CgWAm88z6d",
+        "paper_id": "or:CgWAm88z6d"
+    },
+    {
+        "id": "EtLT3VI7vx",
+        "title": "SPARC: Scenario Planning and Reasoning for Automated C Unit Test Generation",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=EtLT3VI7vx",
+        "review_value_format": "nullable-v1",
+        "reviewers": "6PHZ;hFR5;DKLe",
+        "rating": "2;2;3",
+        "rating_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "121;53;107",
+        "wc_summary_avg": [
+            93.66666666666667,
+            29.31817790306136
+        ],
+        "wc_body": "404;491;500",
+        "wc_body_avg": [
+            465.0,
+            43.289721643826724
+        ],
+        "wc_review": "404;491;500",
+        "wc_review_avg": [
+            465.0,
+            43.289721643826724
+        ],
+        "openreview": "https://openreview.net/forum?id=EtLT3VI7vx",
+        "paper_id": "or:EtLT3VI7vx"
+    },
+    {
+        "id": "FzMcDhHHrF",
+        "title": "An Exploratory Case Study of Software Project Management under Large Language Model Usage",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=FzMcDhHHrF",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Epse;KxEN;Dfoo",
+        "rating": "2;2;3",
+        "rating_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "3;3;4",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "55;70;94",
+        "wc_summary_avg": [
+            73.0,
+            16.06237840420901
+        ],
+        "wc_body": "190;308;148",
+        "wc_body_avg": [
+            215.33333333333334,
+            67.73149603807342
+        ],
+        "wc_review": "190;308;148",
+        "wc_review_avg": [
+            215.33333333333334,
+            67.73149603807342
+        ],
+        "openreview": "https://openreview.net/forum?id=FzMcDhHHrF",
+        "paper_id": "or:FzMcDhHHrF"
+    },
+    {
+        "id": "JUtWDVRXxn",
+        "title": "Artifact Readiness Gates with Saturation Stop Rules and Host-Parity Admissibility for FM Release Evaluation",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=JUtWDVRXxn",
+        "review_value_format": "nullable-v1",
+        "reviewers": "sP5a;oiqR;Bufv",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "2;4;1",
+        "confidence_avg": [
+            2.3333333333333335,
+            1.247219128924647
+        ],
+        "wc_summary": "86;165;118",
+        "wc_summary_avg": [
+            123.0,
+            32.44482495971687
+        ],
+        "wc_body": "280;570;226",
+        "wc_body_avg": [
+            358.6666666666667,
+            151.0526030523436
+        ],
+        "wc_review": "280;570;226",
+        "wc_review_avg": [
+            358.6666666666667,
+            151.0526030523436
+        ],
+        "openreview": "https://openreview.net/forum?id=JUtWDVRXxn",
+        "paper_id": "or:JUtWDVRXxn"
+    },
+    {
+        "id": "KrZFjm773r",
+        "title": "CoDAT: Code maintenance, synthesis, and verification via LLM-based documentation",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=KrZFjm773r",
+        "review_value_format": "nullable-v1",
+        "reviewers": "MB7t;LcP8;8qmY",
+        "rating": "1;1;2",
+        "rating_avg": [
+            1.3333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "5;3;5",
+        "confidence_avg": [
+            4.333333333333333,
+            0.9428090415820634
+        ],
+        "wc_summary": "46;35;72",
+        "wc_summary_avg": [
+            51.0,
+            15.513435037626794
+        ],
+        "wc_body": "253;229;589",
+        "wc_body_avg": [
+            357.0,
+            164.3411086733931
+        ],
+        "wc_review": "253;229;589",
+        "wc_review_avg": [
+            357.0,
+            164.3411086733931
+        ],
+        "openreview": "https://openreview.net/forum?id=KrZFjm773r",
+        "paper_id": "or:KrZFjm773r"
+    },
+    {
+        "id": "LTptsBv9oI",
+        "title": "SOSecure: The Wisdom of the Crowd for Safer AI-Generated Code",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=LTptsBv9oI",
+        "review_value_format": "nullable-v1",
+        "reviewers": "xHDq;zrT7;ZpV4",
+        "rating": "2;2;4",
+        "rating_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "confidence": "3;5;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "78;61;129",
+        "wc_summary_avg": [
+            89.33333333333333,
+            28.894443910359115
+        ],
+        "wc_body": "276;272;572",
+        "wc_body_avg": [
+            373.3333333333333,
+            140.4880382412997
+        ],
+        "wc_review": "276;272;572",
+        "wc_review_avg": [
+            373.3333333333333,
+            140.4880382412997
+        ],
+        "openreview": "https://openreview.net/forum?id=LTptsBv9oI",
+        "paper_id": "or:LTptsBv9oI"
+    },
+    {
+        "id": "MQsAkUQAyr",
+        "title": "Using Mutation-Analysis to Examine an LLM's Ability to Summarize Code",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=MQsAkUQAyr",
+        "review_value_format": "nullable-v1",
+        "reviewers": "8neV;UnSD;Kavf",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "136;126;87",
+        "wc_summary_avg": [
+            116.33333333333333,
+            21.139746660943903
+        ],
+        "wc_body": "629;465;515",
+        "wc_body_avg": [
+            536.3333333333334,
+            68.63105872869967
+        ],
+        "wc_review": "629;465;515",
+        "wc_review_avg": [
+            536.3333333333334,
+            68.63105872869967
+        ],
+        "openreview": "https://openreview.net/forum?id=MQsAkUQAyr",
+        "paper_id": "or:MQsAkUQAyr"
+    },
+    {
+        "id": "OAudWSf7aH",
+        "title": "ChainRepair: Enabling Efficient Program Repair with Small Open-Source LLMs",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=OAudWSf7aH",
+        "review_value_format": "nullable-v1",
+        "reviewers": "ibip;Jre2;eGMW",
+        "rating": "1;2;2",
+        "rating_avg": [
+            1.6666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "64;82;77",
+        "wc_summary_avg": [
+            74.33333333333333,
+            7.586537784494028
+        ],
+        "wc_body": "523;725;256",
+        "wc_body_avg": [
+            501.3333333333333,
+            192.08042297144416
+        ],
+        "wc_review": "523;725;256",
+        "wc_review_avg": [
+            501.3333333333333,
+            192.08042297144416
+        ],
+        "openreview": "https://openreview.net/forum?id=OAudWSf7aH",
+        "paper_id": "or:OAudWSf7aH"
+    },
+    {
+        "id": "OLHKkIidVs",
+        "title": "A Taxonomy of Failing Bug Reproduction Tests on SWT-Bench",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=OLHKkIidVs",
+        "review_value_format": "nullable-v1",
+        "reviewers": "9c7T;wvCW;GP4x",
+        "rating": "1;2;2",
+        "rating_avg": [
+            1.6666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "5;3;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "115;152;82",
+        "wc_summary_avg": [
+            116.33333333333333,
+            28.592928418676454
+        ],
+        "wc_body": "402;380;357",
+        "wc_body_avg": [
+            379.6666666666667,
+            18.372685039360892
+        ],
+        "wc_review": "402;380;357",
+        "wc_review_avg": [
+            379.6666666666667,
+            18.372685039360892
+        ],
+        "openreview": "https://openreview.net/forum?id=OLHKkIidVs",
+        "paper_id": "or:OLHKkIidVs"
+    },
+    {
+        "id": "PXSlMpbbsn",
+        "title": "Collaborator or Assistant? How AI Coding Agents Partition Work Across Pull Request Lifecycles",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=PXSlMpbbsn",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7Lcp;G7Ss;AUGp",
+        "rating": "3;3;3",
+        "rating_avg": [
+            3.0,
+            0.0
+        ],
+        "confidence": "5;4;3",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "122;99;25",
+        "wc_summary_avg": [
+            82.0,
+            41.38437708443449
+        ],
+        "wc_body": "495;548;404",
+        "wc_body_avg": [
+            482.3333333333333,
+            59.46614349545649
+        ],
+        "wc_review": "495;548;404",
+        "wc_review_avg": [
+            482.3333333333333,
+            59.46614349545649
+        ],
+        "openreview": "https://openreview.net/forum?id=PXSlMpbbsn",
+        "paper_id": "or:PXSlMpbbsn"
+    },
+    {
+        "id": "SCv7WnqWFX",
+        "title": "Accountable Agents in Software Engineering: An Analysis of Terms of Service and a Research Roadmap",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=SCv7WnqWFX",
+        "review_value_format": "nullable-v1",
+        "reviewers": "XCMq;NxJP;zQ8z",
+        "rating": "2;3;4",
+        "rating_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "130;36;42",
+        "wc_summary_avg": [
+            69.33333333333333,
+            42.96768811819205
+        ],
+        "wc_body": "228;482;403",
+        "wc_body_avg": [
+            371.0,
+            106.13513398807515
+        ],
+        "wc_review": "228;482;403",
+        "wc_review_avg": [
+            371.0,
+            106.13513398807515
+        ],
+        "openreview": "https://openreview.net/forum?id=SCv7WnqWFX",
+        "paper_id": "or:SCv7WnqWFX"
+    },
+    {
+        "id": "SoVvu6rTgr",
+        "title": "Toward Spec-Driven Code Review Vision: Orchestrating Human\u2013AI Collaboration in Code Review",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=SoVvu6rTgr",
+        "review_value_format": "nullable-v1",
+        "reviewers": "RXhK;tkFd;4rtY",
+        "rating": "2;2;3",
+        "rating_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "5;5;4",
+        "confidence_avg": [
+            4.666666666666667,
+            0.4714045207910317
+        ],
+        "wc_summary": "64;37;47",
+        "wc_summary_avg": [
+            49.333333333333336,
+            11.14550233153366
+        ],
+        "wc_body": "432;270;471",
+        "wc_body_avg": [
+            391.0,
+            87.02873088813831
+        ],
+        "wc_review": "432;270;471",
+        "wc_review_avg": [
+            391.0,
+            87.02873088813831
+        ],
+        "openreview": "https://openreview.net/forum?id=SoVvu6rTgr",
+        "paper_id": "or:SoVvu6rTgr"
+    },
+    {
+        "id": "VxJW8QE9zK",
+        "title": "Executable but Unlearnable: Designing Code that Resists LLM-Based Learning",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=VxJW8QE9zK",
+        "review_value_format": "nullable-v1",
+        "reviewers": "amBP;uoKm;axnw",
+        "rating": "2;3;4",
+        "rating_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "confidence": "3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "74;96;104",
+        "wc_summary_avg": [
+            91.33333333333333,
+            12.684198393626966
+        ],
+        "wc_body": "476;354;162",
+        "wc_body_avg": [
+            330.6666666666667,
+            129.24739412803993
+        ],
+        "wc_review": "476;354;162",
+        "wc_review_avg": [
+            330.6666666666667,
+            129.24739412803993
+        ],
+        "openreview": "https://openreview.net/forum?id=VxJW8QE9zK",
+        "paper_id": "or:VxJW8QE9zK"
+    },
+    {
+        "id": "W6ifrPSeNA",
+        "title": "Co-Located Tests, Better AI Code: How Test Syntax Structure Affects Foundation Model Code Generation",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=W6ifrPSeNA",
+        "review_value_format": "nullable-v1",
+        "reviewers": "CBDh;oZZz;Dn6X",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "101;141;124",
+        "wc_summary_avg": [
+            122.0,
+            16.391054470858997
+        ],
+        "wc_body": "409;987;572",
+        "wc_body_avg": [
+            656.0,
+            243.32831045044196
+        ],
+        "wc_review": "409;987;572",
+        "wc_review_avg": [
+            656.0,
+            243.32831045044196
+        ],
+        "openreview": "https://openreview.net/forum?id=W6ifrPSeNA",
+        "paper_id": "or:W6ifrPSeNA"
+    },
+    {
+        "id": "WAluSzzTAq",
+        "title": "Can LLMs really reason about Code? Studying how well LLMs understand the relation between Input, Code, and Output",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=WAluSzzTAq",
+        "review_value_format": "nullable-v1",
+        "reviewers": "e762;YbrV;YhyS",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "61;152;158",
+        "wc_summary_avg": [
+            123.66666666666667,
+            44.37967502760195
+        ],
+        "wc_body": "495;1104;800",
+        "wc_body_avg": [
+            799.6666666666666,
+            248.6233206188743
+        ],
+        "wc_review": "495;1104;800",
+        "wc_review_avg": [
+            799.6666666666666,
+            248.6233206188743
+        ],
+        "openreview": "https://openreview.net/forum?id=WAluSzzTAq",
+        "paper_id": "or:WAluSzzTAq"
+    },
+    {
+        "id": "WC7WAcgZul",
+        "title": "From Code Review to Spec-Driven Contracts: A Vision for Auditable AIWare Systems",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=WC7WAcgZul",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7D1k;X71j;mXqp",
+        "rating": "3;3;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "193;71;68",
+        "wc_summary_avg": [
+            110.66666666666667,
+            58.231339404901966
+        ],
+        "wc_body": "69;204;480",
+        "wc_body_avg": [
+            251.0,
+            171.04970037974343
+        ],
+        "wc_review": "69;204;480",
+        "wc_review_avg": [
+            251.0,
+            171.04970037974343
+        ],
+        "openreview": "https://openreview.net/forum?id=WC7WAcgZul",
+        "paper_id": "or:WC7WAcgZul"
+    },
+    {
+        "id": "YzZzsoPVHy",
+        "title": "When AI Coding Assistants Leak Training Data: Study Memorization in Code LLMs",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=YzZzsoPVHy",
+        "review_value_format": "nullable-v1",
+        "reviewers": "cTdk;QwDu;Yr6n;9xs2",
+        "rating": "3;3;4;4",
+        "rating_avg": [
+            3.5,
+            0.5
+        ],
+        "confidence": "4;4;4;3",
+        "confidence_avg": [
+            3.75,
+            0.4330127018922193
+        ],
+        "wc_summary": "124;51;37;137",
+        "wc_summary_avg": [
+            87.25,
+            43.77427897750002
+        ],
+        "wc_body": "238;723;562;416",
+        "wc_body_avg": [
+            484.75,
+            179.12478192589657
+        ],
+        "wc_review": "238;723;562;416",
+        "wc_review_avg": [
+            484.75,
+            179.12478192589657
+        ],
+        "openreview": "https://openreview.net/forum?id=YzZzsoPVHy",
+        "paper_id": "or:YzZzsoPVHy"
+    },
+    {
+        "id": "afZDnY7EvV",
+        "title": "Beyond Static Corpora,  Toward Adaptive, Specification-Driven Program Repair Evaluation",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=afZDnY7EvV",
+        "review_value_format": "nullable-v1",
+        "reviewers": "bfj6;TsCW;Ass7",
+        "rating": "2;2;2",
+        "rating_avg": [
+            2.0,
+            0.0
+        ],
+        "confidence": "3;5;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "82;97;76",
+        "wc_summary_avg": [
+            85.0,
+            8.831760866327848
+        ],
+        "wc_body": "460;251;151",
+        "wc_body_avg": [
+            287.3333333333333,
+            128.73832201623398
+        ],
+        "wc_review": "460;251;151",
+        "wc_review_avg": [
+            287.3333333333333,
+            128.73832201623398
+        ],
+        "openreview": "https://openreview.net/forum?id=afZDnY7EvV",
+        "paper_id": "or:afZDnY7EvV"
+    },
+    {
+        "id": "b0efTW3To5",
+        "title": "Generating Behavior-Driven Development (BDD) Artifacts",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=b0efTW3To5",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Y1BM;fkzv;gkNm",
+        "rating": "2;2;4",
+        "rating_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "78;71;156",
+        "wc_summary_avg": [
+            101.66666666666667,
+            38.52560476127821
+        ],
+        "wc_body": "1429;389;301",
+        "wc_body_avg": [
+            706.3333333333334,
+            512.2638209186964
+        ],
+        "wc_review": "1429;389;301",
+        "wc_review_avg": [
+            706.3333333333334,
+            512.2638209186964
+        ],
+        "openreview": "https://openreview.net/forum?id=b0efTW3To5",
+        "paper_id": "or:b0efTW3To5"
+    },
+    {
+        "id": "bw5mNj75h9",
+        "title": "Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=bw5mNj75h9",
+        "review_value_format": "nullable-v1",
+        "reviewers": "NxxP;umxm;NuGa",
+        "rating": "2;2;2",
+        "rating_avg": [
+            2.0,
+            0.0
+        ],
+        "confidence": "3;5;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "101;129;114",
+        "wc_summary_avg": [
+            114.66666666666667,
+            11.440668201153676
+        ],
+        "wc_body": "590;361;97",
+        "wc_body_avg": [
+            349.3333333333333,
+            201.43540458971512
+        ],
+        "wc_review": "590;361;97",
+        "wc_review_avg": [
+            349.3333333333333,
+            201.43540458971512
+        ],
+        "openreview": "https://openreview.net/forum?id=bw5mNj75h9",
+        "paper_id": "or:bw5mNj75h9"
+    },
+    {
+        "id": "cqPjCCf9tW",
+        "title": "Understanding Conversational Patterns in Multi-agent Programming: A Case Study on Fibonacci Game Development",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=cqPjCCf9tW",
+        "review_value_format": "nullable-v1",
+        "reviewers": "qNfG;f9Gu;QJJA",
+        "rating": "2;2;3",
+        "rating_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "73;82;280",
+        "wc_summary_avg": [
+            145.0,
+            95.53009996854395
+        ],
+        "wc_body": "189;474;686",
+        "wc_body_avg": [
+            449.6666666666667,
+            203.62765583835173
+        ],
+        "wc_review": "189;474;686",
+        "wc_review_avg": [
+            449.6666666666667,
+            203.62765583835173
+        ],
+        "openreview": "https://openreview.net/forum?id=cqPjCCf9tW",
+        "paper_id": "or:cqPjCCf9tW"
+    },
+    {
+        "id": "cqmx1MLZCq",
+        "title": "Configuring Agentic AI Coding Tools: An Exploratory Study",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=cqmx1MLZCq",
+        "review_value_format": "nullable-v1",
+        "reviewers": "cPKM;q1oV;fHmp",
+        "rating": "3;3;3",
+        "rating_avg": [
+            3.0,
+            0.0
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "110;65;82",
+        "wc_summary_avg": [
+            85.66666666666667,
+            18.55322673343433
+        ],
+        "wc_body": "499;479;442",
+        "wc_body_avg": [
+            473.3333333333333,
+            23.612614331233114
+        ],
+        "wc_review": "499;479;442",
+        "wc_review_avg": [
+            473.3333333333333,
+            23.612614331233114
+        ],
+        "openreview": "https://openreview.net/forum?id=cqmx1MLZCq",
+        "paper_id": "or:cqmx1MLZCq"
+    },
+    {
+        "id": "dKwWm5yCUb",
+        "title": "Axiomatic Software Design: What GenAI Cannot Design",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=dKwWm5yCUb",
+        "review_value_format": "nullable-v1",
+        "reviewers": "GYdC;wtXq;9ADd",
+        "rating": "2;2;3",
+        "rating_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "3;5;2",
+        "confidence_avg": [
+            3.3333333333333335,
+            1.247219128924647
+        ],
+        "wc_summary": "92;224;39",
+        "wc_summary_avg": [
+            118.33333333333333,
+            77.78745971484663
+        ],
+        "wc_body": "449;779;216",
+        "wc_body_avg": [
+            481.3333333333333,
+            230.97811344127152
+        ],
+        "wc_review": "449;779;216",
+        "wc_review_avg": [
+            481.3333333333333,
+            230.97811344127152
+        ],
+        "openreview": "https://openreview.net/forum?id=dKwWm5yCUb",
+        "paper_id": "or:dKwWm5yCUb"
+    },
+    {
+        "id": "dT9pL7Q7k2",
+        "title": "Fixpad++: Automated Bug Fix Verification Using LLM Agents",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=dT9pL7Q7k2",
+        "review_value_format": "nullable-v1",
+        "reviewers": "JqHy;K9jp;D3VR",
+        "rating": "3;3;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "93;168;206",
+        "wc_summary_avg": [
+            155.66666666666666,
+            46.949145063805176
+        ],
+        "wc_body": "553;288;432",
+        "wc_body_avg": [
+            424.3333333333333,
+            108.32153781938085
+        ],
+        "wc_review": "553;288;432",
+        "wc_review_avg": [
+            424.3333333333333,
+            108.32153781938085
+        ],
+        "openreview": "https://openreview.net/forum?id=dT9pL7Q7k2",
+        "paper_id": "or:dT9pL7Q7k2"
+    },
+    {
+        "id": "dTziAt4nLv",
+        "title": "Kubernetes Misconfigurations in the Wild: Taxonomy, Evolution, and Automated Repair with Large Language Models",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=dTziAt4nLv",
+        "review_value_format": "nullable-v1",
+        "reviewers": "N53M;nnMD;Ct6A",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "3;3;5",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "48;74;75",
+        "wc_summary_avg": [
+            65.66666666666667,
+            12.498888839501783
+        ],
+        "wc_body": "589;378;172",
+        "wc_body_avg": [
+            379.6666666666667,
+            170.24361629408867
+        ],
+        "wc_review": "589;378;172",
+        "wc_review_avg": [
+            379.6666666666667,
+            170.24361629408867
+        ],
+        "openreview": "https://openreview.net/forum?id=dTziAt4nLv",
+        "paper_id": "or:dTziAt4nLv"
+    },
+    {
+        "id": "daWhdNHdFL",
+        "title": "Deterministic vs. LLM-Controlled Orchestration for COBOL-to-Python Modernization",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=daWhdNHdFL",
+        "review_value_format": "nullable-v1",
+        "reviewers": "L3dC;rvSG;HEbb",
+        "rating": "3;3;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "78;118;173",
+        "wc_summary_avg": [
+            123.0,
+            38.94440481849308
+        ],
+        "wc_body": "410;296;471",
+        "wc_body_avg": [
+            392.3333333333333,
+            72.5273894623419
+        ],
+        "wc_review": "410;296;471",
+        "wc_review_avg": [
+            392.3333333333333,
+            72.5273894623419
+        ],
+        "openreview": "https://openreview.net/forum?id=daWhdNHdFL",
+        "paper_id": "or:daWhdNHdFL"
+    },
+    {
+        "id": "dcnhyj7JkX",
+        "title": "Operationalizing Ethics for AI Agents: How Developers Encode Values into Repository Context Files",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=dcnhyj7JkX",
+        "review_value_format": "nullable-v1",
+        "reviewers": "tN7Y;CCWz;M9kc",
+        "rating": "3;3;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "5;4;4",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "96;33;50",
+        "wc_summary_avg": [
+            59.666666666666664,
+            26.61244487494943
+        ],
+        "wc_body": "323;304;91",
+        "wc_body_avg": [
+            239.33333333333334,
+            105.17393001859136
+        ],
+        "wc_review": "323;304;91",
+        "wc_review_avg": [
+            239.33333333333334,
+            105.17393001859136
+        ],
+        "openreview": "https://openreview.net/forum?id=dcnhyj7JkX",
+        "paper_id": "or:dcnhyj7JkX"
+    },
+    {
+        "id": "euQFotNAhw",
+        "title": "A Preliminary Study on Explaining Risk of Code Changes using LLM-based Prediction Models",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=euQFotNAhw",
+        "review_value_format": "nullable-v1",
+        "reviewers": "GA4t;fpXb;KmS7",
+        "rating": "1;3;3",
+        "rating_avg": [
+            2.3333333333333335,
+            0.9428090415820634
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "112;68;189",
+        "wc_summary_avg": [
+            123.0,
+            50.00666622228147
+        ],
+        "wc_body": "667;432;1220",
+        "wc_body_avg": [
+            773.0,
+            330.31601030931984
+        ],
+        "wc_review": "667;432;1220",
+        "wc_review_avg": [
+            773.0,
+            330.31601030931984
+        ],
+        "openreview": "https://openreview.net/forum?id=euQFotNAhw",
+        "paper_id": "or:euQFotNAhw"
+    },
+    {
+        "id": "fR58wtJ8My",
+        "title": "Neural-Symbolic Multi-Objective Optimization for Performance-Aware ORM Database Design",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=fR58wtJ8My",
+        "review_value_format": "nullable-v1",
+        "reviewers": "vaVz;4FLm;nxEB",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "3;2;4",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_summary": "84;47;90",
+        "wc_summary_avg": [
+            73.66666666666667,
+            19.014614262602215
+        ],
+        "wc_body": "493;231;147",
+        "wc_body_avg": [
+            290.3333333333333,
+            147.35293987189021
+        ],
+        "wc_review": "493;231;147",
+        "wc_review_avg": [
+            290.3333333333333,
+            147.35293987189021
+        ],
+        "openreview": "https://openreview.net/forum?id=fR58wtJ8My",
+        "paper_id": "or:fR58wtJ8My"
+    },
+    {
+        "id": "gGgs3q259u",
+        "title": "From Correctness to Consistency: Redefining Reliability for the Agentware Era",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=gGgs3q259u",
+        "review_value_format": "nullable-v1",
+        "reviewers": "jEJR;apRP;MH7b",
+        "rating": "3;3;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "117;41;64",
+        "wc_summary_avg": [
+            74.0,
+            31.822423959633664
+        ],
+        "wc_body": "324;210;262",
+        "wc_body_avg": [
+            265.3333333333333,
+            46.59995231280345
+        ],
+        "wc_review": "324;210;262",
+        "wc_review_avg": [
+            265.3333333333333,
+            46.59995231280345
+        ],
+        "openreview": "https://openreview.net/forum?id=gGgs3q259u",
+        "paper_id": "or:gGgs3q259u"
+    },
+    {
+        "id": "gJ9pQ8xLs0",
+        "title": "Recovering from Misbehaviors in Coding Agents",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=gJ9pQ8xLs0",
+        "review_value_format": "nullable-v1",
+        "reviewers": "5xqd;YmC5;dkNV",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "87;95;96",
+        "wc_summary_avg": [
+            92.66666666666667,
+            4.0276819911981905
+        ],
+        "wc_body": "547;264;96",
+        "wc_body_avg": [
+            302.3333333333333,
+            186.10451066239338
+        ],
+        "wc_review": "547;264;96",
+        "wc_review_avg": [
+            302.3333333333333,
+            186.10451066239338
+        ],
+        "openreview": "https://openreview.net/forum?id=gJ9pQ8xLs0",
+        "paper_id": "or:gJ9pQ8xLs0"
+    },
+    {
+        "id": "jKqf2l2koo",
+        "title": "Explainable AI\u2013Driven Code Smell Classification for Quality Risk Analysis in CI/CD Environments",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=jKqf2l2koo",
+        "review_value_format": "nullable-v1",
+        "reviewers": "cyut;6AAj;A2ck",
+        "rating": "1;1;2",
+        "rating_avg": [
+            1.3333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "5;5;5",
+        "confidence_avg": [
+            5.0,
+            0.0
+        ],
+        "wc_summary": "78;60;201",
+        "wc_summary_avg": [
+            113.0,
+            62.65780079128216
+        ],
+        "wc_body": "175;766;666",
+        "wc_body_avg": [
+            535.6666666666666,
+            258.2767680007029
+        ],
+        "wc_review": "175;766;666",
+        "wc_review_avg": [
+            535.6666666666666,
+            258.2767680007029
+        ],
+        "openreview": "https://openreview.net/forum?id=jKqf2l2koo",
+        "paper_id": "or:jKqf2l2koo"
+    },
+    {
+        "id": "n1uBeY6PZn",
+        "title": "Towards AI as a Collaborative Partner: A Taxonomy of AI Agent Behavior in Software Engineering",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=n1uBeY6PZn",
+        "review_value_format": "nullable-v1",
+        "reviewers": "QEDF;3u5r;dXJw",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "5;3;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "23;88;137",
+        "wc_summary_avg": [
+            82.66666666666667,
+            46.69284979761058
+        ],
+        "wc_body": "446;422;337",
+        "wc_body_avg": [
+            401.6666666666667,
+            46.76418382575375
+        ],
+        "wc_review": "446;422;337",
+        "wc_review_avg": [
+            401.6666666666667,
+            46.76418382575375
+        ],
+        "openreview": "https://openreview.net/forum?id=n1uBeY6PZn",
+        "paper_id": "or:n1uBeY6PZn"
+    },
+    {
+        "id": "n5plhskrPJ",
+        "title": "Auditing Who Appears to Belong: A Large-Scale Empirical Study of Bias in Deployed Text-to-Image Systems for Software Engineering",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=n5plhskrPJ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "2sDH;4gP6;5nqe",
+        "rating": "2;3;3",
+        "rating_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "80;73;115",
+        "wc_summary_avg": [
+            89.33333333333333,
+            18.372685039360892
+        ],
+        "wc_body": "250;589;433",
+        "wc_body_avg": [
+            424.0,
+            138.54241227869537
+        ],
+        "wc_review": "250;589;433",
+        "wc_review_avg": [
+            424.0,
+            138.54241227869537
+        ],
+        "openreview": "https://openreview.net/forum?id=n5plhskrPJ",
+        "paper_id": "or:n5plhskrPJ"
+    },
+    {
+        "id": "nC7S7ooqp3",
+        "title": "TriORM: Workload-Aware Neural--Symbolic Multi-Objective Optimization for ORM Mapping Design",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=nC7S7ooqp3",
+        "review_value_format": "nullable-v1",
+        "reviewers": "c4ir;F6JF;MHvR",
+        "rating": "2;3;4",
+        "rating_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "confidence": "2;2;4",
+        "confidence_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "47;82;69",
+        "wc_summary_avg": [
+            66.0,
+            14.445299120013633
+        ],
+        "wc_body": "275;116;57",
+        "wc_body_avg": [
+            149.33333333333334,
+            92.06640115819789
+        ],
+        "wc_review": "275;116;57",
+        "wc_review_avg": [
+            149.33333333333334,
+            92.06640115819789
+        ],
+        "openreview": "https://openreview.net/forum?id=nC7S7ooqp3",
+        "paper_id": "or:nC7S7ooqp3"
+    },
+    {
+        "id": "oZiypVCx9g",
+        "title": "VISOR: A Vision-Language Model-based Test Oracle for Testing Robots",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=oZiypVCx9g",
+        "review_value_format": "nullable-v1",
+        "reviewers": "VBcC;UMhb;WZCS;L8GQ",
+        "rating": "2;2;3;3",
+        "rating_avg": [
+            2.5,
+            0.5
+        ],
+        "confidence": "3;3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "67;55;82;57",
+        "wc_summary_avg": [
+            65.25,
+            10.685855136581255
+        ],
+        "wc_body": "247;226;395;341",
+        "wc_body_avg": [
+            302.25,
+            68.86717287648739
+        ],
+        "wc_review": "247;226;395;341",
+        "wc_review_avg": [
+            302.25,
+            68.86717287648739
+        ],
+        "openreview": "https://openreview.net/forum?id=oZiypVCx9g",
+        "paper_id": "or:oZiypVCx9g"
+    },
+    {
+        "id": "p52Nj4uc7m",
+        "title": "Is Artificial Intelligence an Elixir to the Software Engineering Community? An Empirical Study Among Managers",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=p52Nj4uc7m",
+        "review_value_format": "nullable-v1",
+        "reviewers": "bYk1;KNqi;Q17m;HbwS",
+        "rating": "3;3;4;4",
+        "rating_avg": [
+            3.5,
+            0.5
+        ],
+        "confidence": "5;5;3;3",
+        "confidence_avg": [
+            4.0,
+            1.0
+        ],
+        "wc_summary": "200;29;121;73",
+        "wc_summary_avg": [
+            105.75,
+            63.40100551253111
+        ],
+        "wc_body": "1083;539;501;119",
+        "wc_body_avg": [
+            560.5,
+            343.48617148292885
+        ],
+        "wc_review": "1083;539;501;119",
+        "wc_review_avg": [
+            560.5,
+            343.48617148292885
+        ],
+        "openreview": "https://openreview.net/forum?id=p52Nj4uc7m",
+        "paper_id": "or:p52Nj4uc7m"
+    },
+    {
+        "id": "qJVRXIVaVQ",
+        "title": "Verified Learning for Compiler Optimization: An LLM-Guided Architecture with Formal Control",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=qJVRXIVaVQ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "cndM;WNZ2;NNNB",
+        "rating": "2;2;2",
+        "rating_avg": [
+            2.0,
+            0.0
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "67;95;123",
+        "wc_summary_avg": [
+            95.0,
+            22.861904265976328
+        ],
+        "wc_body": "269;249;467",
+        "wc_body_avg": [
+            328.3333333333333,
+            98.39150821533781
+        ],
+        "wc_review": "269;249;467",
+        "wc_review_avg": [
+            328.3333333333333,
+            98.39150821533781
+        ],
+        "openreview": "https://openreview.net/forum?id=qJVRXIVaVQ",
+        "paper_id": "or:qJVRXIVaVQ"
+    },
+    {
+        "id": "uB2AIgYgym",
+        "title": "Chava: A Verification-Aware Data Model for Trust-Carrying Data Processing",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=uB2AIgYgym",
+        "review_value_format": "nullable-v1",
+        "reviewers": "buiz;y36p;3EVX",
+        "rating": "1;1;2",
+        "rating_avg": [
+            1.3333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "3;3;2",
+        "confidence_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "39;113;125",
+        "wc_summary_avg": [
+            92.33333333333333,
+            38.02922852520443
+        ],
+        "wc_body": "144;242;294",
+        "wc_body_avg": [
+            226.66666666666666,
+            62.18967402676714
+        ],
+        "wc_review": "144;242;294",
+        "wc_review_avg": [
+            226.66666666666666,
+            62.18967402676714
+        ],
+        "openreview": "https://openreview.net/forum?id=uB2AIgYgym",
+        "paper_id": "or:uB2AIgYgym"
+    },
+    {
+        "id": "uqg7wtnTKh",
+        "title": "Context Matters: Understanding Practitioner Priorities for Alignment in Large Language Models for Code",
+        "track": "main",
+        "status": "Reject",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=uqg7wtnTKh",
+        "review_value_format": "nullable-v1",
+        "reviewers": "TrBJ;Rcsj;3duF",
+        "rating": "1;2;3",
+        "rating_avg": [
+            2.0,
+            0.816496580927726
+        ],
+        "confidence": "5;5;5",
+        "confidence_avg": [
+            5.0,
+            0.0
+        ],
+        "wc_summary": "92;63;65",
+        "wc_summary_avg": [
+            73.33333333333333,
+            13.224556283251582
+        ],
+        "wc_body": "860;532;191",
+        "wc_body_avg": [
+            527.6666666666666,
+            273.13529411060904
+        ],
+        "wc_review": "860;532;191",
+        "wc_review_avg": [
+            527.6666666666666,
+            273.13529411060904
+        ],
+        "openreview": "https://openreview.net/forum?id=uqg7wtnTKh",
+        "paper_id": "or:uqg7wtnTKh"
+    },
+    {
+        "id": "xiTMi1r1wE",
+        "title": "From Assistance to Agency: Rethinking Autonomy and Control in CI/CD Pipelines",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=xiTMi1r1wE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "XLAF;kqvr;zfmF",
+        "rating": "2;3;4",
+        "rating_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "confidence": "3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "76;29;119",
+        "wc_summary_avg": [
+            74.66666666666667,
+            36.75444039689475
+        ],
+        "wc_body": "197;272;285",
+        "wc_body_avg": [
+            251.33333333333334,
+            38.784303812524755
+        ],
+        "wc_review": "197;272;285",
+        "wc_review_avg": [
+            251.33333333333334,
+            38.784303812524755
+        ],
+        "openreview": "https://openreview.net/forum?id=xiTMi1r1wE",
+        "paper_id": "or:xiTMi1r1wE"
+    },
+    {
+        "id": "yNNuml3MqO",
+        "title": "Quality and Security Signals in AI-Generated Python Refactoring Pull Requests",
+        "track": "main",
+        "status": "Unknown",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=yNNuml3MqO",
+        "review_value_format": "nullable-v1",
+        "reviewers": "R2D8;78TY;aa47",
+        "rating": "3;3;4",
+        "rating_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "267;133;97",
+        "wc_summary_avg": [
+            165.66666666666666,
+            73.14521325570267
+        ],
+        "wc_body": "541;293;152",
+        "wc_body_avg": [
+            328.6666666666667,
+            160.7987009344983
+        ],
+        "wc_review": "541;293;152",
+        "wc_review_avg": [
+            328.6666666666667,
+            160.7987009344983
+        ],
+        "openreview": "https://openreview.net/forum?id=yNNuml3MqO",
+        "paper_id": "or:yNNuml3MqO"
+    }
+]

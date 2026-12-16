@@ -1,0 +1,767 @@
+[
+    {
+        "id": "0VU6Vlh0zy",
+        "title": "Less is More \u2013 Towards parsimonious multi-task models using structured sparsity",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=0VU6Vlh0zy",
+        "review_value_format": "nullable-v1",
+        "reviewers": "mbZZ;sZcf;hye9",
+        "rating": "6;6;6",
+        "rating_avg": [
+            6.0,
+            0.0
+        ],
+        "confidence": "4;5;3",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_review": "104;117;207",
+        "wc_review_avg": [
+            142.66666666666666,
+            45.79907810814051
+        ],
+        "openreview": "https://openreview.net/forum?id=0VU6Vlh0zy",
+        "paper_id": "or:0VU6Vlh0zy"
+    },
+    {
+        "id": "1AEJSYO6GX",
+        "title": "Closed-Loop Transcription via Convolutional Sparse Coding",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=1AEJSYO6GX",
+        "review_value_format": "nullable-v1",
+        "reviewers": "BBBs;jNki;iEnQ",
+        "rating": "6;6;6",
+        "rating_avg": [
+            6.0,
+            0.0
+        ],
+        "confidence": "3;4;2",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_review": "414;262;216",
+        "wc_review_avg": [
+            297.3333333333333,
+            84.6062776761998
+        ],
+        "openreview": "https://openreview.net/forum?id=1AEJSYO6GX",
+        "paper_id": "or:1AEJSYO6GX"
+    },
+    {
+        "id": "D9ggc3l0wi",
+        "title": "Leveraging Sparse Input and Sparse Models: Efficient Distributed Learning in Resource-Constrained Environments",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=D9ggc3l0wi",
+        "review_value_format": "nullable-v1",
+        "reviewers": "jfHR;WvbE;Dpaw",
+        "rating": "4;5;6",
+        "rating_avg": [
+            5.0,
+            0.816496580927726
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_review": "472;246;126",
+        "wc_review_avg": [
+            281.3333333333333,
+            143.44646697945853
+        ],
+        "openreview": "https://openreview.net/forum?id=D9ggc3l0wi",
+        "paper_id": "or:D9ggc3l0wi"
+    },
+    {
+        "id": "FG8b2I2AkF",
+        "title": "How to Prune Your Language Model: Recovering Accuracy on the ``Sparsity May Cry'' Benchmark",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=FG8b2I2AkF",
+        "review_value_format": "nullable-v1",
+        "reviewers": "",
+        "openreview": "https://openreview.net/forum?id=FG8b2I2AkF",
+        "paper_id": "or:FG8b2I2AkF"
+    },
+    {
+        "id": "GLQJH92m1m",
+        "title": "Image Quality Assessment: Integrating Model-centric and Data-centric Approaches",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=GLQJH92m1m",
+        "review_value_format": "nullable-v1",
+        "reviewers": "fMGt;5DQU;1cbT",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "2;1;3",
+        "confidence_avg": [
+            2.0,
+            0.816496580927726
+        ],
+        "wc_review": "258;126;160",
+        "wc_review_avg": [
+            181.33333333333334,
+            55.96030339048883
+        ],
+        "openreview": "https://openreview.net/forum?id=GLQJH92m1m",
+        "paper_id": "or:GLQJH92m1m"
+    },
+    {
+        "id": "H2rCZCfXkS",
+        "title": "Jaxpruner: A Concise Library for Sparsity Research",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=H2rCZCfXkS",
+        "review_value_format": "nullable-v1",
+        "reviewers": "m57v;xdL7;Kqti",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "5;5;4",
+        "confidence_avg": [
+            4.666666666666667,
+            0.4714045207910317
+        ],
+        "wc_review": "313;133;216",
+        "wc_review_avg": [
+            220.66666666666666,
+            73.5587444760233
+        ],
+        "openreview": "https://openreview.net/forum?id=H2rCZCfXkS",
+        "paper_id": "or:H2rCZCfXkS"
+    },
+    {
+        "id": "HyOziZFh5x",
+        "title": "NeuroMixGDP: A Neural Collapse-Inspired Random Mixup for Private Data Release",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=HyOziZFh5x",
+        "review_value_format": "nullable-v1",
+        "reviewers": "3QmT;T1Dw;WntU",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_review": "396;268;501",
+        "wc_review_avg": [
+            388.3333333333333,
+            95.27620666019169
+        ],
+        "openreview": "https://openreview.net/forum?id=HyOziZFh5x",
+        "paper_id": "or:HyOziZFh5x"
+    },
+    {
+        "id": "LzhpSfqSXC",
+        "title": "Algorithm Design for Online Meta-Learning with Task Boundary Detection",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=LzhpSfqSXC",
+        "review_value_format": "nullable-v1",
+        "reviewers": "",
+        "openreview": "https://openreview.net/forum?id=LzhpSfqSXC",
+        "paper_id": "or:LzhpSfqSXC"
+    },
+    {
+        "id": "MF35ZwzpY5",
+        "title": "Unsupervised Learning of Structured Representation via Closed-Loop Transcription",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=MF35ZwzpY5",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Vsca;B6YQ;E7S2;Enfn",
+        "rating": "5;6;7;8",
+        "rating_avg": [
+            6.5,
+            1.118033988749895
+        ],
+        "confidence": "2;2;3;4",
+        "confidence_avg": [
+            2.75,
+            0.82915619758885
+        ],
+        "wc_review": "380;85;235;265",
+        "wc_review_avg": [
+            241.25,
+            105.20070104329153
+        ],
+        "openreview": "https://openreview.net/forum?id=MF35ZwzpY5",
+        "paper_id": "or:MF35ZwzpY5"
+    },
+    {
+        "id": "MlgnGWdqWl",
+        "title": "Exploring Minimally Sufficient Representation in Active Learning through Label-Irrelevant Patch Augmentation",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=MlgnGWdqWl",
+        "review_value_format": "nullable-v1",
+        "reviewers": "XeA1;2XdG;VkB2",
+        "rating": "5;5;5",
+        "rating_avg": [
+            5.0,
+            0.0
+        ],
+        "confidence": "4;4;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_review": "197;398;178",
+        "wc_review_avg": [
+            257.6666666666667,
+            99.53335565974298
+        ],
+        "openreview": "https://openreview.net/forum?id=MlgnGWdqWl",
+        "paper_id": "or:MlgnGWdqWl"
+    },
+    {
+        "id": "MxBS6aw5Gd",
+        "title": "Probing Biological and Artificial Neural Networks with Task-dependent Neural Manifolds",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=MxBS6aw5Gd",
+        "review_value_format": "nullable-v1",
+        "reviewers": "",
+        "openreview": "https://openreview.net/forum?id=MxBS6aw5Gd",
+        "paper_id": "or:MxBS6aw5Gd"
+    },
+    {
+        "id": "NFqCYfoLw6",
+        "title": "An Adaptive Tangent Feature Perspective of Neural Networks",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=NFqCYfoLw6",
+        "review_value_format": "nullable-v1",
+        "reviewers": "L6Tc;5sab;45h3",
+        "rating": "5;6;6",
+        "rating_avg": [
+            5.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "2;3;2",
+        "confidence_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_review": "184;162;413",
+        "wc_review_avg": [
+            253.0,
+            113.49302474895391
+        ],
+        "openreview": "https://openreview.net/forum?id=NFqCYfoLw6",
+        "paper_id": "or:NFqCYfoLw6"
+    },
+    {
+        "id": "Pby7pqtBYN",
+        "title": "Balance is Essence: Accelerating Sparse Training via Adaptive Gradient Correction",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Pby7pqtBYN",
+        "review_value_format": "nullable-v1",
+        "reviewers": "muE8;cG53;XGVR",
+        "rating": "7;7;9",
+        "rating_avg": [
+            7.666666666666667,
+            0.9428090415820634
+        ],
+        "confidence": "3;4;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_review": "200;158;104",
+        "wc_review_avg": [
+            154.0,
+            39.293765408777
+        ],
+        "openreview": "https://openreview.net/forum?id=Pby7pqtBYN",
+        "paper_id": "or:Pby7pqtBYN"
+    },
+    {
+        "id": "S8MPHInGqj",
+        "title": "Deep Leakage from Model in Federated Learning",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=S8MPHInGqj",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Gbfu;GcxC;wxwi",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_review": "274;181;324",
+        "wc_review_avg": [
+            259.6666666666667,
+            59.25275427259807
+        ],
+        "openreview": "https://openreview.net/forum?id=S8MPHInGqj",
+        "paper_id": "or:S8MPHInGqj"
+    },
+    {
+        "id": "V7mcfiSjIT",
+        "title": "Cross-Quality Few-Shot Transfer for Alloy Yield Strength Prediction: A New Materials Science Benchmark and A Sparsity-Oriented Optimization Framework",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=V7mcfiSjIT",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Kp6T;6ADX;73Cr",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_review": "436;199;174",
+        "wc_review_avg": [
+            269.6666666666667,
+            118.05742482180253
+        ],
+        "openreview": "https://openreview.net/forum?id=V7mcfiSjIT",
+        "paper_id": "or:V7mcfiSjIT"
+    },
+    {
+        "id": "VP1Xrdz0Bp",
+        "title": "HRBP: Hardware-friendly Regrouping towards Block-based Pruning for Sparse CNN Training",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=VP1Xrdz0Bp",
+        "review_value_format": "nullable-v1",
+        "reviewers": "gs6o;2ePh;Turq;UHbo",
+        "rating": "5;6;7;8",
+        "rating_avg": [
+            6.5,
+            1.118033988749895
+        ],
+        "confidence": "3;3;4;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_review": "175;176;292;137",
+        "wc_review_avg": [
+            195.0,
+            58.16786054171152
+        ],
+        "openreview": "https://openreview.net/forum?id=VP1Xrdz0Bp",
+        "paper_id": "or:VP1Xrdz0Bp"
+    },
+    {
+        "id": "Z0Fk5MyxkY",
+        "title": "Piecewise-Linear Manifolds for Deep Metric Learning",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Z0Fk5MyxkY",
+        "review_value_format": "nullable-v1",
+        "reviewers": "cHmX;vgyP;3LmT",
+        "rating": "5;5;8",
+        "rating_avg": [
+            6.0,
+            1.4142135623730951
+        ],
+        "confidence": "2;4;3",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_review": "640;372;145",
+        "wc_review_avg": [
+            385.6666666666667,
+            202.31383761099707
+        ],
+        "openreview": "https://openreview.net/forum?id=Z0Fk5MyxkY",
+        "paper_id": "or:Z0Fk5MyxkY"
+    },
+    {
+        "id": "cyMsUO5J7U",
+        "title": "Sparse Activations with Correlated Weights in Cortex-Inspired Neural Networks",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=cyMsUO5J7U",
+        "review_value_format": "nullable-v1",
+        "reviewers": "sLsf;qzTS;FTVf",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "3;3;1",
+        "confidence_avg": [
+            2.3333333333333335,
+            0.9428090415820634
+        ],
+        "wc_review": "386;733;88",
+        "wc_review_avg": [
+            402.3333333333333,
+            263.57330837717404
+        ],
+        "openreview": "https://openreview.net/forum?id=cyMsUO5J7U",
+        "paper_id": "or:cyMsUO5J7U"
+    },
+    {
+        "id": "g2amnrrMP0",
+        "title": "Deep Self-expressive Learning",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=g2amnrrMP0",
+        "review_value_format": "nullable-v1",
+        "reviewers": "yobb;LuGX;gKan",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "2;2;3",
+        "confidence_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_review": "403;316;593",
+        "wc_review_avg": [
+            437.3333333333333,
+            115.66138316463086
+        ],
+        "openreview": "https://openreview.net/forum?id=g2amnrrMP0",
+        "paper_id": "or:g2amnrrMP0"
+    },
+    {
+        "id": "g7rMSiNtmA",
+        "title": "Investigating the Catastrophic Forgetting in Multimodal Large Language Model Fine-Tuning",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=g7rMSiNtmA",
+        "review_value_format": "nullable-v1",
+        "reviewers": "QqLH;DnDM;2R6f",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;2;3",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_review": "247;465;252",
+        "wc_review_avg": [
+            321.3333333333333,
+            101.60817989818646
+        ],
+        "openreview": "https://openreview.net/forum?id=g7rMSiNtmA",
+        "paper_id": "or:g7rMSiNtmA"
+    },
+    {
+        "id": "hJd66ZzXEZ",
+        "title": "Domain Generalization via Nuclear Norm Regularization",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=hJd66ZzXEZ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "sUq5;odop;Y5YN",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_review": "198;410;193",
+        "wc_review_avg": [
+            267.0,
+            101.13687095548619
+        ],
+        "openreview": "https://openreview.net/forum?id=hJd66ZzXEZ",
+        "paper_id": "or:hJd66ZzXEZ"
+    },
+    {
+        "id": "iW26qcPlui",
+        "title": "FIXED: Frustratingly Easy Domain Generalization with Mixup",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=iW26qcPlui",
+        "review_value_format": "nullable-v1",
+        "reviewers": "gZbi;nEJf;uvaF;Pg71",
+        "rating": "5;5;6;8",
+        "rating_avg": [
+            6.0,
+            1.224744871391589
+        ],
+        "confidence": "3;4;3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_review": "191;297;412;243",
+        "wc_review_avg": [
+            285.75,
+            81.96150010828255
+        ],
+        "openreview": "https://openreview.net/forum?id=iW26qcPlui",
+        "paper_id": "or:iW26qcPlui"
+    },
+    {
+        "id": "jMUDBpnZPa",
+        "title": "HARD: Hyperplane ARrangement Descent",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=jMUDBpnZPa",
+        "review_value_format": "nullable-v1",
+        "reviewers": "qtDd;m9My;vpD9",
+        "rating": "5;7;8",
+        "rating_avg": [
+            6.666666666666667,
+            1.247219128924647
+        ],
+        "confidence": "4;5;3",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_review": "1029;124;297",
+        "wc_review_avg": [
+            483.3333333333333,
+            392.2553023506785
+        ],
+        "openreview": "https://openreview.net/forum?id=jMUDBpnZPa",
+        "paper_id": "or:jMUDBpnZPa"
+    },
+    {
+        "id": "jRVS6C3Wia",
+        "title": "Decoding Micromotion in Low-dimensional Latent Spaces from StyleGAN",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=jRVS6C3Wia",
+        "review_value_format": "nullable-v1",
+        "reviewers": "GYmM;i4G4;rDKo",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;1",
+        "confidence_avg": [
+            2.6666666666666665,
+            1.247219128924647
+        ],
+        "wc_review": "193;220;132",
+        "wc_review_avg": [
+            181.66666666666666,
+            36.80881536926839
+        ],
+        "openreview": "https://openreview.net/forum?id=jRVS6C3Wia",
+        "paper_id": "or:jRVS6C3Wia"
+    },
+    {
+        "id": "kkz4BbquBy",
+        "title": "Continual Learning with Dynamic Sparse Training: Exploring Algorithms for Effective Model Updates",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=kkz4BbquBy",
+        "review_value_format": "nullable-v1",
+        "reviewers": "dCsQ;v5pG;YxBF",
+        "rating": "5;6;6",
+        "rating_avg": [
+            5.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "5;4;4",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_review": "148;201;281",
+        "wc_review_avg": [
+            210.0,
+            54.668699149208464
+        ],
+        "openreview": "https://openreview.net/forum?id=kkz4BbquBy",
+        "paper_id": "or:kkz4BbquBy"
+    },
+    {
+        "id": "kmzH8kT9TE",
+        "title": "Emergence of Segmentation with Minimalistic White-Box Transformers",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=kmzH8kT9TE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "WH3x;KcjJ;xxKA",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_review": "287;526;202",
+        "wc_review_avg": [
+            338.3333333333333,
+            137.16251512550926
+        ],
+        "openreview": "https://openreview.net/forum?id=kmzH8kT9TE",
+        "paper_id": "or:kmzH8kT9TE"
+    },
+    {
+        "id": "p8WpFhcKsK",
+        "title": "Efficiently Disentangle Causal Representations",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=p8WpFhcKsK",
+        "review_value_format": "nullable-v1",
+        "reviewers": "fXyy;oMj8;sut8",
+        "rating": "5;7;8",
+        "rating_avg": [
+            6.666666666666667,
+            1.247219128924647
+        ],
+        "confidence": "2;2;3",
+        "confidence_avg": [
+            2.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_review": "544;105;183",
+        "wc_review_avg": [
+            277.3333333333333,
+            191.23168031358077
+        ],
+        "openreview": "https://openreview.net/forum?id=p8WpFhcKsK",
+        "paper_id": "or:p8WpFhcKsK"
+    },
+    {
+        "id": "uE1C3im4wF",
+        "title": "Sparse Fr\u00e9chet sufficient dimension reduction via nonconvex optimization",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=uE1C3im4wF",
+        "review_value_format": "nullable-v1",
+        "reviewers": "LJBD;jzrn;PKWv",
+        "rating": "5;6;7",
+        "rating_avg": [
+            6.0,
+            0.816496580927726
+        ],
+        "confidence": "3;1;2",
+        "confidence_avg": [
+            2.0,
+            0.816496580927726
+        ],
+        "wc_review": "994;119;214",
+        "wc_review_avg": [
+            442.3333333333333,
+            392.0104873880573
+        ],
+        "openreview": "https://openreview.net/forum?id=uE1C3im4wF",
+        "paper_id": "or:uE1C3im4wF"
+    },
+    {
+        "id": "y2ozeixGaU",
+        "title": "WS-iFSD: Weakly Supervised Incremental Few-shot Object Detection Without Forgetting",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=y2ozeixGaU",
+        "review_value_format": "nullable-v1",
+        "reviewers": "fGfk;fvmq;oZQJ;69Nq;bxCd",
+        "rating": "4;5;6;7;7",
+        "rating_avg": [
+            5.8,
+            1.1661903789690602
+        ],
+        "confidence": "2;3;3;3;3",
+        "confidence_avg": [
+            2.8,
+            0.4
+        ],
+        "wc_review": "103;250;242;262;236",
+        "wc_review_avg": [
+            218.6,
+            58.45203161567611
+        ],
+        "openreview": "https://openreview.net/forum?id=y2ozeixGaU",
+        "paper_id": "or:y2ozeixGaU"
+    },
+    {
+        "id": "yhGKPtRoOx",
+        "title": "PC-X: Profound Clustering via Slow Exemplars",
+        "track": "main",
+        "status": "Oral",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=yhGKPtRoOx",
+        "review_value_format": "nullable-v1",
+        "reviewers": "RQJF;iJVS;p97g",
+        "rating": "7;7;9",
+        "rating_avg": [
+            7.666666666666667,
+            0.9428090415820634
+        ],
+        "confidence": "3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_review": "149;261;156",
+        "wc_review_avg": [
+            188.66666666666666,
+            51.227162933567016
+        ],
+        "openreview": "https://openreview.net/forum?id=yhGKPtRoOx",
+        "paper_id": "or:yhGKPtRoOx"
+    }
+]

@@ -1,0 +1,4796 @@
+[
+    {
+        "id": "02ERYj5Zec",
+        "title": "Evaluating Advanced Large Language Models for Pulmonary Disease Diagnosis Using Portable Spirometer Data: A Comparative Analysis of Gemini-1.5 Pro, GPT-4o, and Claude-3.5 Sonnet",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=02ERYj5Zec",
+        "review_value_format": "nullable-v1",
+        "reviewers": "P4ao;Liuo;MJvR",
+        "rating": "5;7;8",
+        "rating_avg": [
+            6.666666666666667,
+            1.247219128924647
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "24;76;129",
+        "wc_summary_avg": [
+            76.33333333333333,
+            42.866718506967096
+        ],
+        "wc_strengths": "11;93;35",
+        "wc_strengths_avg": [
+            46.333333333333336,
+            34.4222150491349
+        ],
+        "wc_weaknesses": "5;106;21",
+        "wc_weaknesses_avg": [
+            44.0,
+            44.3245605355165
+        ],
+        "wc_questions": "18;48;7",
+        "wc_questions_avg": [
+            24.333333333333332,
+            17.326921891156037
+        ],
+        "wc_review": "58;323;192",
+        "wc_review_avg": [
+            191.0,
+            108.18810778762455
+        ],
+        "openreview": "https://openreview.net/forum?id=02ERYj5Zec",
+        "paper_id": "or:02ERYj5Zec"
+    },
+    {
+        "id": "0oUFHGqZcD",
+        "title": "Frequency and Uncertainty driven Deep Learning Approach to Segment Electrocardiogram Signals for Effective Heart Parameters Estimation",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=0oUFHGqZcD",
+        "review_value_format": "nullable-v1",
+        "reviewers": "WfLE;Pmcr;Pkoq",
+        "rating": "6;6;8",
+        "rating_avg": [
+            6.666666666666667,
+            0.9428090415820634
+        ],
+        "confidence": "4;4;2",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "wc_summary": "59;81;81",
+        "wc_summary_avg": [
+            73.66666666666667,
+            10.370899457402697
+        ],
+        "wc_strengths": "31;65;70",
+        "wc_strengths_avg": [
+            55.333333333333336,
+            17.326921891156037
+        ],
+        "wc_weaknesses": "5;177;66",
+        "wc_weaknesses_avg": [
+            82.66666666666667,
+            71.20081148101863
+        ],
+        "wc_questions": "345;107;172",
+        "wc_questions_avg": [
+            208.0,
+            100.44235494385158
+        ],
+        "wc_review": "440;430;389",
+        "wc_review_avg": [
+            419.6666666666667,
+            22.065558884580486
+        ],
+        "openreview": "https://openreview.net/forum?id=0oUFHGqZcD",
+        "paper_id": "or:0oUFHGqZcD"
+    },
+    {
+        "id": "1Bab2Q1cUB",
+        "title": "Caudal and Thalamic Segregation in White Matter Brain Network Communities in Alzheimer's Disease Population",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=1Bab2Q1cUB",
+        "review_value_format": "nullable-v1",
+        "reviewers": "jpSA;nsMo;CzPV",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "2;4;3",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_summary": "28;135;123",
+        "wc_summary_avg": [
+            95.33333333333333,
+            47.86323107447813
+        ],
+        "wc_strengths": "38;77;41",
+        "wc_strengths_avg": [
+            52.0,
+            17.72004514666935
+        ],
+        "wc_weaknesses": "36;165;79",
+        "wc_weaknesses_avg": [
+            93.33333333333333,
+            53.63042254375983
+        ],
+        "wc_questions": "31;2;64",
+        "wc_questions_avg": [
+            32.333333333333336,
+            25.32894698868383
+        ],
+        "wc_review": "133;379;307",
+        "wc_review_avg": [
+            273.0,
+            103.26664514740469
+        ],
+        "openreview": "https://openreview.net/forum?id=1Bab2Q1cUB",
+        "paper_id": "or:1Bab2Q1cUB"
+    },
+    {
+        "id": "2OXnda3KvE",
+        "title": "DRL-based low Latency control for Endoscopic operations",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=2OXnda3KvE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "iHYn;Y4CP",
+        "rating": "7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "4;1",
+        "confidence_avg": [
+            2.5,
+            1.5
+        ],
+        "wc_summary": "88;39",
+        "wc_summary_avg": [
+            63.5,
+            24.5
+        ],
+        "wc_strengths": "56;47",
+        "wc_strengths_avg": [
+            51.5,
+            4.5
+        ],
+        "wc_weaknesses": "73;19",
+        "wc_weaknesses_avg": [
+            46.0,
+            27.0
+        ],
+        "wc_questions": "42;17",
+        "wc_questions_avg": [
+            29.5,
+            12.5
+        ],
+        "wc_review": "259;122",
+        "wc_review_avg": [
+            190.5,
+            68.5
+        ],
+        "openreview": "https://openreview.net/forum?id=2OXnda3KvE",
+        "paper_id": "or:2OXnda3KvE"
+    },
+    {
+        "id": "2togYtQ7Ab",
+        "title": "Advancing Healthcare in Low-Resource Environments Through an Optimization and Deployment Framework for Medical Multimodal Large Language Models",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=2togYtQ7Ab",
+        "review_value_format": "nullable-v1",
+        "reviewers": "b63H;41zp;Msm8",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;1",
+        "confidence_avg": [
+            3.0,
+            1.4142135623730951
+        ],
+        "wc_summary": "75;77;140",
+        "wc_summary_avg": [
+            97.33333333333333,
+            30.180935851773864
+        ],
+        "wc_strengths": "89;63;71",
+        "wc_strengths_avg": [
+            74.33333333333333,
+            10.873004286866728
+        ],
+        "wc_weaknesses": "257;23;68",
+        "wc_weaknesses_avg": [
+            116.0,
+            101.3804714922948
+        ],
+        "wc_questions": "2;1;49",
+        "wc_questions_avg": [
+            17.333333333333332,
+            22.395436042987768
+        ],
+        "wc_review": "423;164;328",
+        "wc_review_avg": [
+            305.0,
+            106.97974886242099
+        ],
+        "openreview": "https://openreview.net/forum?id=2togYtQ7Ab",
+        "paper_id": "or:2togYtQ7Ab"
+    },
+    {
+        "id": "3RoaMU9NZL",
+        "title": "Predicting Future Cognitive Decline from Long-term Observations of Dual-task Performance Data",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=3RoaMU9NZL",
+        "review_value_format": "nullable-v1",
+        "reviewers": "pKQm;gFXN;bQKV",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "2;4;4",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "wc_summary": "88;25;77",
+        "wc_summary_avg": [
+            63.333333333333336,
+            27.475241379993168
+        ],
+        "wc_strengths": "32;18;61",
+        "wc_strengths_avg": [
+            37.0,
+            17.90716802475106
+        ],
+        "wc_weaknesses": "31;22;45",
+        "wc_weaknesses_avg": [
+            32.666666666666664,
+            9.46337971105226
+        ],
+        "wc_questions": "42;120;31",
+        "wc_questions_avg": [
+            64.33333333333333,
+            39.617616732402716
+        ],
+        "wc_review": "193;185;214",
+        "wc_review_avg": [
+            197.33333333333334,
+            12.229290885229426
+        ],
+        "openreview": "https://openreview.net/forum?id=3RoaMU9NZL",
+        "paper_id": "or:3RoaMU9NZL"
+    },
+    {
+        "id": "3kti62n63m",
+        "title": "Robustness of explainable AI algorithms for disease biomarker discovery from functional connectivity datasets",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=3kti62n63m",
+        "review_value_format": "nullable-v1",
+        "reviewers": "sGdz;KrqR;qd18",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "3;5;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "73;122;50",
+        "wc_summary_avg": [
+            81.66666666666667,
+            30.02591473303612
+        ],
+        "wc_strengths": "77;35;57",
+        "wc_strengths_avg": [
+            56.333333333333336,
+            17.15290710702481
+        ],
+        "wc_weaknesses": "95;181;301",
+        "wc_weaknesses_avg": [
+            192.33333333333334,
+            84.48010942753855
+        ],
+        "wc_questions": "48;64;137",
+        "wc_questions_avg": [
+            83.0,
+            38.738439135652676
+        ],
+        "wc_review": "293;402;545",
+        "wc_review_avg": [
+            413.3333333333333,
+            103.19022348179222
+        ],
+        "openreview": "https://openreview.net/forum?id=3kti62n63m",
+        "paper_id": "or:3kti62n63m"
+    },
+    {
+        "id": "4JvYbdYxlB",
+        "title": "Variational Autoencoder-Based Model Predictive Control for Automated Fluid Resuscitation",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=4JvYbdYxlB",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Pcw8;zKmc;st1L",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;5",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "37;114;5",
+        "wc_summary_avg": [
+            52.0,
+            45.745673748089736
+        ],
+        "wc_strengths": "20;32;11",
+        "wc_strengths_avg": [
+            21.0,
+            8.602325267042627
+        ],
+        "wc_weaknesses": "13;24;12",
+        "wc_weaknesses_avg": [
+            16.333333333333332,
+            5.436502143433364
+        ],
+        "wc_questions": "145;18;5",
+        "wc_questions_avg": [
+            56.0,
+            63.15589178110516
+        ],
+        "wc_review": "215;188;33",
+        "wc_review_avg": [
+            145.33333333333334,
+            80.19282317569876
+        ],
+        "openreview": "https://openreview.net/forum?id=4JvYbdYxlB",
+        "paper_id": "or:4JvYbdYxlB"
+    },
+    {
+        "id": "59VyW7RBSC",
+        "title": "Lifestyle-Informed Personalized Blood Biomarker Prediction via Novel Representation Learning",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=59VyW7RBSC",
+        "review_value_format": "nullable-v1",
+        "reviewers": "eapm;egC6;yRRM",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "5;1;4",
+        "confidence_avg": [
+            3.3333333333333335,
+            1.699673171197595
+        ],
+        "wc_summary": "323;38;67",
+        "wc_summary_avg": [
+            142.66666666666666,
+            128.06335237772836
+        ],
+        "wc_strengths": "143;48;12",
+        "wc_strengths_avg": [
+            67.66666666666667,
+            55.25898619731958
+        ],
+        "wc_weaknesses": "89;69;107",
+        "wc_weaknesses_avg": [
+            88.33333333333333,
+            15.520595635763755
+        ],
+        "wc_questions": "41;1;5",
+        "wc_questions_avg": [
+            15.666666666666666,
+            17.987650084309387
+        ],
+        "wc_review": "596;156;191",
+        "wc_review_avg": [
+            314.3333333333333,
+            199.68030003538712
+        ],
+        "openreview": "https://openreview.net/forum?id=59VyW7RBSC",
+        "paper_id": "or:59VyW7RBSC"
+    },
+    {
+        "id": "5PuQi5i0cr",
+        "title": "Explainability for Quality Classifiers in Ultrasound",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=5PuQi5i0cr",
+        "review_value_format": "nullable-v1",
+        "reviewers": "YxqX;4dEA;HAyt",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "4;5;5",
+        "confidence_avg": [
+            4.666666666666667,
+            0.4714045207910317
+        ],
+        "wc_summary": "32;105;107",
+        "wc_summary_avg": [
+            81.33333333333333,
+            34.89348872720462
+        ],
+        "wc_strengths": "50;21;58",
+        "wc_strengths_avg": [
+            43.0,
+            15.895492023421818
+        ],
+        "wc_weaknesses": "134;1;68",
+        "wc_weaknesses_avg": [
+            67.66666666666667,
+            54.297534218620115
+        ],
+        "wc_questions": "200;1;85",
+        "wc_questions_avg": [
+            95.33333333333333,
+            81.56932974810788
+        ],
+        "wc_review": "416;128;318",
+        "wc_review_avg": [
+            287.3333333333333,
+            119.55844688779719
+        ],
+        "openreview": "https://openreview.net/forum?id=5PuQi5i0cr",
+        "paper_id": "or:5PuQi5i0cr"
+    },
+    {
+        "id": "5oJAmyszag",
+        "title": "AI-HEAT: A Clinical Decision Support System for pediatrics febrile conditions",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=5oJAmyszag",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Ni7G;qoe8",
+        "rating": "6;7",
+        "rating_avg": [
+            6.5,
+            0.5
+        ],
+        "confidence": "3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "80;26",
+        "wc_summary_avg": [
+            53.0,
+            27.0
+        ],
+        "wc_strengths": "28;13",
+        "wc_strengths_avg": [
+            20.5,
+            7.5
+        ],
+        "wc_weaknesses": "240;21",
+        "wc_weaknesses_avg": [
+            130.5,
+            109.5
+        ],
+        "wc_questions": "1;103",
+        "wc_questions_avg": [
+            52.0,
+            51.0
+        ],
+        "wc_review": "349;163",
+        "wc_review_avg": [
+            256.0,
+            93.0
+        ],
+        "openreview": "https://openreview.net/forum?id=5oJAmyszag",
+        "paper_id": "or:5oJAmyszag"
+    },
+    {
+        "id": "7WcuEZjMT9",
+        "title": "SR-TGAN: Smoke Removal with Temporal Generative Adversarial Models in Robot-assisted Surgery",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=7WcuEZjMT9",
+        "review_value_format": "nullable-v1",
+        "reviewers": "dpox;VE3Z;RJsu",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "3;5;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "63;94;109",
+        "wc_summary_avg": [
+            88.66666666666667,
+            19.154343864744856
+        ],
+        "wc_strengths": "52;47;41",
+        "wc_strengths_avg": [
+            46.666666666666664,
+            4.496912521077347
+        ],
+        "wc_weaknesses": "28;65;29",
+        "wc_weaknesses_avg": [
+            40.666666666666664,
+            17.21110752456745
+        ],
+        "wc_questions": "5;55;27",
+        "wc_questions_avg": [
+            29.0,
+            20.46134567096374
+        ],
+        "wc_review": "148;261;206",
+        "wc_review_avg": [
+            205.0,
+            46.13747572924495
+        ],
+        "openreview": "https://openreview.net/forum?id=7WcuEZjMT9",
+        "paper_id": "or:7WcuEZjMT9"
+    },
+    {
+        "id": "8eOIg9y5Os",
+        "title": "ReViT: A Hybrid Approach for BCLC Staging of Hepatocellular Carcinoma Using 3D CT with Multiple Instance Learning",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=8eOIg9y5Os",
+        "review_value_format": "nullable-v1",
+        "reviewers": "iYkr;MFrh;z9zf",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "5;4;3",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "23;243;59",
+        "wc_summary_avg": [
+            108.33333333333333,
+            96.35120941407821
+        ],
+        "wc_strengths": "38;49;45",
+        "wc_strengths_avg": [
+            44.0,
+            4.546060565661952
+        ],
+        "wc_weaknesses": "32;371;77",
+        "wc_weaknesses_avg": [
+            160.0,
+            150.32631173550425
+        ],
+        "wc_questions": "90;91;119",
+        "wc_questions_avg": [
+            100.0,
+            13.4412301024373
+        ],
+        "wc_review": "183;754;300",
+        "wc_review_avg": [
+            412.3333333333333,
+            246.27130477494848
+        ],
+        "openreview": "https://openreview.net/forum?id=8eOIg9y5Os",
+        "paper_id": "or:8eOIg9y5Os"
+    },
+    {
+        "id": "8gQRHlppLj",
+        "title": "MHKD: Multi-step Hybrid Knowledge Distillation for Low-resolution Whole Slide Images Glomerulus Detection",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=8gQRHlppLj",
+        "review_value_format": "nullable-v1",
+        "reviewers": "FEQy;vR3h;QGAv",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "5;5;4",
+        "confidence_avg": [
+            4.666666666666667,
+            0.4714045207910317
+        ],
+        "wc_summary": "17;111;81",
+        "wc_summary_avg": [
+            69.66666666666667,
+            39.20317447463775
+        ],
+        "wc_strengths": "36;93;62",
+        "wc_strengths_avg": [
+            63.666666666666664,
+            23.299976156401726
+        ],
+        "wc_weaknesses": "48;63;76",
+        "wc_weaknesses_avg": [
+            62.333333333333336,
+            11.440668201153676
+        ],
+        "wc_questions": "14;123;121",
+        "wc_questions_avg": [
+            86.0,
+            50.91823510950342
+        ],
+        "wc_review": "115;390;340",
+        "wc_review_avg": [
+            281.6666666666667,
+            119.60583412006103
+        ],
+        "openreview": "https://openreview.net/forum?id=8gQRHlppLj",
+        "paper_id": "or:8gQRHlppLj"
+    },
+    {
+        "id": "954kApNdDQ",
+        "title": "Oral Cancer Detection using Mobile Vision Technology",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=954kApNdDQ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "s3WH;zWg4;yKcJ",
+        "rating": "5;6;7",
+        "rating_avg": [
+            6.0,
+            0.816496580927726
+        ],
+        "confidence": "4;5;4",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "63;36;584",
+        "wc_summary_avg": [
+            227.66666666666666,
+            252.20670534746338
+        ],
+        "wc_strengths": "69;32;239",
+        "wc_strengths_avg": [
+            113.33333333333333,
+            90.13446744848622
+        ],
+        "wc_weaknesses": "236;40;252",
+        "wc_weaknesses_avg": [
+            176.0,
+            96.38810438361503
+        ],
+        "wc_questions": "155;165;170",
+        "wc_questions_avg": [
+            163.33333333333334,
+            6.236095644623235
+        ],
+        "wc_review": "523;273;1245",
+        "wc_review_avg": [
+            680.3333333333334,
+            412.1175668287981
+        ],
+        "openreview": "https://openreview.net/forum?id=954kApNdDQ",
+        "paper_id": "or:954kApNdDQ"
+    },
+    {
+        "id": "97HycuEWIn",
+        "title": "Accurate Classification of Dysplasia in Inflammatory Bowel Disease Patients Using Deep Learning",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=97HycuEWIn",
+        "review_value_format": "nullable-v1",
+        "reviewers": "8nHy;ddUT;ixbD",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;5;4",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "39;63;44",
+        "wc_summary_avg": [
+            48.666666666666664,
+            10.338708279513881
+        ],
+        "wc_strengths": "11;61;36",
+        "wc_strengths_avg": [
+            36.0,
+            20.412414523193153
+        ],
+        "wc_weaknesses": "9;54;2",
+        "wc_weaknesses_avg": [
+            21.666666666666668,
+            23.04102621171394
+        ],
+        "wc_questions": "31;136;6",
+        "wc_questions_avg": [
+            57.666666666666664,
+            56.322484162386004
+        ],
+        "wc_review": "90;314;88",
+        "wc_review_avg": [
+            164.0,
+            106.06915982823031
+        ],
+        "openreview": "https://openreview.net/forum?id=97HycuEWIn",
+        "paper_id": "or:97HycuEWIn"
+    },
+    {
+        "id": "9FOpg215p8",
+        "title": "Enhanced Online Segmentation and Performance Evaluation Method for Real-Time Activity Recognition in Smart Homes",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=9FOpg215p8",
+        "review_value_format": "nullable-v1",
+        "reviewers": "kLK7;KN7Q;1brP",
+        "rating": "5;6;7",
+        "rating_avg": [
+            6.0,
+            0.816496580927726
+        ],
+        "confidence": "2;4;4",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.9428090415820634
+        ],
+        "wc_summary": "22;114;274",
+        "wc_summary_avg": [
+            136.66666666666666,
+            104.1195893618914
+        ],
+        "wc_strengths": "29;106;123",
+        "wc_strengths_avg": [
+            86.0,
+            40.89824772122476
+        ],
+        "wc_weaknesses": "1;111;134",
+        "wc_weaknesses_avg": [
+            82.0,
+            58.04021594262608
+        ],
+        "wc_questions": "1;73;140",
+        "wc_questions_avg": [
+            71.33333333333333,
+            56.7587487137935
+        ],
+        "wc_review": "53;404;671",
+        "wc_review_avg": [
+            376.0,
+            253.07311196569265
+        ],
+        "openreview": "https://openreview.net/forum?id=9FOpg215p8",
+        "paper_id": "or:9FOpg215p8"
+    },
+    {
+        "id": "9VCv8bLKdq",
+        "title": "Advanced Receiver Operating Characteristic Curve Analysis to Identify Outliers in Binary Machine Learning Classifications for Precision Medicine",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=9VCv8bLKdq",
+        "review_value_format": "nullable-v1",
+        "reviewers": "R8st;igts",
+        "rating": "7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "44;141",
+        "wc_summary_avg": [
+            92.5,
+            48.5
+        ],
+        "wc_strengths": "39;116",
+        "wc_strengths_avg": [
+            77.5,
+            38.5
+        ],
+        "wc_weaknesses": "1;80",
+        "wc_weaknesses_avg": [
+            40.5,
+            39.5
+        ],
+        "wc_questions": "1;59",
+        "wc_questions_avg": [
+            30.0,
+            29.0
+        ],
+        "wc_review": "85;396",
+        "wc_review_avg": [
+            240.5,
+            155.5
+        ],
+        "openreview": "https://openreview.net/forum?id=9VCv8bLKdq",
+        "paper_id": "or:9VCv8bLKdq"
+    },
+    {
+        "id": "CWrOO0N4fS",
+        "title": "Detecting Opioid Use Disorder in Health Claims Data with Positive Unlabeled Learning",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=CWrOO0N4fS",
+        "review_value_format": "nullable-v1",
+        "reviewers": "rsct;uprj;4wYj",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "3;3;1",
+        "confidence_avg": [
+            2.3333333333333335,
+            0.9428090415820634
+        ],
+        "wc_summary": "42;90;59",
+        "wc_summary_avg": [
+            63.666666666666664,
+            19.871811414385174
+        ],
+        "wc_strengths": "45;23;31",
+        "wc_strengths_avg": [
+            33.0,
+            9.092121131323903
+        ],
+        "wc_weaknesses": "18;38;27",
+        "wc_weaknesses_avg": [
+            27.666666666666668,
+            8.178562764256865
+        ],
+        "wc_questions": "60;17;1",
+        "wc_questions_avg": [
+            26.0,
+            24.91318258807306
+        ],
+        "wc_review": "165;168;118",
+        "wc_review_avg": [
+            150.33333333333334,
+            22.895899681432528
+        ],
+        "openreview": "https://openreview.net/forum?id=CWrOO0N4fS",
+        "paper_id": "or:CWrOO0N4fS"
+    },
+    {
+        "id": "DFBK5Jqtq6",
+        "title": "Leveraging Machine Learning and Threshold-Free Cluster Enhancement to Unravel Perception of Emotion and Implied Movement",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=DFBK5Jqtq6",
+        "review_value_format": "nullable-v1",
+        "reviewers": "SwKL;8K67;EQhj",
+        "rating": "5;6;7",
+        "rating_avg": [
+            6.0,
+            0.816496580927726
+        ],
+        "confidence": "2;3;3",
+        "confidence_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "80;72;112",
+        "wc_summary_avg": [
+            88.0,
+            17.281975195754296
+        ],
+        "wc_strengths": "69;70;114",
+        "wc_strengths_avg": [
+            84.33333333333333,
+            20.98147330914162
+        ],
+        "wc_weaknesses": "206;100;171",
+        "wc_weaknesses_avg": [
+            159.0,
+            44.098374875574116
+        ],
+        "wc_questions": "62;112;57",
+        "wc_questions_avg": [
+            77.0,
+            24.8327740429189
+        ],
+        "wc_review": "417;354;454",
+        "wc_review_avg": [
+            408.3333333333333,
+            41.282226468811274
+        ],
+        "openreview": "https://openreview.net/forum?id=DFBK5Jqtq6",
+        "paper_id": "or:DFBK5Jqtq6"
+    },
+    {
+        "id": "DUo06HitZb",
+        "title": "Fever Detection with Infrared Thermography: Enhancing Accuracy through Machine Learning Techniques",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=DUo06HitZb",
+        "review_value_format": "nullable-v1",
+        "reviewers": "HQca;pVuF",
+        "rating": "6;7",
+        "rating_avg": [
+            6.5,
+            0.5
+        ],
+        "confidence": "3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "39;45",
+        "wc_summary_avg": [
+            42.0,
+            3.0
+        ],
+        "wc_strengths": "30;47",
+        "wc_strengths_avg": [
+            38.5,
+            8.5
+        ],
+        "wc_weaknesses": "17;49",
+        "wc_weaknesses_avg": [
+            33.0,
+            16.0
+        ],
+        "wc_questions": "289;56",
+        "wc_questions_avg": [
+            172.5,
+            116.5
+        ],
+        "wc_review": "375;197",
+        "wc_review_avg": [
+            286.0,
+            89.0
+        ],
+        "openreview": "https://openreview.net/forum?id=DUo06HitZb",
+        "paper_id": "or:DUo06HitZb"
+    },
+    {
+        "id": "DwAgoffsLM",
+        "title": "Uncertainty-Informed Active Learning using Monte Carlo Dropout for Risk Stratification in Carotid Ultrasound Imaging",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=DwAgoffsLM",
+        "review_value_format": "nullable-v1",
+        "reviewers": "fB3h;VrRc;BYAJ",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "2;5;5",
+        "confidence_avg": [
+            4.0,
+            1.4142135623730951
+        ],
+        "wc_summary": "44;33;44",
+        "wc_summary_avg": [
+            40.333333333333336,
+            5.185449728701348
+        ],
+        "wc_strengths": "21;44;22",
+        "wc_strengths_avg": [
+            29.0,
+            10.614455552060438
+        ],
+        "wc_weaknesses": "38;7;13",
+        "wc_weaknesses_avg": [
+            19.333333333333332,
+            13.424687043734846
+        ],
+        "wc_questions": "94;284;2",
+        "wc_questions_avg": [
+            126.66666666666667,
+            117.42042222524817
+        ],
+        "wc_review": "197;368;81",
+        "wc_review_avg": [
+            215.33333333333334,
+            117.88223879033781
+        ],
+        "openreview": "https://openreview.net/forum?id=DwAgoffsLM",
+        "paper_id": "or:DwAgoffsLM"
+    },
+    {
+        "id": "EwSohBIcje",
+        "title": "HSC-T: B-ultrasound-to-elastography Translation via Hierarchical Structural Consistency Learning for Thyroid Cancer Diagnosis",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=EwSohBIcje",
+        "review_value_format": "nullable-v1",
+        "reviewers": "egth;2oy8;xWZx",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "50;45;40",
+        "wc_summary_avg": [
+            45.0,
+            4.08248290463863
+        ],
+        "wc_strengths": "46;59;29",
+        "wc_strengths_avg": [
+            44.666666666666664,
+            12.283683848458853
+        ],
+        "wc_weaknesses": "99;205;12",
+        "wc_weaknesses_avg": [
+            105.33333333333333,
+            78.9190865521277
+        ],
+        "wc_questions": "1;49;34",
+        "wc_questions_avg": [
+            28.0,
+            20.049937655763422
+        ],
+        "wc_review": "196;358;115",
+        "wc_review_avg": [
+            223.0,
+            101.02474944289642
+        ],
+        "openreview": "https://openreview.net/forum?id=EwSohBIcje",
+        "paper_id": "or:EwSohBIcje"
+    },
+    {
+        "id": "FeYd71S7yU",
+        "title": "Autoencoder-based Detection of Insulin Pump Faults in Type 1 Diabetes Treatment",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=FeYd71S7yU",
+        "review_value_format": "nullable-v1",
+        "reviewers": "KKGy;8MWz;KPsp",
+        "rating": "6;8;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.9428090415820634
+        ],
+        "confidence": "3;4;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "59;30;33",
+        "wc_summary_avg": [
+            40.666666666666664,
+            13.021349989749739
+        ],
+        "wc_strengths": "20;71;50",
+        "wc_strengths_avg": [
+            47.0,
+            20.92844953645635
+        ],
+        "wc_weaknesses": "56;23;265",
+        "wc_weaknesses_avg": [
+            114.66666666666667,
+            107.15202077215135
+        ],
+        "wc_questions": "1;4;44",
+        "wc_questions_avg": [
+            16.333333333333332,
+            19.601587237318874
+        ],
+        "wc_review": "136;128;392",
+        "wc_review_avg": [
+            218.66666666666666,
+            122.60868194744158
+        ],
+        "openreview": "https://openreview.net/forum?id=FeYd71S7yU",
+        "paper_id": "or:FeYd71S7yU"
+    },
+    {
+        "id": "FypHtsfkev",
+        "title": "Denoising Diffusion Probabilistic Models for High-Fidelity fMRI Intrinsic Connectivity Network Data Generation",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=FypHtsfkev",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Dg99;Xktm",
+        "rating": "7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "121;54",
+        "wc_summary_avg": [
+            87.5,
+            33.5
+        ],
+        "wc_strengths": "88;44",
+        "wc_strengths_avg": [
+            66.0,
+            22.0
+        ],
+        "wc_weaknesses": "308;65",
+        "wc_weaknesses_avg": [
+            186.5,
+            121.5
+        ],
+        "wc_questions": "82;66",
+        "wc_questions_avg": [
+            74.0,
+            8.0
+        ],
+        "wc_review": "599;229",
+        "wc_review_avg": [
+            414.0,
+            185.0
+        ],
+        "openreview": "https://openreview.net/forum?id=FypHtsfkev",
+        "paper_id": "or:FypHtsfkev"
+    },
+    {
+        "id": "G0kB65t8nm",
+        "title": "Multi-task Learning for Brain Network Analysis in the ABCD study",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=G0kB65t8nm",
+        "review_value_format": "nullable-v1",
+        "reviewers": "1dTN;Z8fY;weg9",
+        "rating": "7;8;8",
+        "rating_avg": [
+            7.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "55;34;57",
+        "wc_summary_avg": [
+            48.666666666666664,
+            10.402991022884823
+        ],
+        "wc_strengths": "24;67;81",
+        "wc_strengths_avg": [
+            57.333333333333336,
+            24.253293018108327
+        ],
+        "wc_weaknesses": "26;135;46",
+        "wc_weaknesses_avg": [
+            69.0,
+            47.37791327893902
+        ],
+        "wc_questions": "1;23;4",
+        "wc_questions_avg": [
+            9.333333333333334,
+            9.741092797468305
+        ],
+        "wc_review": "106;259;188",
+        "wc_review_avg": [
+            184.33333333333334,
+            62.51577578677419
+        ],
+        "openreview": "https://openreview.net/forum?id=G0kB65t8nm",
+        "paper_id": "or:G0kB65t8nm"
+    },
+    {
+        "id": "G5oi2KmQwT",
+        "title": "A Pilot Study on Clinician-AI Collaboration in Diagnosing Depression from Speech",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=G5oi2KmQwT",
+        "review_value_format": "nullable-v1",
+        "reviewers": "25Bz;vNCB;TuCT",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;5",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "43;42;115",
+        "wc_summary_avg": [
+            66.66666666666667,
+            34.179265969622904
+        ],
+        "wc_strengths": "118;63;40",
+        "wc_strengths_avg": [
+            73.66666666666667,
+            32.72443871006635
+        ],
+        "wc_weaknesses": "27;97;131",
+        "wc_weaknesses_avg": [
+            85.0,
+            43.29742101634538
+        ],
+        "wc_questions": "15;3;23",
+        "wc_questions_avg": [
+            13.666666666666666,
+            8.219218670625303
+        ],
+        "wc_review": "203;205;309",
+        "wc_review_avg": [
+            239.0,
+            49.50420857529859
+        ],
+        "openreview": "https://openreview.net/forum?id=G5oi2KmQwT",
+        "paper_id": "or:G5oi2KmQwT"
+    },
+    {
+        "id": "GM7ct6NtvX",
+        "title": "Modelling individual experts in neonatal seizure detection algorithm development",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=GM7ct6NtvX",
+        "review_value_format": "nullable-v1",
+        "reviewers": "PyEb;wWYJ;CuZH",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "53;44;298",
+        "wc_summary_avg": [
+            131.66666666666666,
+            117.67280437250099
+        ],
+        "wc_strengths": "35;91;69",
+        "wc_strengths_avg": [
+            65.0,
+            23.03620339089466
+        ],
+        "wc_weaknesses": "154;131;117",
+        "wc_weaknesses_avg": [
+            134.0,
+            15.253414918196734
+        ],
+        "wc_questions": "231;3;81",
+        "wc_questions_avg": [
+            105.0,
+            94.61500938011896
+        ],
+        "wc_review": "473;269;565",
+        "wc_review_avg": [
+            435.6666666666667,
+            123.69137219529725
+        ],
+        "openreview": "https://openreview.net/forum?id=GM7ct6NtvX",
+        "paper_id": "or:GM7ct6NtvX"
+    },
+    {
+        "id": "GbQvehSiqC",
+        "title": "NetPRS: SNP interaction aware network-based polygenic risk score for Alzheimer\u2019s disease",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=GbQvehSiqC",
+        "review_value_format": "nullable-v1",
+        "reviewers": "2ZcB;7mX5;CKpK",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "4;4;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "95;97;23",
+        "wc_summary_avg": [
+            71.66666666666667,
+            34.4222150491349
+        ],
+        "wc_strengths": "66;76;39",
+        "wc_strengths_avg": [
+            60.333333333333336,
+            15.627610892974724
+        ],
+        "wc_weaknesses": "167;78;29",
+        "wc_weaknesses_avg": [
+            91.33333333333333,
+            57.121702433391185
+        ],
+        "wc_questions": "103;205;33",
+        "wc_questions_avg": [
+            113.66666666666667,
+            70.62262778710203
+        ],
+        "wc_review": "431;456;124",
+        "wc_review_avg": [
+            337.0,
+            150.959155623853
+        ],
+        "openreview": "https://openreview.net/forum?id=GbQvehSiqC",
+        "paper_id": "or:GbQvehSiqC"
+    },
+    {
+        "id": "GyUHenv5Hs",
+        "title": "Estimating Physical Activity Energy Expenditure from Video",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=GyUHenv5Hs",
+        "review_value_format": "nullable-v1",
+        "reviewers": "ZacL;N4pW;euLR",
+        "rating": "5;6;8",
+        "rating_avg": [
+            6.333333333333333,
+            1.247219128924647
+        ],
+        "confidence": "5;5;5",
+        "confidence_avg": [
+            5.0,
+            0.0
+        ],
+        "wc_summary": "45;130;65",
+        "wc_summary_avg": [
+            80.0,
+            36.2859017617954
+        ],
+        "wc_strengths": "13;73;60",
+        "wc_strengths_avg": [
+            48.666666666666664,
+            25.772509040103607
+        ],
+        "wc_weaknesses": "9;109;78",
+        "wc_weaknesses_avg": [
+            65.33333333333333,
+            41.79579989531112
+        ],
+        "wc_questions": "72;44;167",
+        "wc_questions_avg": [
+            94.33333333333333,
+            52.63923336152312
+        ],
+        "wc_review": "139;356;370",
+        "wc_review_avg": [
+            288.3333333333333,
+            105.74917914049682
+        ],
+        "openreview": "https://openreview.net/forum?id=GyUHenv5Hs",
+        "paper_id": "or:GyUHenv5Hs"
+    },
+    {
+        "id": "HAzy6BLh4q",
+        "title": "Integrating Neuroimaging and Genetics via Contrastive Learning for Working Memory",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=HAzy6BLh4q",
+        "review_value_format": "nullable-v1",
+        "reviewers": "ibVZ;FgfZ;EpHc",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "3;5;5",
+        "confidence_avg": [
+            4.333333333333333,
+            0.9428090415820634
+        ],
+        "wc_summary": "24;56;131",
+        "wc_summary_avg": [
+            70.33333333333333,
+            44.842935774644474
+        ],
+        "wc_strengths": "9;92;52",
+        "wc_strengths_avg": [
+            51.0,
+            33.891985286593446
+        ],
+        "wc_weaknesses": "53;45;28",
+        "wc_weaknesses_avg": [
+            42.0,
+            10.424330514074594
+        ],
+        "wc_questions": "23;52;178",
+        "wc_questions_avg": [
+            84.33333333333333,
+            67.28215877102107
+        ],
+        "wc_review": "109;245;389",
+        "wc_review_avg": [
+            247.66666666666666,
+            114.32507258787209
+        ],
+        "openreview": "https://openreview.net/forum?id=HAzy6BLh4q",
+        "paper_id": "or:HAzy6BLh4q"
+    },
+    {
+        "id": "HIIZ8xWkt1",
+        "title": "An improved framework to develop Personas applied to willingness of vaccination in the general population",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=HIIZ8xWkt1",
+        "review_value_format": "nullable-v1",
+        "reviewers": "mGA3;MHKM;Haie",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "19;18;80",
+        "wc_summary_avg": [
+            39.0,
+            28.994252303976847
+        ],
+        "wc_strengths": "18;17;77",
+        "wc_strengths_avg": [
+            37.333333333333336,
+            28.051539866625664
+        ],
+        "wc_weaknesses": "54;28;116",
+        "wc_weaknesses_avg": [
+            66.0,
+            36.914315199752345
+        ],
+        "wc_questions": "39;26;211",
+        "wc_questions_avg": [
+            92.0,
+            84.31290925277497
+        ],
+        "wc_review": "130;89;484",
+        "wc_review_avg": [
+            234.33333333333334,
+            177.33270676581037
+        ],
+        "openreview": "https://openreview.net/forum?id=HIIZ8xWkt1",
+        "paper_id": "or:HIIZ8xWkt1"
+    },
+    {
+        "id": "I1dqqNeW0G",
+        "title": "A Novel LSTM and Graph Neural Networks Approach for Cardiovascular Simulations",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=I1dqqNeW0G",
+        "review_value_format": "nullable-v1",
+        "reviewers": "CQF9;L51P;ZUu4",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "3;3;4",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "63;57;48",
+        "wc_summary_avg": [
+            56.0,
+            6.164414002968976
+        ],
+        "wc_strengths": "39;52;52",
+        "wc_strengths_avg": [
+            47.666666666666664,
+            6.128258770283412
+        ],
+        "wc_weaknesses": "54;393;25",
+        "wc_weaknesses_avg": [
+            157.33333333333334,
+            167.06153224352863
+        ],
+        "wc_questions": "46;208;9",
+        "wc_questions_avg": [
+            87.66666666666667,
+            86.41887653876451
+        ],
+        "wc_review": "202;710;134",
+        "wc_review_avg": [
+            348.6666666666667,
+            257.00497184987603
+        ],
+        "openreview": "https://openreview.net/forum?id=I1dqqNeW0G",
+        "paper_id": "or:I1dqqNeW0G"
+    },
+    {
+        "id": "I8sniHJjV2",
+        "title": "Respiro: Continuous Respiratory Rate Monitoring During Motion via Wearable Ultra-Wideband Radar",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=I8sniHJjV2",
+        "review_value_format": "nullable-v1",
+        "reviewers": "s8hR;6xgx",
+        "rating": "6;7",
+        "rating_avg": [
+            6.5,
+            0.5
+        ],
+        "confidence": "3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "65;44",
+        "wc_summary_avg": [
+            54.5,
+            10.5
+        ],
+        "wc_strengths": "39;37",
+        "wc_strengths_avg": [
+            38.0,
+            1.0
+        ],
+        "wc_weaknesses": "127;33",
+        "wc_weaknesses_avg": [
+            80.0,
+            47.0
+        ],
+        "wc_questions": "37;23",
+        "wc_questions_avg": [
+            30.0,
+            7.0
+        ],
+        "wc_review": "268;137",
+        "wc_review_avg": [
+            202.5,
+            65.5
+        ],
+        "openreview": "https://openreview.net/forum?id=I8sniHJjV2",
+        "paper_id": "or:I8sniHJjV2"
+    },
+    {
+        "id": "IXv7AJXfcI",
+        "title": "Adaptive Cross-View Feature Mining for Jaw Lesions Detection and Recognition in CBCT Images",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=IXv7AJXfcI",
+        "review_value_format": "nullable-v1",
+        "reviewers": "RpYy;z6rz;B4ZL",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "2;3;4",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_summary": "67;27;30",
+        "wc_summary_avg": [
+            41.333333333333336,
+            18.190351532856337
+        ],
+        "wc_strengths": "20;65;28",
+        "wc_strengths_avg": [
+            37.666666666666664,
+            19.601587237318874
+        ],
+        "wc_weaknesses": "54;19;132",
+        "wc_weaknesses_avg": [
+            68.33333333333333,
+            47.23228650921834
+        ],
+        "wc_questions": "57;28;13",
+        "wc_questions_avg": [
+            32.666666666666664,
+            18.263503375736967
+        ],
+        "wc_review": "198;139;203",
+        "wc_review_avg": [
+            180.0,
+            29.06314963431642
+        ],
+        "openreview": "https://openreview.net/forum?id=IXv7AJXfcI",
+        "paper_id": "or:IXv7AJXfcI"
+    },
+    {
+        "id": "IZYQud5lHJ",
+        "title": "CGM-Freq: A Python Library for Frequency Domain Analysis of Continuous Glucose Monitoring Data",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=IZYQud5lHJ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "P7we;tZPC;bTGr",
+        "rating": "5;7;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.9428090415820634
+        ],
+        "confidence": "3;5;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "52;16;91",
+        "wc_summary_avg": [
+            53.0,
+            30.62678566222711
+        ],
+        "wc_strengths": "18;34;62",
+        "wc_strengths_avg": [
+            38.0,
+            18.184242262647807
+        ],
+        "wc_weaknesses": "40;141;16",
+        "wc_weaknesses_avg": [
+            65.66666666666667,
+            54.16230751690289
+        ],
+        "wc_questions": "81;51;71",
+        "wc_questions_avg": [
+            67.66666666666667,
+            12.47219128924647
+        ],
+        "wc_review": "191;242;240",
+        "wc_review_avg": [
+            224.33333333333334,
+            23.584363935078304
+        ],
+        "openreview": "https://openreview.net/forum?id=IZYQud5lHJ",
+        "paper_id": "or:IZYQud5lHJ"
+    },
+    {
+        "id": "ItXsNr1kTf",
+        "title": "Investigating Physiological Responses During Driving as Potential Biomarkers of Cognitive Decline in Seniors Using Decision Tree Ensemble Modeling",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ItXsNr1kTf",
+        "review_value_format": "nullable-v1",
+        "reviewers": "zQQ2;RiSf;hrr6",
+        "rating": "7;8;8",
+        "rating_avg": [
+            7.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;5;4",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "215;84;86",
+        "wc_summary_avg": [
+            128.33333333333334,
+            61.28802674439945
+        ],
+        "wc_strengths": "164;96;43",
+        "wc_strengths_avg": [
+            101.0,
+            49.52440475832765
+        ],
+        "wc_weaknesses": "116;114;59",
+        "wc_weaknesses_avg": [
+            96.33333333333333,
+            26.411277052720408
+        ],
+        "wc_questions": "66;431;43",
+        "wc_questions_avg": [
+            180.0,
+            177.73200799705907
+        ],
+        "wc_review": "561;725;231",
+        "wc_review_avg": [
+            505.6666666666667,
+            205.43503974627978
+        ],
+        "openreview": "https://openreview.net/forum?id=ItXsNr1kTf",
+        "paper_id": "or:ItXsNr1kTf"
+    },
+    {
+        "id": "IuUfOKkLS1",
+        "title": "Generative adversarial learning for semi-supervised retinal layer segmentation in OCT images",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=IuUfOKkLS1",
+        "review_value_format": "nullable-v1",
+        "reviewers": "LaGr;MQcZ;4xEH",
+        "rating": "5;6;7",
+        "rating_avg": [
+            6.0,
+            0.816496580927726
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "14;60;86",
+        "wc_summary_avg": [
+            53.333333333333336,
+            29.769484749021476
+        ],
+        "wc_strengths": "8;12;18",
+        "wc_strengths_avg": [
+            12.666666666666666,
+            4.109609335312651
+        ],
+        "wc_weaknesses": "47;118;28",
+        "wc_weaknesses_avg": [
+            64.33333333333333,
+            38.7327022323801
+        ],
+        "wc_questions": "2;3;220",
+        "wc_questions_avg": [
+            75.0,
+            102.53129603524314
+        ],
+        "wc_review": "71;193;352",
+        "wc_review_avg": [
+            205.33333333333334,
+            115.04878192411348
+        ],
+        "openreview": "https://openreview.net/forum?id=IuUfOKkLS1",
+        "paper_id": "or:IuUfOKkLS1"
+    },
+    {
+        "id": "K5vCxD4Hwj",
+        "title": "Continuous-Time Hidden Markov Factor Model for Mobile Health Data: Application to Adverse Posttraumatic Neuropsychiatric Sequelae",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=K5vCxD4Hwj",
+        "review_value_format": "nullable-v1",
+        "reviewers": "F3cA;kXb9;tmtE",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "2;3;3",
+        "confidence_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "88;154;83",
+        "wc_summary_avg": [
+            108.33333333333333,
+            32.355662392986005
+        ],
+        "wc_strengths": "19;169;40",
+        "wc_strengths_avg": [
+            76.0,
+            66.31741852635702
+        ],
+        "wc_weaknesses": "22;108;25",
+        "wc_weaknesses_avg": [
+            51.666666666666664,
+            39.85250584621025
+        ],
+        "wc_questions": "45;120;41",
+        "wc_questions_avg": [
+            68.66666666666667,
+            36.33486235314814
+        ],
+        "wc_review": "174;551;189",
+        "wc_review_avg": [
+            304.6666666666667,
+            174.29158199854504
+        ],
+        "openreview": "https://openreview.net/forum?id=K5vCxD4Hwj",
+        "paper_id": "or:K5vCxD4Hwj"
+    },
+    {
+        "id": "LSW2kc0PRQ",
+        "title": "Scaling Synthetic Brain Data Generation",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=LSW2kc0PRQ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "TT83;LKKd;bbHV",
+        "rating": "7;8;8",
+        "rating_avg": [
+            7.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "2;5;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            1.247219128924647
+        ],
+        "wc_summary": "26;101;78",
+        "wc_summary_avg": [
+            68.33333333333333,
+            31.372316175606514
+        ],
+        "wc_strengths": "23;102;33",
+        "wc_strengths_avg": [
+            52.666666666666664,
+            35.122009560324926
+        ],
+        "wc_weaknesses": "7;98;52",
+        "wc_weaknesses_avg": [
+            52.333333333333336,
+            37.15134213217905
+        ],
+        "wc_questions": "9;65;22",
+        "wc_questions_avg": [
+            32.0,
+            23.930454794396756
+        ],
+        "wc_review": "65;366;185",
+        "wc_review_avg": [
+            205.33333333333334,
+            123.72101231758852
+        ],
+        "openreview": "https://openreview.net/forum?id=LSW2kc0PRQ",
+        "paper_id": "or:LSW2kc0PRQ"
+    },
+    {
+        "id": "Lzc9SZQpMP",
+        "title": "Fairness Artificial Intelligence in Clinical Decision Support: Mitigating Effect of Health Disparity",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Lzc9SZQpMP",
+        "review_value_format": "nullable-v1",
+        "reviewers": "xdDy;J9od;CtRi;SQQ5",
+        "rating": "6;6;7;8",
+        "rating_avg": [
+            6.75,
+            0.82915619758885
+        ],
+        "confidence": "5;4;4;3",
+        "confidence_avg": [
+            4.0,
+            0.7071067811865476
+        ],
+        "wc_summary": "70;43;44;67",
+        "wc_summary_avg": [
+            56.0,
+            12.549900398011133
+        ],
+        "wc_strengths": "89;46;65;59",
+        "wc_strengths_avg": [
+            64.75,
+            15.594470173750693
+        ],
+        "wc_weaknesses": "195;81;32;29",
+        "wc_weaknesses_avg": [
+            84.25,
+            67.1914243039988
+        ],
+        "wc_questions": "102;236;87;30",
+        "wc_questions_avg": [
+            113.75,
+            75.51945113677668
+        ],
+        "wc_review": "456;406;228;185",
+        "wc_review_avg": [
+            318.75,
+            114.64592229992309
+        ],
+        "openreview": "https://openreview.net/forum?id=Lzc9SZQpMP",
+        "paper_id": "or:Lzc9SZQpMP"
+    },
+    {
+        "id": "MIeuZivMHZ",
+        "title": "Elucidating The Impact of Community-Level Social Determinants of Health on Pre-operative Frailty: A Data-Driven Study in Florida",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=MIeuZivMHZ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "iNnN;zkgU;Yd26",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "104;23;75",
+        "wc_summary_avg": [
+            67.33333333333333,
+            33.50953429829918
+        ],
+        "wc_strengths": "40;6;69",
+        "wc_strengths_avg": [
+            38.333333333333336,
+            25.746628689770024
+        ],
+        "wc_weaknesses": "105;7;22",
+        "wc_weaknesses_avg": [
+            44.666666666666664,
+            43.099368389287974
+        ],
+        "wc_questions": "36;102;18",
+        "wc_questions_avg": [
+            52.0,
+            36.11094017053558
+        ],
+        "wc_review": "285;138;184",
+        "wc_review_avg": [
+            202.33333333333334,
+            61.39670639012777
+        ],
+        "openreview": "https://openreview.net/forum?id=MIeuZivMHZ",
+        "paper_id": "or:MIeuZivMHZ"
+    },
+    {
+        "id": "O3IIhBpPm4",
+        "title": "Deep-Learning Estimation of Second-Generation Pharmacokinetic-Model Parameters in DCE-MRI",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=O3IIhBpPm4",
+        "review_value_format": "nullable-v1",
+        "reviewers": "cqa7;Lfvg",
+        "rating": "7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "49;88",
+        "wc_summary_avg": [
+            68.5,
+            19.5
+        ],
+        "wc_strengths": "61;44",
+        "wc_strengths_avg": [
+            52.5,
+            8.5
+        ],
+        "wc_weaknesses": "49;25",
+        "wc_weaknesses_avg": [
+            37.0,
+            12.0
+        ],
+        "wc_questions": "27;36",
+        "wc_questions_avg": [
+            31.5,
+            4.5
+        ],
+        "wc_review": "186;193",
+        "wc_review_avg": [
+            189.5,
+            3.5
+        ],
+        "openreview": "https://openreview.net/forum?id=O3IIhBpPm4",
+        "paper_id": "or:O3IIhBpPm4"
+    },
+    {
+        "id": "PKDh8CFFqK",
+        "title": "Autism Diagnosis using Iterative Permutation Sampling-Recursive Feature Elimination Algorithm and Deep Learning",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=PKDh8CFFqK",
+        "review_value_format": "nullable-v1",
+        "reviewers": "6Py7;QeHR;5wxL",
+        "rating": "6;6;8",
+        "rating_avg": [
+            6.666666666666667,
+            0.9428090415820634
+        ],
+        "confidence": "4;3;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "84;103;40",
+        "wc_summary_avg": [
+            75.66666666666667,
+            26.386023236217735
+        ],
+        "wc_strengths": "43;109;26",
+        "wc_strengths_avg": [
+            59.333333333333336,
+            35.798820588890294
+        ],
+        "wc_weaknesses": "101;63;3",
+        "wc_weaknesses_avg": [
+            55.666666666666664,
+            40.342974054419386
+        ],
+        "wc_questions": "4;85;19",
+        "wc_questions_avg": [
+            36.0,
+            35.185224171518364
+        ],
+        "wc_review": "232;360;88",
+        "wc_review_avg": [
+            226.66666666666666,
+            111.10755549866485
+        ],
+        "openreview": "https://openreview.net/forum?id=PKDh8CFFqK",
+        "paper_id": "or:PKDh8CFFqK"
+    },
+    {
+        "id": "PMdNmMRXn8",
+        "title": "OncoNLP: Cancer Comprehend Annotation \u2013 a pipeline for cancer phenotype and clinical extraction",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=PMdNmMRXn8",
+        "review_value_format": "nullable-v1",
+        "reviewers": "gFtJ;mxJK;UJad",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "125;69;118",
+        "wc_summary_avg": [
+            104.0,
+            24.91318258807306
+        ],
+        "wc_strengths": "103;34;110",
+        "wc_strengths_avg": [
+            82.33333333333333,
+            34.29609631171195
+        ],
+        "wc_weaknesses": "162;54;98",
+        "wc_weaknesses_avg": [
+            104.66666666666667,
+            44.34210439550904
+        ],
+        "wc_questions": "128;8;327",
+        "wc_questions_avg": [
+            154.33333333333334,
+            131.55564939936593
+        ],
+        "wc_review": "518;165;653",
+        "wc_review_avg": [
+            445.3333333333333,
+            205.74471776667534
+        ],
+        "openreview": "https://openreview.net/forum?id=PMdNmMRXn8",
+        "paper_id": "or:PMdNmMRXn8"
+    },
+    {
+        "id": "PtqLTSZyKa",
+        "title": "Language Models for Fall Risk Assessment in Children with Cerebral Palsy using Electronic Medical Records",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=PtqLTSZyKa",
+        "review_value_format": "nullable-v1",
+        "reviewers": "nz7H;ECXJ;s11h",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "37;46;42",
+        "wc_summary_avg": [
+            41.666666666666664,
+            3.681787005729087
+        ],
+        "wc_strengths": "6;65;72",
+        "wc_strengths_avg": [
+            47.666666666666664,
+            29.601051032391098
+        ],
+        "wc_weaknesses": "37;86;1",
+        "wc_weaknesses_avg": [
+            41.333333333333336,
+            34.83612429010374
+        ],
+        "wc_questions": "43;47;1",
+        "wc_questions_avg": [
+            30.333333333333332,
+            20.805982045769646
+        ],
+        "wc_review": "123;244;116",
+        "wc_review_avg": [
+            161.0,
+            58.75939641169459
+        ],
+        "openreview": "https://openreview.net/forum?id=PtqLTSZyKa",
+        "paper_id": "or:PtqLTSZyKa"
+    },
+    {
+        "id": "QK4oDiuCXS",
+        "title": "Pseudo-HFOs Elimination in iEEG Recordings Using a Robust Residual-based Dictionary Learning Framework",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=QK4oDiuCXS",
+        "review_value_format": "nullable-v1",
+        "reviewers": "jzEh;SsGY;bwuB",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "3;2;3",
+        "confidence_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "67;64;125",
+        "wc_summary_avg": [
+            85.33333333333333,
+            28.075295585660754
+        ],
+        "wc_strengths": "40;36;124",
+        "wc_strengths_avg": [
+            66.66666666666667,
+            40.5736641458745
+        ],
+        "wc_weaknesses": "55;26;119",
+        "wc_weaknesses_avg": [
+            66.66666666666667,
+            38.852999312222416
+        ],
+        "wc_questions": "72;19;12",
+        "wc_questions_avg": [
+            34.333333333333336,
+            26.78722747048592
+        ],
+        "wc_review": "234;145;380",
+        "wc_review_avg": [
+            253.0,
+            96.8744892459654
+        ],
+        "openreview": "https://openreview.net/forum?id=QK4oDiuCXS",
+        "paper_id": "or:QK4oDiuCXS"
+    },
+    {
+        "id": "QWhce2zqne",
+        "title": "A Domain Incremental Continual Learning Benchmark for ICU Time Series Model Transportability",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=QWhce2zqne",
+        "review_value_format": "nullable-v1",
+        "reviewers": "icfD;AJ9J;DsUr",
+        "rating": "2;8;8",
+        "rating_avg": [
+            6.0,
+            2.8284271247461903
+        ],
+        "confidence": "5;3;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "60;141;148",
+        "wc_summary_avg": [
+            116.33333333333333,
+            39.93606000707742
+        ],
+        "wc_strengths": "13;161;215",
+        "wc_strengths_avg": [
+            129.66666666666666,
+            85.39060578046953
+        ],
+        "wc_weaknesses": "136;60;213",
+        "wc_weaknesses_avg": [
+            136.33333333333334,
+            62.46243315430128
+        ],
+        "wc_questions": "136;134;63",
+        "wc_questions_avg": [
+            111.0,
+            33.95094500402996
+        ],
+        "wc_review": "345;496;639",
+        "wc_review_avg": [
+            493.3333333333333,
+            120.03980821192424
+        ],
+        "openreview": "https://openreview.net/forum?id=QWhce2zqne",
+        "paper_id": "or:QWhce2zqne"
+    },
+    {
+        "id": "QyzDXKARLN",
+        "title": "Ethogram-based Personalization of Human Activity and Agility from Radar Micro-Doppler Signatures",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=QyzDXKARLN",
+        "review_value_format": "nullable-v1",
+        "reviewers": "YebL;ZnCq;Qweg",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "1;2;4",
+        "confidence_avg": [
+            2.3333333333333335,
+            1.247219128924647
+        ],
+        "wc_summary": "77;53;75",
+        "wc_summary_avg": [
+            68.33333333333333,
+            10.873004286866728
+        ],
+        "wc_strengths": "25;19;38",
+        "wc_strengths_avg": [
+            27.333333333333332,
+            7.930251502246879
+        ],
+        "wc_weaknesses": "46;35;94",
+        "wc_weaknesses_avg": [
+            58.333333333333336,
+            25.616834742454465
+        ],
+        "wc_questions": "44;25;30",
+        "wc_questions_avg": [
+            33.0,
+            8.04155872120988
+        ],
+        "wc_review": "192;132;237",
+        "wc_review_avg": [
+            187.0,
+            43.01162633521314
+        ],
+        "openreview": "https://openreview.net/forum?id=QyzDXKARLN",
+        "paper_id": "or:QyzDXKARLN"
+    },
+    {
+        "id": "QzkxlVtYnX",
+        "title": "GlyMan: Glycemic Management using Patient-Centric Counterfactuals",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=QzkxlVtYnX",
+        "review_value_format": "nullable-v1",
+        "reviewers": "pXBL;U3mS;8gWJ",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "3;2;3",
+        "confidence_avg": [
+            2.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "45;85;86",
+        "wc_summary_avg": [
+            72.0,
+            19.096247449870006
+        ],
+        "wc_strengths": "113;45;71",
+        "wc_strengths_avg": [
+            76.33333333333333,
+            28.015868519267592
+        ],
+        "wc_weaknesses": "219;20;67",
+        "wc_weaknesses_avg": [
+            102.0,
+            84.9274199929956
+        ],
+        "wc_questions": "1;16;43",
+        "wc_questions_avg": [
+            20.0,
+            17.378147196982766
+        ],
+        "wc_review": "378;166;267",
+        "wc_review_avg": [
+            270.3333333333333,
+            86.58072662101088
+        ],
+        "openreview": "https://openreview.net/forum?id=QzkxlVtYnX",
+        "paper_id": "or:QzkxlVtYnX"
+    },
+    {
+        "id": "R2xfK3M53q",
+        "title": "Unsupervised Deep Comparison For Face Anomaly Appraisal",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=R2xfK3M53q",
+        "review_value_format": "nullable-v1",
+        "reviewers": "J8nN;mQyu",
+        "rating": "7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "114;110",
+        "wc_summary_avg": [
+            112.0,
+            2.0
+        ],
+        "wc_strengths": "142;133",
+        "wc_strengths_avg": [
+            137.5,
+            4.5
+        ],
+        "wc_weaknesses": "129;88",
+        "wc_weaknesses_avg": [
+            108.5,
+            20.5
+        ],
+        "wc_questions": "73;117",
+        "wc_questions_avg": [
+            95.0,
+            22.0
+        ],
+        "wc_review": "458;448",
+        "wc_review_avg": [
+            453.0,
+            5.0
+        ],
+        "openreview": "https://openreview.net/forum?id=R2xfK3M53q",
+        "paper_id": "or:R2xfK3M53q"
+    },
+    {
+        "id": "Skw6LHnlnS",
+        "title": "Finding Impacts of Social Determinants of Mental Health on Opioid Use Disorder Progression from Clinical Notes Using a Siamese Neural Network-Based Causal Effect Model",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Skw6LHnlnS",
+        "review_value_format": "nullable-v1",
+        "reviewers": "7Hot;CRxB;MzP8",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "122;111;130",
+        "wc_summary_avg": [
+            121.0,
+            7.788880963698615
+        ],
+        "wc_strengths": "66;82;92",
+        "wc_strengths_avg": [
+            80.0,
+            10.708252269472673
+        ],
+        "wc_weaknesses": "14;98;81",
+        "wc_weaknesses_avg": [
+            64.33333333333333,
+            36.261396675926434
+        ],
+        "wc_questions": "39;82;59",
+        "wc_questions_avg": [
+            60.0,
+            17.568911937472585
+        ],
+        "wc_review": "241;373;362",
+        "wc_review_avg": [
+            325.3333333333333,
+            59.801523577767
+        ],
+        "openreview": "https://openreview.net/forum?id=Skw6LHnlnS",
+        "paper_id": "or:Skw6LHnlnS"
+    },
+    {
+        "id": "TDUCrYWNHA",
+        "title": "Translation of Partially Paired Images with Generative Adversarial Networks",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=TDUCrYWNHA",
+        "review_value_format": "nullable-v1",
+        "reviewers": "oK8g;n2Te;7DVb",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "2;3;4",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_summary": "78;44;99",
+        "wc_summary_avg": [
+            73.66666666666667,
+            22.661764175711376
+        ],
+        "wc_strengths": "30;16;97",
+        "wc_strengths_avg": [
+            47.666666666666664,
+            35.34905310691583
+        ],
+        "wc_weaknesses": "78;70;54",
+        "wc_weaknesses_avg": [
+            67.33333333333333,
+            9.977753031397176
+        ],
+        "wc_questions": "1;19;57",
+        "wc_questions_avg": [
+            25.666666666666668,
+            23.342855200015464
+        ],
+        "wc_review": "187;149;307",
+        "wc_review_avg": [
+            214.33333333333334,
+            67.33663358248779
+        ],
+        "openreview": "https://openreview.net/forum?id=TDUCrYWNHA",
+        "paper_id": "or:TDUCrYWNHA"
+    },
+    {
+        "id": "UIAbLWGmqN",
+        "title": "Creating the next Digital Telemedicine Tool for Parkinson's Disease Management with AI",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=UIAbLWGmqN",
+        "review_value_format": "nullable-v1",
+        "reviewers": "19ps;baez",
+        "rating": "7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "5;5",
+        "confidence_avg": [
+            5.0,
+            0.0
+        ],
+        "wc_summary": "100;114",
+        "wc_summary_avg": [
+            107.0,
+            7.0
+        ],
+        "wc_strengths": "113;138",
+        "wc_strengths_avg": [
+            125.5,
+            12.5
+        ],
+        "wc_weaknesses": "121;127",
+        "wc_weaknesses_avg": [
+            124.0,
+            3.0
+        ],
+        "wc_questions": "57;127",
+        "wc_questions_avg": [
+            92.0,
+            35.0
+        ],
+        "wc_review": "391;484",
+        "wc_review_avg": [
+            437.5,
+            46.5
+        ],
+        "openreview": "https://openreview.net/forum?id=UIAbLWGmqN",
+        "paper_id": "or:UIAbLWGmqN"
+    },
+    {
+        "id": "Ul2UyW6sN8",
+        "title": "MealWatcher: A New Toolset to Record Meals for the Development of Automated Energy Intake Estimation",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Ul2UyW6sN8",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Ugkp;thxs;vbMP",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "3;3;4",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "68;84;76",
+        "wc_summary_avg": [
+            76.0,
+            6.531972647421808
+        ],
+        "wc_strengths": "31;69;84",
+        "wc_strengths_avg": [
+            61.333333333333336,
+            22.305953365762143
+        ],
+        "wc_weaknesses": "20;34;73",
+        "wc_weaknesses_avg": [
+            42.333333333333336,
+            22.425184255405547
+        ],
+        "wc_questions": "19;7;70",
+        "wc_questions_avg": [
+            32.0,
+            27.313000567495326
+        ],
+        "wc_review": "138;194;303",
+        "wc_review_avg": [
+            211.66666666666666,
+            68.5095289398165
+        ],
+        "openreview": "https://openreview.net/forum?id=Ul2UyW6sN8",
+        "paper_id": "or:Ul2UyW6sN8"
+    },
+    {
+        "id": "Uza8BRGcCQ",
+        "title": "Constrained Source-based Salience: Network-based Visualization of Deep Learning Neuroimaging Models",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Uza8BRGcCQ",
+        "review_value_format": "nullable-v1",
+        "reviewers": "4W8B;UajQ;n3qa",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "2;3;4",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_summary": "108;100;88",
+        "wc_summary_avg": [
+            98.66666666666667,
+            8.219218670625303
+        ],
+        "wc_strengths": "105;71;95",
+        "wc_strengths_avg": [
+            90.33333333333333,
+            14.267289706021797
+        ],
+        "wc_weaknesses": "166;58;71",
+        "wc_weaknesses_avg": [
+            98.33333333333333,
+            48.14099661988268
+        ],
+        "wc_questions": "85;47;78",
+        "wc_questions_avg": [
+            70.0,
+            16.51262143533445
+        ],
+        "wc_review": "464;276;332",
+        "wc_review_avg": [
+            357.3333333333333,
+            78.81342243270213
+        ],
+        "openreview": "https://openreview.net/forum?id=Uza8BRGcCQ",
+        "paper_id": "or:Uza8BRGcCQ"
+    },
+    {
+        "id": "VLswaTSjiA",
+        "title": "Medical-Expert Eye Movement Augmented Vision Transformers for Glaucoma Diagnosis",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=VLswaTSjiA",
+        "review_value_format": "nullable-v1",
+        "reviewers": "QobH;WUAf;yGQx",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "1;4;4",
+        "confidence_avg": [
+            3.0,
+            1.4142135623730951
+        ],
+        "wc_summary": "18;26;90",
+        "wc_summary_avg": [
+            44.666666666666664,
+            32.221455929585524
+        ],
+        "wc_strengths": "15;36;59",
+        "wc_strengths_avg": [
+            36.666666666666664,
+            17.96910929592474
+        ],
+        "wc_weaknesses": "80;22;49",
+        "wc_weaknesses_avg": [
+            50.333333333333336,
+            23.697163449568293
+        ],
+        "wc_questions": "119;93;44",
+        "wc_questions_avg": [
+            85.33333333333333,
+            31.09483701338357
+        ],
+        "wc_review": "232;177;242",
+        "wc_review_avg": [
+            217.0,
+            28.577380332470412
+        ],
+        "openreview": "https://openreview.net/forum?id=VLswaTSjiA",
+        "paper_id": "or:VLswaTSjiA"
+    },
+    {
+        "id": "Vur9k0E0jD",
+        "title": "A New Approach to Discovering HIV Symptom and Patient Clusters Using CNICS Data and Topic Modeling",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Vur9k0E0jD",
+        "review_value_format": "nullable-v1",
+        "reviewers": "76gc;d3t4;kjsC",
+        "rating": "5;7;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.9428090415820634
+        ],
+        "confidence": "4;5;3",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "145;130;62",
+        "wc_summary_avg": [
+            112.33333333333333,
+            36.11401697709938
+        ],
+        "wc_strengths": "131;101;35",
+        "wc_strengths_avg": [
+            89.0,
+            40.099875311526844
+        ],
+        "wc_weaknesses": "124;119;40",
+        "wc_weaknesses_avg": [
+            94.33333333333333,
+            38.473656210740124
+        ],
+        "wc_questions": "67;335;1",
+        "wc_questions_avg": [
+            134.33333333333334,
+            144.42837517453265
+        ],
+        "wc_review": "467;685;138",
+        "wc_review_avg": [
+            430.0,
+            224.8392018013466
+        ],
+        "openreview": "https://openreview.net/forum?id=Vur9k0E0jD",
+        "paper_id": "or:Vur9k0E0jD"
+    },
+    {
+        "id": "WFtW7DThoe",
+        "title": "Efficient Compressed Sensing for Real-Time Electrocardiogram Acquisition on Low-Power Implanted Medical Devices",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=WFtW7DThoe",
+        "review_value_format": "nullable-v1",
+        "reviewers": "W77r;Ct3B;kCBF",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "4;2;2",
+        "confidence_avg": [
+            2.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "63;32;76",
+        "wc_summary_avg": [
+            57.0,
+            18.457157599876172
+        ],
+        "wc_strengths": "45;63;267",
+        "wc_strengths_avg": [
+            125.0,
+            100.67770358922576
+        ],
+        "wc_weaknesses": "139;123;75",
+        "wc_weaknesses_avg": [
+            112.33333333333333,
+            27.19477073916152
+        ],
+        "wc_questions": "34;442;56",
+        "wc_questions_avg": [
+            177.33333333333334,
+            187.36298697685433
+        ],
+        "wc_review": "281;660;474",
+        "wc_review_avg": [
+            471.6666666666667,
+            154.7348987426201
+        ],
+        "openreview": "https://openreview.net/forum?id=WFtW7DThoe",
+        "paper_id": "or:WFtW7DThoe"
+    },
+    {
+        "id": "WXws9ukPbw",
+        "title": "$\\texttt{M}^3$Stroke: $\\textbf{M}$ulti$\\textbf{M}$odal $\\textbf{M}$obile AI for Emergency Triage of Mild to Moderate Acute Strokes",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=WXws9ukPbw",
+        "review_value_format": "nullable-v1",
+        "reviewers": "zjBd;BXQ4;SeEj",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "5;3;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "13;83;16",
+        "wc_summary_avg": [
+            37.333333333333336,
+            32.31442746239243
+        ],
+        "wc_strengths": "16;90;6",
+        "wc_strengths_avg": [
+            37.333333333333336,
+            37.464056848605644
+        ],
+        "wc_weaknesses": "61;31;10",
+        "wc_weaknesses_avg": [
+            34.0,
+            20.92844953645635
+        ],
+        "wc_questions": "96;49;158",
+        "wc_questions_avg": [
+            101.0,
+            44.63929509598765
+        ],
+        "wc_review": "186;253;190",
+        "wc_review_avg": [
+            209.66666666666666,
+            30.684777260973487
+        ],
+        "openreview": "https://openreview.net/forum?id=WXws9ukPbw",
+        "paper_id": "or:WXws9ukPbw"
+    },
+    {
+        "id": "Wi41KZdpXa",
+        "title": "Nightbeat: Heart Rate Estimation From a Wrist-Worn Accelerometer During Sleep",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Wi41KZdpXa",
+        "review_value_format": "nullable-v1",
+        "reviewers": "wTKE;Cfs1;5kaX",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "62;87;62",
+        "wc_summary_avg": [
+            70.33333333333333,
+            11.785113019775793
+        ],
+        "wc_strengths": "40;89;104",
+        "wc_strengths_avg": [
+            77.66666666666667,
+            27.329267990359508
+        ],
+        "wc_weaknesses": "48;99;304",
+        "wc_weaknesses_avg": [
+            150.33333333333334,
+            110.63553779063137
+        ],
+        "wc_questions": "19;1;37",
+        "wc_questions_avg": [
+            19.0,
+            14.696938456699069
+        ],
+        "wc_review": "169;276;507",
+        "wc_review_avg": [
+            317.3333333333333,
+            141.04924278027477
+        ],
+        "openreview": "https://openreview.net/forum?id=Wi41KZdpXa",
+        "paper_id": "or:Wi41KZdpXa"
+    },
+    {
+        "id": "YG5lOzKJOr",
+        "title": "xLSTM-UNet can be an Effective Backbone for 2D & 3D Biomedical Image Segmentation Better than its Mamba Counterparts",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=YG5lOzKJOr",
+        "review_value_format": "nullable-v1",
+        "reviewers": "jyQk;65oJ;x8PE",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "4;3;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "22;119;29",
+        "wc_summary_avg": [
+            56.666666666666664,
+            44.16886786967591
+        ],
+        "wc_strengths": "39;74;12",
+        "wc_strengths_avg": [
+            41.666666666666664,
+            25.381533094401966
+        ],
+        "wc_weaknesses": "36;44;20",
+        "wc_weaknesses_avg": [
+            33.333333333333336,
+            9.977753031397176
+        ],
+        "wc_questions": "2;2;23",
+        "wc_questions_avg": [
+            9.0,
+            9.899494936611665
+        ],
+        "wc_review": "99;239;84",
+        "wc_review_avg": [
+            140.66666666666666,
+            69.80130530457309
+        ],
+        "openreview": "https://openreview.net/forum?id=YG5lOzKJOr",
+        "paper_id": "or:YG5lOzKJOr"
+    },
+    {
+        "id": "YPSea0kupu",
+        "title": "PRO-based Stratification Improves Model Prediction for Toxicity and Survival of Head and Neck Cancer Patients",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=YPSea0kupu",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Sbxk;oc16;H6vi",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "3;3;5",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.9428090415820634
+        ],
+        "wc_summary": "91;20;376",
+        "wc_summary_avg": [
+            162.33333333333334,
+            153.8404657068123
+        ],
+        "wc_strengths": "17;11;211",
+        "wc_strengths_avg": [
+            79.66666666666667,
+            92.89898934984289
+        ],
+        "wc_weaknesses": "2;35;72",
+        "wc_weaknesses_avg": [
+            36.333333333333336,
+            28.592928418676454
+        ],
+        "wc_questions": "6;52;1",
+        "wc_questions_avg": [
+            19.666666666666668,
+            22.954060400915758
+        ],
+        "wc_review": "116;122;660",
+        "wc_review_avg": [
+            299.3333333333333,
+            255.04160880574412
+        ],
+        "openreview": "https://openreview.net/forum?id=YPSea0kupu",
+        "paper_id": "or:YPSea0kupu"
+    },
+    {
+        "id": "Z75GNACnZu",
+        "title": "Communication-efficient Quantum Federated Learning Optimization for Multi-Center Healthcare Data",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Z75GNACnZu",
+        "review_value_format": "nullable-v1",
+        "reviewers": "SjW5;16Yj;qAtf",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "41;111;101",
+        "wc_summary_avg": [
+            84.33333333333333,
+            30.912061651652344
+        ],
+        "wc_strengths": "26;73;198",
+        "wc_strengths_avg": [
+            99.0,
+            72.58558167202814
+        ],
+        "wc_weaknesses": "13;195;50",
+        "wc_weaknesses_avg": [
+            86.0,
+            78.54085985438832
+        ],
+        "wc_questions": "16;353;52",
+        "wc_questions_avg": [
+            140.33333333333334,
+            151.09452523356217
+        ],
+        "wc_review": "96;732;401",
+        "wc_review_avg": [
+            409.6666666666667,
+            259.71822337979205
+        ],
+        "openreview": "https://openreview.net/forum?id=Z75GNACnZu",
+        "paper_id": "or:Z75GNACnZu"
+    },
+    {
+        "id": "ZN5vbwMpgX",
+        "title": "An Efficient Contrastive Unimodal Pretraining Method for EHR Time Series Data",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ZN5vbwMpgX",
+        "review_value_format": "nullable-v1",
+        "reviewers": "LH66;m6vz;FrqP",
+        "rating": "5;6;6",
+        "rating_avg": [
+            5.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;5",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "32;65;39",
+        "wc_summary_avg": [
+            45.333333333333336,
+            14.197026292697903
+        ],
+        "wc_strengths": "32;52;44",
+        "wc_strengths_avg": [
+            42.666666666666664,
+            8.219218670625303
+        ],
+        "wc_weaknesses": "26;82;36",
+        "wc_weaknesses_avg": [
+            48.0,
+            24.385788210895843
+        ],
+        "wc_questions": "186;128;105",
+        "wc_questions_avg": [
+            139.66666666666666,
+            34.081601422990026
+        ],
+        "wc_review": "92;327;224",
+        "wc_review_avg": [
+            214.33333333333334,
+            96.18154131063241
+        ],
+        "openreview": "https://openreview.net/forum?id=ZN5vbwMpgX",
+        "paper_id": "or:ZN5vbwMpgX"
+    },
+    {
+        "id": "Zb2EK5V8CC",
+        "title": "Is Attention All You Need for EEG to Predict Neurological Outcomes in Cardiac Arrest?",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=Zb2EK5V8CC",
+        "review_value_format": "nullable-v1",
+        "reviewers": "9eCx;QecX;Ycjg",
+        "rating": "5;7;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.9428090415820634
+        ],
+        "confidence": "5;4;5",
+        "confidence_avg": [
+            4.666666666666667,
+            0.4714045207910317
+        ],
+        "wc_summary": "32;40;48",
+        "wc_summary_avg": [
+            40.0,
+            6.531972647421808
+        ],
+        "wc_strengths": "47;60;55",
+        "wc_strengths_avg": [
+            54.0,
+            5.354126134736337
+        ],
+        "wc_weaknesses": "21;310;3",
+        "wc_weaknesses_avg": [
+            111.33333333333333,
+            140.67061605830204
+        ],
+        "wc_questions": "19;178;29",
+        "wc_questions_avg": [
+            75.33333333333333,
+            72.7109956532634
+        ],
+        "wc_review": "119;588;135",
+        "wc_review_avg": [
+            280.6666666666667,
+            217.41562859085258
+        ],
+        "openreview": "https://openreview.net/forum?id=Zb2EK5V8CC",
+        "paper_id": "or:Zb2EK5V8CC"
+    },
+    {
+        "id": "aIvDbOr5JY",
+        "title": "Predicting Sensation-Seeking from Resting-State fMRI: The Need for Age-Specific Models",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=aIvDbOr5JY",
+        "review_value_format": "nullable-v1",
+        "reviewers": "BQjV;qm9x",
+        "rating": "7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "82;161",
+        "wc_summary_avg": [
+            121.5,
+            39.5
+        ],
+        "wc_strengths": "54;82",
+        "wc_strengths_avg": [
+            68.0,
+            14.0
+        ],
+        "wc_weaknesses": "43;125",
+        "wc_weaknesses_avg": [
+            84.0,
+            41.0
+        ],
+        "wc_questions": "1;61",
+        "wc_questions_avg": [
+            31.0,
+            30.0
+        ],
+        "wc_review": "180;429",
+        "wc_review_avg": [
+            304.5,
+            124.5
+        ],
+        "openreview": "https://openreview.net/forum?id=aIvDbOr5JY",
+        "paper_id": "or:aIvDbOr5JY"
+    },
+    {
+        "id": "aXInQ3Ainx",
+        "title": "Robust and Explainable Depression Identification from Speech Using Vowel-Based Ensemble Learning Approaches",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=aXInQ3Ainx",
+        "review_value_format": "nullable-v1",
+        "reviewers": "uUdG;F3TH",
+        "rating": "6;7",
+        "rating_avg": [
+            6.5,
+            0.5
+        ],
+        "confidence": "1;3",
+        "confidence_avg": [
+            2.0,
+            1.0
+        ],
+        "wc_summary": "84;62",
+        "wc_summary_avg": [
+            73.0,
+            11.0
+        ],
+        "wc_strengths": "428;54",
+        "wc_strengths_avg": [
+            241.0,
+            187.0
+        ],
+        "wc_weaknesses": "157;108",
+        "wc_weaknesses_avg": [
+            132.5,
+            24.5
+        ],
+        "wc_questions": "305;36",
+        "wc_questions_avg": [
+            170.5,
+            134.5
+        ],
+        "wc_review": "974;260",
+        "wc_review_avg": [
+            617.0,
+            357.0
+        ],
+        "openreview": "https://openreview.net/forum?id=aXInQ3Ainx",
+        "paper_id": "or:aXInQ3Ainx"
+    },
+    {
+        "id": "ak0LppzDaM",
+        "title": "Classification of Glomerulonephritis with CNN and Self-Attention Networks in Individual Glomeruli in Nephropathology",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ak0LppzDaM",
+        "review_value_format": "nullable-v1",
+        "reviewers": "nYcc;rTk1",
+        "rating": "5;8",
+        "rating_avg": [
+            6.5,
+            1.5
+        ],
+        "confidence": "4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "92;130",
+        "wc_summary_avg": [
+            111.0,
+            19.0
+        ],
+        "wc_strengths": "40;37",
+        "wc_strengths_avg": [
+            38.5,
+            1.5
+        ],
+        "wc_weaknesses": "97;1",
+        "wc_weaknesses_avg": [
+            49.0,
+            48.0
+        ],
+        "wc_questions": "50;44",
+        "wc_questions_avg": [
+            47.0,
+            3.0
+        ],
+        "wc_review": "279;212",
+        "wc_review_avg": [
+            245.5,
+            33.5
+        ],
+        "openreview": "https://openreview.net/forum?id=ak0LppzDaM",
+        "paper_id": "or:ak0LppzDaM"
+    },
+    {
+        "id": "bxiNwgCK0H",
+        "title": "BrainODE: Dynamic Brain Signal Analysis via Graph-Aided Neural Ordinary Differential Equations",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=bxiNwgCK0H",
+        "review_value_format": "nullable-v1",
+        "reviewers": "5bJE;dHuG;EtME",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "26;119;120",
+        "wc_summary_avg": [
+            88.33333333333333,
+            44.078213313255894
+        ],
+        "wc_strengths": "39;72;144",
+        "wc_strengths_avg": [
+            85.0,
+            43.840620433565945
+        ],
+        "wc_weaknesses": "21;120;251",
+        "wc_weaknesses_avg": [
+            130.66666666666666,
+            94.19955178001409
+        ],
+        "wc_questions": "20;3;86",
+        "wc_questions_avg": [
+            36.333333333333336,
+            35.798820588890294
+        ],
+        "wc_review": "106;314;601",
+        "wc_review_avg": [
+            340.3333333333333,
+            202.93896181419234
+        ],
+        "openreview": "https://openreview.net/forum?id=bxiNwgCK0H",
+        "paper_id": "or:bxiNwgCK0H"
+    },
+    {
+        "id": "chVymJKep2",
+        "title": "Confidence-Calibrated Clinical Decision Support System for Reliable Respiratory Disease Screening",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=chVymJKep2",
+        "review_value_format": "nullable-v1",
+        "reviewers": "2Wjx;WM4H",
+        "rating": "6;8",
+        "rating_avg": [
+            7.0,
+            1.0
+        ],
+        "confidence": "3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "85;34",
+        "wc_summary_avg": [
+            59.5,
+            25.5
+        ],
+        "wc_strengths": "47;15",
+        "wc_strengths_avg": [
+            31.0,
+            16.0
+        ],
+        "wc_weaknesses": "114;8",
+        "wc_weaknesses_avg": [
+            61.0,
+            53.0
+        ],
+        "wc_questions": "38;10",
+        "wc_questions_avg": [
+            24.0,
+            14.0
+        ],
+        "wc_review": "284;67",
+        "wc_review_avg": [
+            175.5,
+            108.5
+        ],
+        "openreview": "https://openreview.net/forum?id=chVymJKep2",
+        "paper_id": "or:chVymJKep2"
+    },
+    {
+        "id": "eBKtt3Ridz",
+        "title": "RBAD: A Dataset and Benchmark for Retinal Bifurcation Angle Detection",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=eBKtt3Ridz",
+        "review_value_format": "nullable-v1",
+        "reviewers": "GeAs;TE1C",
+        "rating": "7;8",
+        "rating_avg": [
+            7.5,
+            0.5
+        ],
+        "confidence": "4;5",
+        "confidence_avg": [
+            4.5,
+            0.5
+        ],
+        "wc_summary": "47;60",
+        "wc_summary_avg": [
+            53.5,
+            6.5
+        ],
+        "wc_strengths": "47;47",
+        "wc_strengths_avg": [
+            47.0,
+            0.0
+        ],
+        "wc_weaknesses": "30;34",
+        "wc_weaknesses_avg": [
+            32.0,
+            2.0
+        ],
+        "wc_questions": "45;1",
+        "wc_questions_avg": [
+            23.0,
+            22.0
+        ],
+        "wc_review": "169;142",
+        "wc_review_avg": [
+            155.5,
+            13.5
+        ],
+        "openreview": "https://openreview.net/forum?id=eBKtt3Ridz",
+        "paper_id": "or:eBKtt3Ridz"
+    },
+    {
+        "id": "ejILimOhSh",
+        "title": "Improving Interpretability of Radiology Report-based Pediatric Brain Tumor Pathology Classification and Key-phrases Extraction Using Large Language Models",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ejILimOhSh",
+        "review_value_format": "nullable-v1",
+        "reviewers": "sFUz;QPs9;mhDT",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "4;3;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "102;58;215",
+        "wc_summary_avg": [
+            125.0,
+            66.1261420821347
+        ],
+        "wc_strengths": "91;122;174",
+        "wc_strengths_avg": [
+            129.0,
+            34.2442209236342
+        ],
+        "wc_weaknesses": "279;226;79",
+        "wc_weaknesses_avg": [
+            194.66666666666666,
+            84.60233776649174
+        ],
+        "wc_questions": "28;130;1",
+        "wc_questions_avg": [
+            53.0,
+            55.5517776493246
+        ],
+        "wc_review": "500;536;469",
+        "wc_review_avg": [
+            501.6666666666667,
+            27.378012264508094
+        ],
+        "openreview": "https://openreview.net/forum?id=ejILimOhSh",
+        "paper_id": "or:ejILimOhSh"
+    },
+    {
+        "id": "fWgBct6DlE",
+        "title": "An Explainable AI-Based Decision Support Tool to Predict Preterm Birth",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=fWgBct6DlE",
+        "review_value_format": "nullable-v1",
+        "reviewers": "26nT;qtcS;qSV8",
+        "rating": "4;7;8",
+        "rating_avg": [
+            6.333333333333333,
+            1.699673171197595
+        ],
+        "confidence": "4;2;5",
+        "confidence_avg": [
+            3.6666666666666665,
+            1.247219128924647
+        ],
+        "wc_summary": "33;51;188",
+        "wc_summary_avg": [
+            90.66666666666667,
+            69.21624728984438
+        ],
+        "wc_strengths": "46;17;219",
+        "wc_strengths_avg": [
+            94.0,
+            89.1777251709566
+        ],
+        "wc_weaknesses": "61;22;105",
+        "wc_weaknesses_avg": [
+            62.666666666666664,
+            33.9050963065371
+        ],
+        "wc_questions": "55;33;1",
+        "wc_questions_avg": [
+            29.666666666666668,
+            22.17105219775452
+        ],
+        "wc_review": "195;123;513",
+        "wc_review_avg": [
+            277.0,
+            169.44615663980107
+        ],
+        "openreview": "https://openreview.net/forum?id=fWgBct6DlE",
+        "paper_id": "or:fWgBct6DlE"
+    },
+    {
+        "id": "gFDeL2s5I3",
+        "title": "Epidemiological Model Calibration with Bayesian Decision-Making",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=gFDeL2s5I3",
+        "review_value_format": "nullable-v1",
+        "reviewers": "ra8u;SHtu;Vxnz",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "5;3;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "64;118;29",
+        "wc_summary_avg": [
+            70.33333333333333,
+            36.609045633862436
+        ],
+        "wc_strengths": "33;71;21",
+        "wc_strengths_avg": [
+            41.666666666666664,
+            21.31248981752771
+        ],
+        "wc_weaknesses": "153;88;1",
+        "wc_weaknesses_avg": [
+            80.66666666666667,
+            62.270021322909116
+        ],
+        "wc_questions": "8;28;1",
+        "wc_questions_avg": [
+            12.333333333333334,
+            11.440668201153676
+        ],
+        "wc_review": "258;305;52",
+        "wc_review_avg": [
+            205.0,
+            109.87568733194193
+        ],
+        "openreview": "https://openreview.net/forum?id=gFDeL2s5I3",
+        "paper_id": "or:gFDeL2s5I3"
+    },
+    {
+        "id": "hUFcZP93mW",
+        "title": "Towards Intraoperative Tissue Characterisation with Industrial Precision LiDAR",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=hUFcZP93mW",
+        "review_value_format": "nullable-v1",
+        "reviewers": "KpcU;RkN5;57NE",
+        "rating": "4;6;7",
+        "rating_avg": [
+            5.666666666666667,
+            1.247219128924647
+        ],
+        "confidence": "4;2;3",
+        "confidence_avg": [
+            3.0,
+            0.816496580927726
+        ],
+        "wc_summary": "33;14;37",
+        "wc_summary_avg": [
+            28.0,
+            10.03327796219494
+        ],
+        "wc_strengths": "1;31;16",
+        "wc_strengths_avg": [
+            16.0,
+            12.24744871391589
+        ],
+        "wc_weaknesses": "37;424;10",
+        "wc_weaknesses_avg": [
+            157.0,
+            189.11901014969385
+        ],
+        "wc_questions": "1;379;62",
+        "wc_questions_avg": [
+            147.33333333333334,
+            165.69516857437
+        ],
+        "wc_review": "72;848;125",
+        "wc_review_avg": [
+            348.3333333333333,
+            353.9795976543783
+        ],
+        "openreview": "https://openreview.net/forum?id=hUFcZP93mW",
+        "paper_id": "or:hUFcZP93mW"
+    },
+    {
+        "id": "hb9baLZFsx",
+        "title": "PedSleepMAE: Generative Model for Multimodal Pediatric Sleep Signals",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=hb9baLZFsx",
+        "review_value_format": "nullable-v1",
+        "reviewers": "6LUq;Ripa;52zM",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "77;48;72",
+        "wc_summary_avg": [
+            65.66666666666667,
+            12.657891697365017
+        ],
+        "wc_strengths": "115;20;147",
+        "wc_strengths_avg": [
+            94.0,
+            53.932056021133356
+        ],
+        "wc_weaknesses": "47;120;123",
+        "wc_weaknesses_avg": [
+            96.66666666666667,
+            35.140985883849204
+        ],
+        "wc_questions": "108;57;130",
+        "wc_questions_avg": [
+            98.33333333333333,
+            30.57595278791634
+        ],
+        "wc_review": "347;245;472",
+        "wc_review_avg": [
+            354.6666666666667,
+            92.83078991129804
+        ],
+        "openreview": "https://openreview.net/forum?id=hb9baLZFsx",
+        "paper_id": "or:hb9baLZFsx"
+    },
+    {
+        "id": "i8ZCfh8hTD",
+        "title": "Advancing Sleep Disorder Diagnostics: A Transformer-based EEG Model for Sleep Stage Classification and OSA Prediction",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=i8ZCfh8hTD",
+        "review_value_format": "nullable-v1",
+        "reviewers": "sidU;eYsg;VbDN",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "96;185;189",
+        "wc_summary_avg": [
+            156.66666666666666,
+            42.92888175679503
+        ],
+        "wc_strengths": "58;84;243",
+        "wc_strengths_avg": [
+            128.33333333333334,
+            81.77339964125797
+        ],
+        "wc_weaknesses": "135;212;225",
+        "wc_weaknesses_avg": [
+            190.66666666666666,
+            39.718453589679896
+        ],
+        "wc_questions": "83;2;248",
+        "wc_questions_avg": [
+            111.0,
+            102.36210236215355
+        ],
+        "wc_review": "372;483;905",
+        "wc_review_avg": [
+            586.6666666666666,
+            229.6117496025749
+        ],
+        "openreview": "https://openreview.net/forum?id=i8ZCfh8hTD",
+        "paper_id": "or:i8ZCfh8hTD"
+    },
+    {
+        "id": "iTjqAWYw2K",
+        "title": "Combined self-supervised learning for ECG classification",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=iTjqAWYw2K",
+        "review_value_format": "nullable-v1",
+        "reviewers": "nhwF;4s6x;fyb4",
+        "rating": "5;7;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.9428090415820634
+        ],
+        "confidence": "4;4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "74;33;120",
+        "wc_summary_avg": [
+            75.66666666666667,
+            35.537148012873644
+        ],
+        "wc_strengths": "68;23;65",
+        "wc_strengths_avg": [
+            52.0,
+            20.54263858417414
+        ],
+        "wc_weaknesses": "153;26;83",
+        "wc_weaknesses_avg": [
+            87.33333333333333,
+            51.93799722318484
+        ],
+        "wc_questions": "169;15;49",
+        "wc_questions_avg": [
+            77.66666666666667,
+            66.05721425821373
+        ],
+        "wc_review": "464;97;317",
+        "wc_review_avg": [
+            292.6666666666667,
+            150.81187692692583
+        ],
+        "openreview": "https://openreview.net/forum?id=iTjqAWYw2K",
+        "paper_id": "or:iTjqAWYw2K"
+    },
+    {
+        "id": "iatBhDF6Tu",
+        "title": "reguloGPT: Harnessing GPT for End-to-End Knowledge Graph Construction of Molecular Regulatory Pathways",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=iatBhDF6Tu",
+        "review_value_format": "nullable-v1",
+        "reviewers": "fXHV;9ZZB;EHgX",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "4;3;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "98;75;121",
+        "wc_summary_avg": [
+            98.0,
+            18.7794213613377
+        ],
+        "wc_strengths": "51;11;60",
+        "wc_strengths_avg": [
+            40.666666666666664,
+            21.29684379328438
+        ],
+        "wc_weaknesses": "30;31;95",
+        "wc_weaknesses_avg": [
+            52.0,
+            30.40833219146796
+        ],
+        "wc_questions": "44;57;3",
+        "wc_questions_avg": [
+            34.666666666666664,
+            23.01207412545761
+        ],
+        "wc_review": "223;174;279",
+        "wc_review_avg": [
+            225.33333333333334,
+            42.89781139198388
+        ],
+        "openreview": "https://openreview.net/forum?id=iatBhDF6Tu",
+        "paper_id": "or:iatBhDF6Tu"
+    },
+    {
+        "id": "j5KhY01LEg",
+        "title": "Towards an AI-Based In-Bed Posture Detection System for Pressure Injury Prevention",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=j5KhY01LEg",
+        "review_value_format": "nullable-v1",
+        "reviewers": "6X2z;ut6j;ykTo",
+        "rating": "6;7;8",
+        "rating_avg": [
+            7.0,
+            0.816496580927726
+        ],
+        "confidence": "4;3;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "39;77;99",
+        "wc_summary_avg": [
+            71.66666666666667,
+            24.78350706058814
+        ],
+        "wc_strengths": "8;132;90",
+        "wc_strengths_avg": [
+            76.66666666666667,
+            51.49325737954005
+        ],
+        "wc_weaknesses": "9;245;105",
+        "wc_weaknesses_avg": [
+            119.66666666666667,
+            96.90315898990198
+        ],
+        "wc_questions": "20;28;101",
+        "wc_questions_avg": [
+            49.666666666666664,
+            36.444783196257625
+        ],
+        "wc_review": "76;482;395",
+        "wc_review_avg": [
+            317.6666666666667,
+            174.5362108242553
+        ],
+        "openreview": "https://openreview.net/forum?id=j5KhY01LEg",
+        "paper_id": "or:j5KhY01LEg"
+    },
+    {
+        "id": "k7TSZY0DUn",
+        "title": "SympCam: Remote Optical Measurement of Sympathetic Arousal",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=k7TSZY0DUn",
+        "review_value_format": "nullable-v1",
+        "reviewers": "uY2s;Kj3u;A2o2",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "3;4;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "186;35;78",
+        "wc_summary_avg": [
+            99.66666666666667,
+            63.52077525415515
+        ],
+        "wc_strengths": "179;13;62",
+        "wc_strengths_avg": [
+            84.66666666666667,
+            69.63875038766531
+        ],
+        "wc_weaknesses": "339;25;33",
+        "wc_weaknesses_avg": [
+            132.33333333333334,
+            146.17189272299316
+        ],
+        "wc_questions": "31;119;19",
+        "wc_questions_avg": [
+            56.333333333333336,
+            44.58200932613464
+        ],
+        "wc_review": "735;192;192",
+        "wc_review_avg": [
+            373.0,
+            255.9726547895302
+        ],
+        "openreview": "https://openreview.net/forum?id=k7TSZY0DUn",
+        "paper_id": "or:k7TSZY0DUn"
+    },
+    {
+        "id": "kM2S8fDTUn",
+        "title": "D3BT: Dynamic 3D Body Transformer for Body Fat Percentage Assessment",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=kM2S8fDTUn",
+        "review_value_format": "nullable-v1",
+        "reviewers": "kPWH;cqps;5C9U",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "3;3;3",
+        "confidence_avg": [
+            3.0,
+            0.0
+        ],
+        "wc_summary": "36;57;24",
+        "wc_summary_avg": [
+            39.0,
+            13.638181696985855
+        ],
+        "wc_strengths": "68;28;62",
+        "wc_strengths_avg": [
+            52.666666666666664,
+            17.613126418163876
+        ],
+        "wc_weaknesses": "26;12;55",
+        "wc_weaknesses_avg": [
+            31.0,
+            17.90716802475106
+        ],
+        "wc_questions": "61;54;67",
+        "wc_questions_avg": [
+            60.666666666666664,
+            5.312459150169742
+        ],
+        "wc_review": "191;151;208",
+        "wc_review_avg": [
+            183.33333333333334,
+            23.893281249943232
+        ],
+        "openreview": "https://openreview.net/forum?id=kM2S8fDTUn",
+        "paper_id": "or:kM2S8fDTUn"
+    },
+    {
+        "id": "kNpLdJdBZT",
+        "title": "Non-invasive Electrolyte Estimation Using Multi-lead ECG data via Semi-supervised Contrastive Learning with an Adaptive Loss",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=kNpLdJdBZT",
+        "review_value_format": "nullable-v1",
+        "reviewers": "TZSk;tvYt;fX8T",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "3;5;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "123;31;65",
+        "wc_summary_avg": [
+            73.0,
+            37.98245208865097
+        ],
+        "wc_strengths": "37;33;43",
+        "wc_strengths_avg": [
+            37.666666666666664,
+            4.109609335312651
+        ],
+        "wc_weaknesses": "425;22;91",
+        "wc_weaknesses_avg": [
+            179.33333333333334,
+            175.9816909668604
+        ],
+        "wc_questions": "3;24;1",
+        "wc_questions_avg": [
+            9.333333333333334,
+            10.402991022884823
+        ],
+        "wc_review": "588;110;200",
+        "wc_review_avg": [
+            299.3333333333333,
+            207.39870352107368
+        ],
+        "openreview": "https://openreview.net/forum?id=kNpLdJdBZT",
+        "paper_id": "or:kNpLdJdBZT"
+    },
+    {
+        "id": "kS5miOz3ls",
+        "title": "Enhancing Protein Language Models with Feature Integration for Anticancer Peptide Prediction",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=kS5miOz3ls",
+        "review_value_format": "nullable-v1",
+        "reviewers": "YfGV;BTYt",
+        "rating": "6;7",
+        "rating_avg": [
+            6.5,
+            0.5
+        ],
+        "confidence": "3;4",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "125;23",
+        "wc_summary_avg": [
+            74.0,
+            51.0
+        ],
+        "wc_strengths": "58;97",
+        "wc_strengths_avg": [
+            77.5,
+            19.5
+        ],
+        "wc_weaknesses": "108;140",
+        "wc_weaknesses_avg": [
+            124.0,
+            16.0
+        ],
+        "wc_questions": "3;63",
+        "wc_questions_avg": [
+            33.0,
+            30.0
+        ],
+        "wc_review": "294;323",
+        "wc_review_avg": [
+            308.5,
+            14.5
+        ],
+        "openreview": "https://openreview.net/forum?id=kS5miOz3ls",
+        "paper_id": "or:kS5miOz3ls"
+    },
+    {
+        "id": "lqdAloOUnb",
+        "title": "Artificial Intelligence-Enabled Retinal Vasculometry at Scale Utilizing the UK Biobank, CLSA, and NEL DESP Datasets",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=lqdAloOUnb",
+        "review_value_format": "nullable-v1",
+        "reviewers": "qEhi;32Mq;vQ1w",
+        "rating": "7;7;8",
+        "rating_avg": [
+            7.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "5;3;4",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "14;82;46",
+        "wc_summary_avg": [
+            47.333333333333336,
+            27.776888874666213
+        ],
+        "wc_strengths": "10;41;82",
+        "wc_strengths_avg": [
+            44.333333333333336,
+            29.48822740612863
+        ],
+        "wc_weaknesses": "4;89;32",
+        "wc_weaknesses_avg": [
+            41.666666666666664,
+            35.3679076125361
+        ],
+        "wc_questions": "14;37;141",
+        "wc_questions_avg": [
+            64.0,
+            55.25094267672423
+        ],
+        "wc_review": "42;249;301",
+        "wc_review_avg": [
+            197.33333333333334,
+            111.86996419454549
+        ],
+        "openreview": "https://openreview.net/forum?id=lqdAloOUnb",
+        "paper_id": "or:lqdAloOUnb"
+    },
+    {
+        "id": "mMPdqH1oJ1",
+        "title": "Adapting Deep-Learning Audio Models for Abnormal EEG Classification",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=mMPdqH1oJ1",
+        "review_value_format": "nullable-v1",
+        "reviewers": "zspc;FNBu;QBgV",
+        "rating": "6;7;7",
+        "rating_avg": [
+            6.666666666666667,
+            0.4714045207910317
+        ],
+        "confidence": "4;5;4",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "46;38;113",
+        "wc_summary_avg": [
+            65.66666666666667,
+            33.62869145371091
+        ],
+        "wc_strengths": "34;41;24",
+        "wc_strengths_avg": [
+            33.0,
+            6.97614984548545
+        ],
+        "wc_weaknesses": "44;340;35",
+        "wc_weaknesses_avg": [
+            139.66666666666666,
+            141.7047007767287
+        ],
+        "wc_questions": "43;76;54",
+        "wc_questions_avg": [
+            57.666666666666664,
+            13.719410418171119
+        ],
+        "wc_review": "167;495;226",
+        "wc_review_avg": [
+            296.0,
+            142.76087232385024
+        ],
+        "openreview": "https://openreview.net/forum?id=mMPdqH1oJ1",
+        "paper_id": "or:mMPdqH1oJ1"
+    },
+    {
+        "id": "nYSRRbB6hG",
+        "title": "PhysioLLM: Supporting Personalized Health Insights with Wearables and Large Language Models",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=nYSRRbB6hG",
+        "review_value_format": "nullable-v1",
+        "reviewers": "M1gA;N2qt;TEX4",
+        "rating": "5;7;8",
+        "rating_avg": [
+            6.666666666666667,
+            1.247219128924647
+        ],
+        "confidence": "4;4;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "110;130;95",
+        "wc_summary_avg": [
+            111.66666666666667,
+            14.337208778404378
+        ],
+        "wc_strengths": "32;72;50",
+        "wc_strengths_avg": [
+            51.333333333333336,
+            16.35712552851373
+        ],
+        "wc_weaknesses": "240;108;67",
+        "wc_weaknesses_avg": [
+            138.33333333333334,
+            73.81207368867388
+        ],
+        "wc_questions": "30;65;119",
+        "wc_questions_avg": [
+            71.33333333333333,
+            36.609045633862436
+        ],
+        "wc_review": "412;375;331",
+        "wc_review_avg": [
+            372.6666666666667,
+            33.10924677823738
+        ],
+        "openreview": "https://openreview.net/forum?id=nYSRRbB6hG",
+        "paper_id": "or:nYSRRbB6hG"
+    },
+    {
+        "id": "o0sRT1GWg0",
+        "title": "3D-Organoid-SwinNet: High-content profiling of 3D organoids through Transformer-Based Architecture",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=o0sRT1GWg0",
+        "review_value_format": "nullable-v1",
+        "reviewers": "UDks;VMrn;rfuQ",
+        "rating": "4;7;8",
+        "rating_avg": [
+            6.333333333333333,
+            1.699673171197595
+        ],
+        "confidence": "4;3;4",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "44;75;93",
+        "wc_summary_avg": [
+            70.66666666666667,
+            20.237478982214054
+        ],
+        "wc_strengths": "24;53;60",
+        "wc_strengths_avg": [
+            45.666666666666664,
+            15.58489297008128
+        ],
+        "wc_weaknesses": "58;37;1",
+        "wc_weaknesses_avg": [
+            32.0,
+            23.53720459187964
+        ],
+        "wc_questions": "45;25;36",
+        "wc_questions_avg": [
+            35.333333333333336,
+            8.178562764256865
+        ],
+        "wc_review": "171;190;190",
+        "wc_review_avg": [
+            183.66666666666666,
+            8.956685895029603
+        ],
+        "openreview": "https://openreview.net/forum?id=o0sRT1GWg0",
+        "paper_id": "or:o0sRT1GWg0"
+    },
+    {
+        "id": "ph3Tl1Rsa2",
+        "title": "Improving A Large Healthcare System Research Data Warehouse Using OHDSI\u2019s Data Quality Dashboard",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=ph3Tl1Rsa2",
+        "review_value_format": "nullable-v1",
+        "reviewers": "DyjZ;Zvy5;Vn5z",
+        "rating": "6;6;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.4714045207910317
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "86;131;158",
+        "wc_summary_avg": [
+            125.0,
+            29.698484809834994
+        ],
+        "wc_strengths": "34;28;56",
+        "wc_strengths_avg": [
+            39.333333333333336,
+            12.036980056845191
+        ],
+        "wc_weaknesses": "168;98;52",
+        "wc_weaknesses_avg": [
+            106.0,
+            47.69346566005312
+        ],
+        "wc_questions": "33;47;36",
+        "wc_questions_avg": [
+            38.666666666666664,
+            6.018490028422596
+        ],
+        "wc_review": "321;304;302",
+        "wc_review_avg": [
+            309.0,
+            8.524474568362947
+        ],
+        "openreview": "https://openreview.net/forum?id=ph3Tl1Rsa2",
+        "paper_id": "or:ph3Tl1Rsa2"
+    },
+    {
+        "id": "prgSnJn2qb",
+        "title": "Type-Specific Seizure Network Analysis For RNS Target Selection in Multifocal Patients",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=prgSnJn2qb",
+        "review_value_format": "nullable-v1",
+        "reviewers": "F5Fe;uvwT",
+        "rating": "5;7",
+        "rating_avg": [
+            6.0,
+            1.0
+        ],
+        "confidence": "4;3",
+        "confidence_avg": [
+            3.5,
+            0.5
+        ],
+        "wc_summary": "89;31",
+        "wc_summary_avg": [
+            60.0,
+            29.0
+        ],
+        "wc_strengths": "149;57",
+        "wc_strengths_avg": [
+            103.0,
+            46.0
+        ],
+        "wc_weaknesses": "350;138",
+        "wc_weaknesses_avg": [
+            244.0,
+            106.0
+        ],
+        "wc_questions": "88;43",
+        "wc_questions_avg": [
+            65.5,
+            22.5
+        ],
+        "wc_review": "676;269",
+        "wc_review_avg": [
+            472.5,
+            203.5
+        ],
+        "openreview": "https://openreview.net/forum?id=prgSnJn2qb",
+        "paper_id": "or:prgSnJn2qb"
+    },
+    {
+        "id": "rPSCoyFvIU",
+        "title": "CPAP Adherence Improvement for OSA Patients through Integrated Feedback Systems",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=rPSCoyFvIU",
+        "review_value_format": "nullable-v1",
+        "reviewers": "yd8x;fijn;4ZM5",
+        "rating": "5;6;7",
+        "rating_avg": [
+            6.0,
+            0.816496580927726
+        ],
+        "confidence": "4;5;4",
+        "confidence_avg": [
+            4.333333333333333,
+            0.4714045207910317
+        ],
+        "wc_summary": "26;20;58",
+        "wc_summary_avg": [
+            34.666666666666664,
+            16.679994670929073
+        ],
+        "wc_strengths": "62;28;72",
+        "wc_strengths_avg": [
+            54.0,
+            18.83259585576738
+        ],
+        "wc_weaknesses": "21;22;81",
+        "wc_weaknesses_avg": [
+            41.333333333333336,
+            28.051539866625664
+        ],
+        "wc_questions": "30;5;74",
+        "wc_questions_avg": [
+            36.333333333333336,
+            28.522895287041873
+        ],
+        "wc_review": "139;75;285",
+        "wc_review_avg": [
+            166.33333333333334,
+            87.88376161473492
+        ],
+        "openreview": "https://openreview.net/forum?id=rPSCoyFvIU",
+        "paper_id": "or:rPSCoyFvIU"
+    },
+    {
+        "id": "sPGwRP22VB",
+        "title": "ADR-DQPU: A Novel ADR Signal Detection Using Deep Reinforcement and Positive-Unlabeled Learning",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=sPGwRP22VB",
+        "review_value_format": "nullable-v1",
+        "reviewers": "rRoi;9hFN;WXyN",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "3;3;4",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "153;39;50",
+        "wc_summary_avg": [
+            80.66666666666667,
+            51.344154703551425
+        ],
+        "wc_strengths": "100;43;18",
+        "wc_strengths_avg": [
+            53.666666666666664,
+            34.315529364349835
+        ],
+        "wc_weaknesses": "39;116;93",
+        "wc_weaknesses_avg": [
+            82.66666666666667,
+            32.27313984655902
+        ],
+        "wc_questions": "1;118;1",
+        "wc_questions_avg": [
+            40.0,
+            55.154328932550705
+        ],
+        "wc_review": "293;316;162",
+        "wc_review_avg": [
+            257.0,
+            67.82821438506743
+        ],
+        "openreview": "https://openreview.net/forum?id=sPGwRP22VB",
+        "paper_id": "or:sPGwRP22VB"
+    },
+    {
+        "id": "toAq9UFmS9",
+        "title": "MACRO: A Multi-Head Attentional Convolutional Recurrent Network for The Classification of Co-Occurring Diseases in 12-Lead ECGs",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=toAq9UFmS9",
+        "review_value_format": "nullable-v1",
+        "reviewers": "FEZF;ppW1;Mcrc",
+        "rating": "5;7;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.9428090415820634
+        ],
+        "confidence": "4;4;3",
+        "confidence_avg": [
+            3.6666666666666665,
+            0.4714045207910317
+        ],
+        "wc_summary": "89;67;36",
+        "wc_summary_avg": [
+            64.0,
+            21.740898478827106
+        ],
+        "wc_strengths": "109;76;80",
+        "wc_strengths_avg": [
+            88.33333333333333,
+            14.704496666741852
+        ],
+        "wc_weaknesses": "101;95;111",
+        "wc_weaknesses_avg": [
+            102.33333333333333,
+            6.599663291074443
+        ],
+        "wc_questions": "104;162;36",
+        "wc_questions_avg": [
+            100.66666666666667,
+            51.49325737954005
+        ],
+        "wc_review": "403;400;263",
+        "wc_review_avg": [
+            355.3333333333333,
+            65.30101241345514
+        ],
+        "openreview": "https://openreview.net/forum?id=toAq9UFmS9",
+        "paper_id": "or:toAq9UFmS9"
+    },
+    {
+        "id": "u8zOg88Bl9",
+        "title": "High Throughput Phenotyping of Clinical Text Using Large Language Models",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=u8zOg88Bl9",
+        "review_value_format": "nullable-v1",
+        "reviewers": "mXcy;6bp1;Em4g",
+        "rating": "5;6;7",
+        "rating_avg": [
+            6.0,
+            0.816496580927726
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "26;22;99",
+        "wc_summary_avg": [
+            49.0,
+            35.393031329156685
+        ],
+        "wc_strengths": "17;25;73",
+        "wc_strengths_avg": [
+            38.333333333333336,
+            24.729649321321876
+        ],
+        "wc_weaknesses": "47;16;66",
+        "wc_weaknesses_avg": [
+            43.0,
+            20.607442021431645
+        ],
+        "wc_questions": "22;27;42",
+        "wc_questions_avg": [
+            30.333333333333332,
+            8.498365855987975
+        ],
+        "wc_review": "112;90;280",
+        "wc_review_avg": [
+            160.66666666666666,
+            84.85805140874311
+        ],
+        "openreview": "https://openreview.net/forum?id=u8zOg88Bl9",
+        "paper_id": "or:u8zOg88Bl9"
+    },
+    {
+        "id": "uALPl4fgrk",
+        "title": "Challenges in the Differential Classification of Individual Diagnoses from Co-Occurring ASD and ADHD Using Survey Data",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=uALPl4fgrk",
+        "review_value_format": "nullable-v1",
+        "reviewers": "czfr;xxiN;Fjkw",
+        "rating": "5;7;7",
+        "rating_avg": [
+            6.333333333333333,
+            0.9428090415820634
+        ],
+        "confidence": "3;4;3",
+        "confidence_avg": [
+            3.3333333333333335,
+            0.4714045207910317
+        ],
+        "wc_summary": "64;100;134",
+        "wc_summary_avg": [
+            99.33333333333333,
+            28.58126814696802
+        ],
+        "wc_strengths": "18;126;80",
+        "wc_strengths_avg": [
+            74.66666666666667,
+            44.25180473406957
+        ],
+        "wc_weaknesses": "106;132;67",
+        "wc_weaknesses_avg": [
+            101.66666666666667,
+            26.71246067953223
+        ],
+        "wc_questions": "73;2;112",
+        "wc_questions_avg": [
+            62.333333333333336,
+            45.536310297997964
+        ],
+        "wc_review": "261;360;393",
+        "wc_review_avg": [
+            338.0,
+            56.089214649520635
+        ],
+        "openreview": "https://openreview.net/forum?id=uALPl4fgrk",
+        "paper_id": "or:uALPl4fgrk"
+    },
+    {
+        "id": "woUq4JcQKm",
+        "title": "Artificial Intelligence-Driven Penetration-Aspiration Detection in Dysphagia Patients Using Fluoroscopic Videos",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=woUq4JcQKm",
+        "review_value_format": "nullable-v1",
+        "reviewers": "sQV7;NAjQ",
+        "rating": "7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "4;4",
+        "confidence_avg": [
+            4.0,
+            0.0
+        ],
+        "wc_summary": "17;239",
+        "wc_summary_avg": [
+            128.0,
+            111.0
+        ],
+        "wc_strengths": "17;231",
+        "wc_strengths_avg": [
+            124.0,
+            107.0
+        ],
+        "wc_weaknesses": "22;243",
+        "wc_weaknesses_avg": [
+            132.5,
+            110.5
+        ],
+        "wc_questions": "24;185",
+        "wc_questions_avg": [
+            104.5,
+            80.5
+        ],
+        "wc_review": "80;898",
+        "wc_review_avg": [
+            489.0,
+            409.0
+        ],
+        "openreview": "https://openreview.net/forum?id=woUq4JcQKm",
+        "paper_id": "or:woUq4JcQKm"
+    },
+    {
+        "id": "wqS6uQZ0LA",
+        "title": "Clinical Features and Physiological Signals Fusion Network for Mechanical Circulatory Support Need Prediction in Pediatric Cardiac ICU",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=wqS6uQZ0LA",
+        "review_value_format": "nullable-v1",
+        "reviewers": "41kq;KJgE;6hKb",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "5;5;4",
+        "confidence_avg": [
+            4.666666666666667,
+            0.4714045207910317
+        ],
+        "wc_summary": "121;20;58",
+        "wc_summary_avg": [
+            66.33333333333333,
+            41.651997417757634
+        ],
+        "wc_strengths": "16;9;42",
+        "wc_strengths_avg": [
+            22.333333333333332,
+            14.197026292697903
+        ],
+        "wc_weaknesses": "43;96;11",
+        "wc_weaknesses_avg": [
+            50.0,
+            35.05234181430203
+        ],
+        "wc_questions": "35;87;102",
+        "wc_questions_avg": [
+            74.66666666666667,
+            28.709270666845967
+        ],
+        "wc_review": "215;212;213",
+        "wc_review_avg": [
+            213.33333333333334,
+            1.247219128924647
+        ],
+        "openreview": "https://openreview.net/forum?id=wqS6uQZ0LA",
+        "paper_id": "or:wqS6uQZ0LA"
+    },
+    {
+        "id": "xUhBtukuc7",
+        "title": "Enhancing Physician Flexibility: Prompt-Guided Multi-class Pathological Segmentation for Diverse Outcomes",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=xUhBtukuc7",
+        "review_value_format": "nullable-v1",
+        "reviewers": "nFTc;MyiA",
+        "rating": "7;8",
+        "rating_avg": [
+            7.5,
+            0.5
+        ],
+        "confidence": "5;3",
+        "confidence_avg": [
+            4.0,
+            1.0
+        ],
+        "wc_summary": "123;38",
+        "wc_summary_avg": [
+            80.5,
+            42.5
+        ],
+        "wc_strengths": "84;34",
+        "wc_strengths_avg": [
+            59.0,
+            25.0
+        ],
+        "wc_weaknesses": "124;25",
+        "wc_weaknesses_avg": [
+            74.5,
+            49.5
+        ],
+        "wc_questions": "101;102",
+        "wc_questions_avg": [
+            101.5,
+            0.5
+        ],
+        "wc_review": "432;199",
+        "wc_review_avg": [
+            315.5,
+            116.5
+        ],
+        "openreview": "https://openreview.net/forum?id=xUhBtukuc7",
+        "paper_id": "or:xUhBtukuc7"
+    },
+    {
+        "id": "xVmPZhiJO0",
+        "title": "Federated Transformer-based Lightweight Modeling for Epilepsy Prediction using Twofold Personalization",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=xVmPZhiJO0",
+        "review_value_format": "nullable-v1",
+        "reviewers": "QnVd;YpDA",
+        "rating": "7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "2;3",
+        "confidence_avg": [
+            2.5,
+            0.5
+        ],
+        "wc_summary": "11;36",
+        "wc_summary_avg": [
+            23.5,
+            12.5
+        ],
+        "wc_strengths": "30;37",
+        "wc_strengths_avg": [
+            33.5,
+            3.5
+        ],
+        "wc_weaknesses": "84;32",
+        "wc_weaknesses_avg": [
+            58.0,
+            26.0
+        ],
+        "wc_questions": "1;59",
+        "wc_questions_avg": [
+            30.0,
+            29.0
+        ],
+        "wc_review": "126;164",
+        "wc_review_avg": [
+            145.0,
+            19.0
+        ],
+        "openreview": "https://openreview.net/forum?id=xVmPZhiJO0",
+        "paper_id": "or:xVmPZhiJO0"
+    },
+    {
+        "id": "xkgKn92AGp",
+        "title": "Adaptive self-supervised learning of morphological landscape for leukocytes classification in peripheral blood smears",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=xkgKn92AGp",
+        "review_value_format": "nullable-v1",
+        "reviewers": "Ek2D;EgL9;6Z8a",
+        "rating": "7;7;7",
+        "rating_avg": [
+            7.0,
+            0.0
+        ],
+        "confidence": "5;5;4",
+        "confidence_avg": [
+            4.666666666666667,
+            0.4714045207910317
+        ],
+        "wc_summary": "70;100;19",
+        "wc_summary_avg": [
+            63.0,
+            33.436506994600975
+        ],
+        "wc_strengths": "32;78;56",
+        "wc_strengths_avg": [
+            55.333333333333336,
+            18.78533707147383
+        ],
+        "wc_weaknesses": "75;88;24",
+        "wc_weaknesses_avg": [
+            62.333333333333336,
+            27.6204433144888
+        ],
+        "wc_questions": "172;99;202",
+        "wc_questions_avg": [
+            157.66666666666666,
+            43.25377311736965
+        ],
+        "wc_review": "349;365;301",
+        "wc_review_avg": [
+            338.3333333333333,
+            27.19477073916152
+        ],
+        "openreview": "https://openreview.net/forum?id=xkgKn92AGp",
+        "paper_id": "or:xkgKn92AGp"
+    },
+    {
+        "id": "yoXqRRPQCA",
+        "title": "Predicting Ophthalmologist Gaze Patterns on OCT Data with Masked Autoencoders and Long Short-Term Memory Networks",
+        "track": "main",
+        "status": "Accept",
+        "primary_area": "Unknown",
+        "site": "https://openreview.net/forum?id=yoXqRRPQCA",
+        "review_value_format": "nullable-v1",
+        "reviewers": "9WUk;6woQ;BjdS",
+        "rating": "6;6;8",
+        "rating_avg": [
+            6.666666666666667,
+            0.9428090415820634
+        ],
+        "confidence": "4;3;5",
+        "confidence_avg": [
+            4.0,
+            0.816496580927726
+        ],
+        "wc_summary": "84;126;34",
+        "wc_summary_avg": [
+            81.33333333333333,
+            37.606146069787876
+        ],
+        "wc_strengths": "76;155;27",
+        "wc_strengths_avg": [
+            86.0,
+            52.73202695389839
+        ],
+        "wc_weaknesses": "81;168;26",
+        "wc_weaknesses_avg": [
+            91.66666666666667,
+            58.459862774005515
+        ],
+        "wc_questions": "43;142;33",
+        "wc_questions_avg": [
+            72.66666666666667,
+            49.195754107668904
+        ],
+        "wc_review": "284;591;120",
+        "wc_review_avg": [
+            331.6666666666667,
+            195.21668872193166
+        ],
+        "openreview": "https://openreview.net/forum?id=yoXqRRPQCA",
+        "paper_id": "or:yoXqRRPQCA"
+    }
+]
