@@ -20,6 +20,11 @@ tracks vary by edition. For the original observations, see the
 
 ## Downloads
 
+The [edition directory](https://huggingface.co/datasets/papercopilot/paperlists/resolve/main/editions.csv)
+lists annual files, record counts and direct download links. The Hub
+viewer displays this directory because the available fields vary by edition.
+For dated ICLR 2027 data, see [daily observations](#iclr-2027-daily-observations).
+
 - [Files by venue](https://huggingface.co/datasets/papercopilot/paperlists/tree/main)
 - [ICLR 2025](https://huggingface.co/datasets/papercopilot/paperlists/resolve/main/iclr/iclr2025.json)
 - [Catalog of editions, earlier versions and SHA-256 checksums](https://huggingface.co/datasets/papercopilot/paperlists/resolve/main/catalog.json)
@@ -41,24 +46,29 @@ a specific catalog, add `--revision` and its Hugging Face commit ID.
 The checksum covers the restored data. Contact addresses in the new
 exports are masked, so exports can differ from older copies.
 
-## ICLR 2027 daily snapshots
+## ICLR 2027 daily observations
 
-The [shared archive selection](https://huggingface.co/datasets/papercopilot/openreview/resolve/main/archives/iclr2027/pair.json)
-links the [source index](https://huggingface.co/datasets/papercopilot/openreview/resolve/main/archives/iclr2027/meta.json)
-and [paper-list index](https://huggingface.co/datasets/papercopilot/paperlists/resolve/main/archives/iclr2027/meta.json).
-Dates follow Pacific time. The latest capture for a day can change.
-For a reproducible pair, keep the two index commits in the selection.
+The [OpenReview calendar](https://huggingface.co/datasets/papercopilot/openreview/resolve/main/venues/iclr/iclr2027/meta.json)
+gives the latest Pacific date and the time of each observation.
+The [annual list](https://huggingface.co/datasets/papercopilot/paperlists/resolve/main/iclr/iclr2027.json)
+is a separate release and can be older.
 
-[restore_daily.py](https://huggingface.co/datasets/papercopilot/paperlists/resolve/main/tools/restore_daily.py)
-retrieves both files for one date and checks their SHA-256 digests.
-It requires Python 3.10 or later and the `zstd` command.
+The included [restore_daily.py](https://huggingface.co/datasets/papercopilot/paperlists/resolve/main/tools/restore_daily.py)
+runs with Python 3.10 or newer and the `zstd` command.
 
 ```sh
+python tools/restore_daily.py --date latest --out iclr-2027-latest
 python tools/restore_daily.py --date 2026-12-14 --out iclr-2027-dec14
 ```
 
-The new directory contains `iclr2027.jsonl` and `iclr2027.json`.
-Use `--full` to download a complete snapshot where a patch is available.
+Each new directory contains the original `iclr2027.jsonl` and its
+processed paper list `iclr2027.json`. The tool reconstructs the array
+with paper and forum identifiers and checks both SHA-256 digests.
+Use `--openreview-revision` with the printed commit to repeat a download.
+[Earlier daily lists](https://huggingface.co/datasets/papercopilot/paperlists/tree/4fd279db27e44f04b945ad84eb8cbdba8dee3e68/iclr/iclr2027)
+remain available. For the previous two-index format, supply both commit IDs
+from the [last paired publication](https://huggingface.co/datasets/papercopilot/openreview/resolve/a55fcb07d677a8f8b50d55060eaba6abec69e558/archives/iclr2027/pair.json)
+with `--openreview-revision` and `--paperlists-revision`.
 
 ## Coverage
 

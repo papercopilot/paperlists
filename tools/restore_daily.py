@@ -65,25 +65,119 @@ def unpack(packed, dest, expected, base=None):
         raise ValueError('Restored SHA-256 mismatch for ' + dest.name)
 
 
-def selection(work, revisions):
-    if revisions and any(revisions.values()):
-        if set(revisions) != set(STREAMS) or not all(revisions.values()):
-            raise ValueError('Supply both pinned index revisions')
-        return {k: commit(v) for k, v in revisions.items()}
-    path = work / 'pair.json'
-    download(
-        'https://huggingface.co/datasets/papercopilot/openreview/resolve/main/archives/iclr2027/pair.json',
-        path,
-    )
-    pair = json.loads(path.read_bytes())
-    if pair['version'] != 1 or set(pair['indexes']) != set(STREAMS):
-        raise ValueError('Unexpected archive selection')
-    return {k: commit(v) for k, v in pair['indexes'].items()}
+ROOT = 'https://huggingface.co/datasets/papercopilot/openreview'
+FOLDER = 'venues/iclr/iclr2027/'
+INITIAL_SHA = '15fdf252da1c8885304b90ee2f1894728ae4015106595428474bbdbcb0ed2ba2'
+FORMAT = 'iclr2027-json-v1'
+
+
+def paper_array(lines, destination=None):
+    """Stream the exact Paperbot JSON array for an ICLR 2027 observation."""
+    digest = hashlib.sha256()
+    count = 0
+
+    def send(chunk):
+        digest.update(chunk)
+        if destination is not None:
+            destination.write(chunk)
+
+    send(b'[\n')
+    for line in lines:
+        if not line.strip():
+            continue
+        paper = json.loads(line)
+        key = paper['id']
+        if not key or 'paper_id' in paper or 'openreview_forum' in paper:
+            raise ValueError('Unexpected ICLR 2027 source identifiers')
+        paper.update(paper_id='or:' + key, openreview_forum=key)
+        if count:
+            send(b',\n')
+        body = json.dumps(paper, indent=4, ensure_ascii=True, allow_nan=False)
+        send(('    ' + body.replace('\n', '\n    ')).encode('ascii'))
+        count += 1
+    send(b'\n]')
+    return digest.hexdigest(), count
+
+
+def check_calendar(calendar):
+    if calendar['version'] != 1 or calendar['paperlist_format'] != FORMAT:
+        raise ValueError('Unsupported observation calendar')
+    by_day = {}
+    for name, row in calendar['snapshots'].items():
+        day = datetime.date.fromisoformat(row['completed_at'][:10])
+        if (
+            name != day.strftime('iclr2027.%m%d%Y.jsonl.zst')
+            or row['archive'] != name
+            or row['conf'] != 'iclr'
+            or row['year'] != 2027
+            or not 0 < row['packed_bytes'] < 1024**3
+            or row['papers'] <= 0
+            or not all(
+                re.fullmatch('[0-9a-f]{64}', row[k])
+                for k in ('sha256', 'packed_sha256', 'paperlist_sha256')
+            )
+        ):
+            raise ValueError('Invalid capture in the ICLR 2027 calendar')
+        by_day[day.isoformat()] = row
+    if (
+        not by_day
+        or min(by_day) != FIRST
+        or calendar['latest'] != max(by_day)
+        or len(by_day)
+        != (datetime.date.fromisoformat(max(by_day)) - datetime.date.fromisoformat(FIRST)).days + 1
+        or by_day[FIRST]['sha256'] != INITIAL_SHA
+        or by_day[REFERENCE]['sha256'] != BASE['openreview']
+        or by_day[REFERENCE]['paperlist_sha256'] != BASE['paperlists']
+    ):
+        raise ValueError('Missing dates or incorrect initial or reference capture')
+    return by_day
+
+
+def restore_calendar(key, work, out, revision=None):
+    if revision is None:
+        download('https://huggingface.co/api/datasets/papercopilot/openreview', work / 'head')
+        revision = json.loads((work / 'head').read_bytes())['sha']
+    url = ROOT + '/resolve/' + commit(revision) + '/'
+    download(url + FOLDER + 'meta.json', work / 'calendar')
+    days = check_calendar(json.loads((work / 'calendar').read_bytes()))
+    if key == 'latest':
+        key = max(days)
+    if key is not None and key not in days:
+        raise ValueError('No capture on that date')
+    if key is None:
+        first = days[FIRST]
+        download(
+            url + 'venues/iclr/iclr2027.init.jsonl.zst',
+            work / 'first.zst',
+            first['packed_sha256'],
+            first['packed_bytes'],
+        )
+    for day in sorted(days) if key is None else [key]:
+        row = days[day]
+        download(
+            url + FOLDER + row['archive'], work / 'full.zst', row['packed_sha256'], row['packed_bytes']
+        )
+        raw = out / 'iclr2027.jsonl'
+        unpack(work / 'full.zst', raw, row['sha256'])
+        with raw.open('rb') as stream, (out / 'iclr2027.json').open('wb') as paper:
+            digest, count = paper_array(stream, None if key is None else paper)
+        if digest != row['paperlist_sha256'] or count != row['papers']:
+            raise ValueError('The reconstructed paper list differs from this observation')
+        print(day, count, 'papers and both SHA-256 hashes verified', flush=True)
+    print('OpenReview revision', revision, flush=True)
+
+
+def selection(revisions):
+    if set(revisions) != set(STREAMS) or not all(revisions.values()):
+        raise ValueError('Supply both legacy index revisions')
+    return {k: commit(v) for k, v in revisions.items()}
 
 
 def index(kind, work, revision):
     repo = 'papercopilot/' + kind
-    root = 'https://huggingface.co/datasets/' + repo + '/resolve/' + commit(revision) + '/archives/iclr2027/'
+    root = (
+        'https://huggingface.co/datasets/' + repo + '/resolve/' + commit(revision) + '/archives/iclr2027/'
+    )
     path = work / (kind + '-meta.json')
     download(root + 'meta.json', path)
     info = json.loads(path.read_bytes())
@@ -105,7 +199,11 @@ def full(kind, key, entry, work, dest):
     if entry['path'] != name or not 0 < entry['bytes'] < 1024**3:
         raise ValueError('Unexpected archive location')
     url = (
-        'https://huggingface.co/datasets/papercopilot/' + kind + '/resolve/' + commit(entry['revision']) + '/'
+        'https://huggingface.co/datasets/papercopilot/'
+        + kind
+        + '/resolve/'
+        + commit(entry['revision'])
+        + '/'
     )
     download(url + name, work / 'full.zst', entry['packed_sha256'], entry['bytes'])
     unpack(work / 'full.zst', dest, entry['sha256'])
@@ -114,14 +212,21 @@ def full(kind, key, entry, work, dest):
 def restore(key, output, revisions=None, prefer_full=False):
     verify = key is None
     if not verify:
-        if datetime.date.fromisoformat(key).isoformat() != key or output.exists():
+        if (key != 'latest' and datetime.date.fromisoformat(key).isoformat() != key) or output.exists():
             raise ValueError('Specify an ISO date and a new destination')
         output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=None if verify else output.parent) as tmp:
         work = Path(tmp)
         out = work / 'result'
         out.mkdir()
-        pins = selection(work, revisions)
+        # Two pins reproduce the former paired archives, even after their paths
+        # have been retired from the default branches.
+        if not revisions or not revisions.get('paperlists'):
+            restore_calendar(key, work, out, (revisions or {}).get('openreview'))
+            if not verify:
+                os.rename(out, output)
+            return
+        pins = selection(revisions)
         data = {k: index(k, work, pins[k]) for k in STREAMS}
         calendar = sorted(data['openreview'][1]['days'])
         if verify and (
@@ -133,7 +238,9 @@ def restore(key, output, revisions=None, prefer_full=False):
             raise ValueError('Missing archive day or mismatched index publications')
         if verify:
             raw = data['openreview'][1]
-            hub = 'https://huggingface.co/datasets/papercopilot/openreview/resolve/' + commit(raw['revision'])
+            hub = 'https://huggingface.co/datasets/papercopilot/openreview/resolve/' + commit(
+                raw['revision']
+            )
             download(hub + '/venues/iclr/iclr2027/meta.json', work / 'calendar')
             records = json.loads((work / 'calendar').read_bytes())['snapshots']
             if set(records) != {Path(row['path']).name for row in raw['days'].values()}:
@@ -193,7 +300,9 @@ if __name__ == '__main__':
     group.add_argument('--date')
     group.add_argument('--verify-all', action='store_true')
     parser.add_argument('--out', type=Path)
-    parser.add_argument('--full', action='store_true', help='Read full snapshots instead of patches')
+    parser.add_argument(
+        '--full', action='store_true', help='Use full files with paired historical revisions'
+    )
     parser.add_argument('--openreview-revision')
     parser.add_argument('--paperlists-revision')
     args = parser.parse_args()
